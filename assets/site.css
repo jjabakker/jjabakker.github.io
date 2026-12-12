@@ -36,6 +36,18 @@ h3 { font-size: 1.05em; margin: 1.4em 0 0.3em; }
 a { color: var(--navy); }
 .updated { color: var(--muted); }
 .summary { background: var(--card); border-radius: 10px; padding: 14px 18px; }
+main.wide { max-width: 900px; }
+.lead { color: var(--muted); font-size: 1.1em; margin-top: 0; }
+.apps { display: grid; gap: 18px; margin-top: 28px; }
+.app-card { display: flex; gap: 22px; align-items: flex-start; background: var(--card); border-radius: 16px; padding: 22px; }
+.app-icon { flex: none; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.18); }
+.app-card h2 { border: 0; margin: 0; padding: 0; font-size: 1.35em; }
+.app-card p { margin: 6px 0 0; }
+.app-card .platforms { color: var(--muted); font-size: 0.9em; margin-top: 2px; }
+.app-card .links { margin-top: 10px; }
+@media (max-width: 520px) {
+  .app-card { flex-direction: column; gap: 14px; }
+}
 .cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); margin-top: 24px; }
 .card { background: var(--card); border-radius: 12px; padding: 18px; }
 .card h2 { border: 0; margin: 0 0 6px; padding: 0; font-size: 1.2em; }
