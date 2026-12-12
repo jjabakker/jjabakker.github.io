@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — Hans Bakker Apps</title>
+<link rel="stylesheet" href="/assets/site.css">
+<script>
+  // Addresses on this site are lowercase. /Colander/Support/ and the like
+  // are sent to the lowercase address instead of ending here.
+  (function () {
+    var p = location.pathname, lower = p.toLowerCase();
+    if (lower !== p) location.replace(lower + location.search + location.hash);
+  })();
+</script>
+</head>
+<body>
+<header><a href="/">Hans Bakker Apps</a></header>
+<main>
+<h1>Page not found</h1>
+<p>This page does not exist. Go to the <a href="/">home page</a>.</p>
+</main>
+<footer>© 2026 Hans Bakker</footer>
+</body>
+</html>
