@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Days per Country — Background recording, for App Review</title>
+<meta name="description" content="A one-minute screen recording of Days per Country recording a border crossing while it is in the background.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  video { display: block; width: 100%; max-width: 360px; margin: 1.5rem auto; border-radius: 18px; box-shadow: 0 2px 12px rgba(0,0,0,0.2); }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { text-align: left; vertical-align: top; padding: 0.5rem 0.75rem 0.5rem 0; border-bottom: 1px solid rgba(128,128,128,0.3); }
+  th { white-space: nowrap; }
+</style>
+</head>
+<body>
+<header><a href="/">Hans Bakker Apps</a> <span class="app">· Days per Country</span></header>
+<main>
+<h1>Days per Country — Background recording</h1>
+<p>This page is for App Review. The video shows the feature that needs location access set to Always: the app records a border crossing while it is not on screen.</p>
+
+<video controls playsinline preload="metadata" src="border_crossing.mp4"></video>
+
+<h2>What you are looking at</h2>
+<p>A screen recording of the app in the iOS Simulator, with the position simulated as a drive from Liège in Belgium to Luxembourg. The record already holds three countries for the day when the video starts.</p>
+
+<table>
+  <tr><th>0:00 – 0:17</th><td><b>Before.</b> The app is open. The day counts for Germany, the Netherlands and Belgium, each marked “seen” with the time the phone was located there. The Overview shows the same three countries.</td></tr>
+  <tr><th>0:17 – 0:36</th><td><b>The app is in the background.</b> iPhone’s Settings app is in front; “◀ CountryDays” at the top left shows which app was left. The simulated drive crosses from Belgium into Luxembourg. This stretch is played at twenty times speed: the clock in the status bar runs from 14:02 to 14:07.</td></tr>
+  <tr><th>0:36 – 1:01</th><td><b>After.</b> The app is opened again at 14:07. Luxembourg has been added: the Overview shows four countries, the day list shows four flags, and the day’s detail reads “Luxembourg, seen, Located at 14:06”. That time is before the app was reopened, so the country was recorded in the background.</td></tr>
+</table>
+
+<h2>What it shows about the app</h2>
+<ul>
+  <li><b>Why Always is needed.</b> The crossing is recorded without the user opening the app. With access only while using the app, the day in Luxembourg would be missed until the app was next opened.</li>
+  <li><b>What is kept.</b> The country, the time and the date. The position itself is not stored and is not sent anywhere; the country is worked out on the phone.</li>
+  <li><b>How it is done.</b> The app uses iPhone’s significant-change location service and visit monitoring, not continuous GPS. iPhone delivers a new position some minutes apart, which is why the crossing appears about five minutes into the drive.</li>
+</ul>
+
+<h2>Limits of this recording</h2>
+<ul>
+  <li>It was made in the simulator with simulated positions, not on a drive.</li>
+  <li>The app is in the background here, not closed. On a device iPhone also starts the app for a location change when it is closed; the simulator cannot show that.</li>
+  <li>The middle part is sped up; nothing is cut out.</li>
+</ul>
+
+<p><a href="/countrydays/">Days per Country</a> · <a href="/countrydays/support/">Support</a> · <a href="/countrydays/privacy/">Privacy</a></p>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+</body>
+</html>
