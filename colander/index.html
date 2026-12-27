@@ -23,6 +23,16 @@
 </ul>
 <p>In English, Dutch, Spanish, German and French, with built-in help.</p>
 
+<h2>What it doesn’t do, and why</h2>
+<p>Colander is for the step before the analysis: opening a file, seeing what’s in it, putting it right and saving it. For the analysis itself there is <a href="https://www.r-project.org">R</a>, a free program for statistics and charts that reads CSV files directly.</p>
+<ul>
+  <li><b>No formulas.</b> A CSV file holds only values. A formula can’t be saved in it, only its result. In R, a calculation is a line of code that you keep and run again on the next file.</li>
+  <li><b>No charts or pivot tables.</b> You get column statistics, a histogram and Group By, to check whether the data makes sense. R makes any chart or summary you need from the same file.</li>
+  <li><b>No colours, fonts or pictures.</b> A CSV file can’t store them, so they’d be gone after saving.</li>
+  <li><b>No silent changes.</b> Colander doesn’t turn a product code into a date or drop the zeros at the start of a number. What’s in the file stays as it is until you change it.</li>
+</ul>
+<p>When your file is ready, save it and read it into R.</p>
+
 <h2>Coming in version 1.1.0</h2>
 <ul>
   <li><b>Open Excel workbooks.</b> Open a sheet of an <code>.xlsx</code> or <code>.xlsm</code> workbook as a table. The workbook itself is never changed.</li>
