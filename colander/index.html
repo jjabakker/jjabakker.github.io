@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Colander</title>
-<meta name="description" content="Know your data before you rely on it: Colander opens large CSV files on the Mac, to find and fix invalid values, blanks and duplicates. Use it on its own, or before R or Python.">
+<meta name="description" content="Know your data before you rely on it: Colander opens large CSV files on the Mac, to find and fix invalid values, blanks and duplicates. Use it on its own, or before an analysis in R, Python, GraphPad Prism or SPSS.">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
@@ -14,10 +14,10 @@
 <p>Colander opens CSV files with millions of rows on the Mac, so you can see what’s really in them. Find the invalid values, blanks and duplicates, fix them, and save. Rows you didn’t change stay exactly as they were, byte for byte.</p>
 <p>It opens TSV and other delimited text files too. It doesn’t load the file into memory: it keeps an index of where each row starts, so large files open quickly.</p>
 
-<h2>Use it on its own, or in a pipeline</h2>
+<h2>Use it on its own, or before an analysis</h2>
 <ul>
   <li><b>On its own.</b> Open a file, look through it, sort and filter it, change what you want and save it. You need no other tool.</li>
-  <li><b>In a pipeline.</b> Colander comes before R, Python or another tool: see what’s in the file and put it right before your script reads it. From version 1.2.0, Check also gives your script a list of what it found.</li>
+  <li><b>Before an analysis.</b> Colander comes before packages such as R, Python, GraphPad Prism and SPSS: see what’s in the file, put it right, and open the clean file in the package you use.</li>
 </ul>
 
 <h2>What it does</h2>
@@ -31,10 +31,10 @@
 <p>In English, Dutch, Spanish, German and French, with built-in help.</p>
 
 <h2>What it doesn’t do, and why</h2>
-<p>Colander is for the data itself: opening a file, seeing what’s in it, putting it right and saving it. For an analysis, there’s <a href="https://www.r-project.org">R</a>, or Python.</p>
+<p>Colander doesn’t do data analysis or statistics. Specialised packages such as R, Python, GraphPad Prism and SPSS will always be better at that. Colander comes before them: it helps you get the data right that you put in.</p>
 <ul>
-  <li><b>No formulas.</b> A CSV file holds only values. A formula can’t be saved in it, only its result. In R, a calculation is a line of code that you keep and run again on the next file.</li>
-  <li><b>No charts or pivot tables.</b> You get column statistics, a histogram and Group By, to check whether the data makes sense. R makes any chart or summary you need from the same file.</li>
+  <li><b>No formulas.</b> A CSV file holds only values. A formula can’t be saved in it, only its result.</li>
+  <li><b>No charts or pivot tables.</b> You get column statistics, a histogram and Group By, to check whether the data makes sense. The packages above make better charts and summaries than Colander could.</li>
   <li><b>No colours, fonts or pictures.</b> A CSV file can’t store them, so they’d be gone after saving.</li>
   <li><b>No silent changes.</b> Colander doesn’t turn a product code into a date or drop the zeros at the start of a number. What’s in the file stays as it is until you change it.</li>
 </ul>
@@ -54,7 +54,7 @@
 <ul>
   <li><b>Check: a heads-up about your data.</b> Colander reads the whole file and shows what each column holds and what to look at: values that don’t fit or are far from the others, dates and numbers written in different ways, typing mistakes, repeated values, empty cells, and spaces and characters you can’t see. Click a finding to see its rows. Check would rather point out too much than too little: you decide what’s wrong.</li>
   <li><b>Fix, with a preview.</b> Fix shows what each value would become and in how many cells, and you choose what changes. Nothing changes by itself.</li>
-  <li><b>Findings for your script.</b> Save the findings as a CSV file, with the row, column and value of each, to read in R or Python.</li>
+  <li><b>Findings for your script.</b> Do you work with a script? Save the findings as a CSV file that it can read, with the row, column and value of each.</li>
   <li><b>Show what you did.</b> Save an audit report as a PDF: which file it was, what was found, what you marked as fine, and what was changed. Or save a list of every old and new value.</li>
   <li><b>Select columns by their headings.</b> Click a heading to select the whole column, and Shift-click another to select every column in between. Then delete or hide them all at once.</li>
   <li><b>Fill cells by dragging.</b> Drag the small square at the corner of the selection down, up, left or right to copy the selected values into the cells next to it. Several values repeat as a pattern.</li>
