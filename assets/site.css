@@ -54,3 +54,16 @@ main.wide { max-width: 900px; }
 .card p { margin: 0 0 10px; color: var(--muted); }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9em; padding: 18px 24px; text-align: center; }
 footer a { color: var(--muted); }
+/* An app's own page: icon and name, App Store button, pictures. */
+.app-head { display: flex; gap: 22px; align-items: center; margin-top: 16px; }
+.app-head h1 { margin: 0; }
+.app-head .lead { margin: 4px 0 0; }
+.button { display: inline-block; background: #22396F; color: #fff; text-decoration: none; font-weight: 600; border-radius: 10px; padding: 10px 18px; margin: 6px 8px 6px 0; }
+.shot { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); margin: 20px 0; }
+.shots { display: grid; gap: 16px; grid-template-columns: repeat(2, 1fr); margin: 20px 0; }
+.shots.three { grid-template-columns: repeat(3, 1fr); }
+.shots .shot { margin: 0; }
+@media (max-width: 520px) {
+  .shots { grid-template-columns: 1fr; }
+  .shots.three { gap: 8px; grid-template-columns: repeat(3, 1fr); }
+}

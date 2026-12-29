@@ -3,16 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Colander</title>
-<meta name="description" content="Know your data before you rely on it: Colander opens large CSV files on the Mac, to find and fix invalid values, blanks and duplicates. Use it on its own, or before an analysis in R, Python, GraphPad Prism or SPSS.">
+<title>Colander — know your data before you rely on it</title>
+<meta name="description" content="Know your data before you rely on it: Colander opens large CSV files as a table on Mac, iPhone and iPad. Sort, filter, edit and compare them on the Mac, on their own or before an analysis.">
+<meta property="og:title" content="Colander — CSV files on Mac, iPhone and iPad">
+<meta property="og:description" content="Open CSV files as a table, also when they are large: filter, sort, edit, clean, compare and split.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hansbakkerapps.nl/colander/">
+<meta property="og:image" content="https://hansbakkerapps.nl/assets/icons/colander.png">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
 <header><a href="/">Hans Bakker Apps</a> <span class="app">· Colander</span></header>
 <main>
-<h1>Know your data before you rely on it</h1>
-<p>Colander opens CSV files with millions of rows on the Mac, so you can see what’s really in them. Find the invalid values, blanks and duplicates, fix them, and save. Rows you didn’t change stay exactly as they were, byte for byte.</p>
-<p>It opens TSV and other delimited text files too. It doesn’t load the file into memory: it keeps an index of where each row starts, so large files open quickly.</p>
+<div class="app-head">
+  <img class="app-icon" src="/assets/icons/colander.png" alt="" width="88" height="88">
+  <div>
+    <h1>Colander</h1>
+    <p class="lead">Know your data before you rely on it. For Mac, iPhone and iPad.</p>
+  </div>
+</div>
+
+<p>Colander opens CSV files with millions of rows as a table, so you can see what’s really in them. It opens TSV and other delimited text files too, and sheets of Excel workbooks. It doesn’t load the whole file into memory, so large files open quickly.</p>
+<p>On the Mac you find what’s wrong, put it right and save. Rows you didn’t change stay exactly as they were, byte for byte. On iPhone and iPad you can view, filter and sort.</p>
+
+<p><a class="button" href="https://apps.apple.com/app/id6846056358?platform=mac">Mac App Store</a><a class="button" href="https://apps.apple.com/app/id6846056358?platform=iphone">App Store for iPhone and iPad</a></p>
+
+<img class="shot" src="/assets/colander/mac_filters.webp" width="1520" height="950" alt="Colander on the Mac: a table of 100,000 orders with a list of cities to tick as a filter">
 
 <h2>Use it on its own, or before an analysis</h2>
 <ul>
@@ -20,15 +37,54 @@
   <li><b>Before an analysis.</b> Colander comes before packages such as R, Python, GraphPad Prism and SPSS: see what’s in the file, put it right, and open the clean file in the package you use.</li>
 </ul>
 
-<h2>What it does</h2>
+<h2>On the Mac</h2>
 <ul>
   <li><b>Filter the way Excel does.</b> Filter a column by ticking the values that are actually in it, or with text, number and date conditions. Sort on one column or on several.</li>
   <li><b>Edit and clean.</b> Edit cells in the table or in a record panel, find and replace with regular expressions, trim spaces, change case, split and merge columns, and find and delete duplicate rows.</li>
   <li><b>Read and write any delimited file.</b> Comma, semicolon, tab or pipe; UTF-8, UTF-16 and Windows-1252; decimal point or decimal comma. Save writes your changes and copies the rows you didn’t change byte for byte.</li>
-  <li><b>Split.</b> Split a file by rows, by size or by the values of a column.</li>
-  <li><b>Analyse and convert.</b> Column statistics and Group By, Save As an Excel workbook, print or export as PDF, and Shortcuts actions to convert, split and clean files.</li>
+  <li><b>Open Excel workbooks.</b> See each sheet of an .xlsx or .xlsm file as a table. The workbook itself is never changed: Save makes a new file.</li>
+  <li><b>Compare, combine and split.</b> Compare two versions of a file on a key column, combine several files into one table, and split a file by rows, by size or by the values of a column.</li>
+  <li><b>Summarise and convert.</b> Column statistics and Group By, Save As an Excel workbook, print or export as PDF, and Shortcuts actions to convert, split and clean files.</li>
 </ul>
-<p>In English, Dutch, Spanish, German and French, with built-in help.</p>
+<div class="shots">
+  <img class="shot" src="/assets/colander/mac_compare.webp" width="1520" height="950" loading="lazy" alt="Two versions of a file compared, with the changed values marked">
+  <img class="shot" src="/assets/colander/mac_statistics_group_by.webp" width="1520" height="950" loading="lazy" alt="Statistics of a column, and the totals per city as a new table">
+</div>
+
+<h2>On iPhone and iPad</h2>
+<p>A free viewer that never changes your files.</p>
+<ul>
+  <li><b>The whole table in your hand.</b> Open files from Files, iCloud Drive or another app’s Share button, find text, and tap a row to see all its values.</li>
+  <li><b>Sort, filter and count.</b> Tap a column title to sort, to filter on values or conditions, or to see its statistics.</li>
+  <li><b>Keep your place.</b> A file opens again with the sorting, filters and column widths you left it with. The rows you filtered can be shared as a new file.</li>
+</ul>
+<div class="shots three">
+  <img class="shot" src="/assets/colander/iphone_table.webp" width="660" height="1434" loading="lazy" alt="A CSV file as a table on iPhone">
+  <img class="shot" src="/assets/colander/iphone_filter.webp" width="660" height="1434" loading="lazy" alt="Sorting and filtering a column on iPhone">
+  <img class="shot" src="/assets/colander/iphone_row.webp" width="660" height="1434" loading="lazy" alt="All values of one row on iPhone">
+</div>
+<img class="shot" src="/assets/colander/ipad_table.webp" width="1520" height="1140" loading="lazy" alt="A table on iPad, with recent files on the left and the values of a row on the right">
+
+<h2>Coming in version 1.2.0: Check</h2>
+<p>Dates written in two ways, a weight of 999, “Amsterdm”, a space nobody sees. Choose Check, and Colander reads the whole file and points them out.</p>
+<video class="shot" controls muted playsinline preload="none" width="1920" height="1080" poster="/colander/clips/check.jpg" aria-label="A clip of 29 seconds: Check reads a file of patient visits and lists what to look at"><source src="/colander/clips/check.mp4" type="video/mp4"></video>
+<p><a href="/colander/clips/"><b>See Colander at work: nine short clips</b></a></p>
+<ul>
+  <li><b>A heads-up about your data.</b> Check shows what each column holds and what to look at: values that don’t fit or are far from the others, dates and numbers written in different ways, typing mistakes, repeated values, empty cells, and spaces and characters you can’t see. Click a finding to see its rows. Check would rather point out too much than too little: you decide what’s wrong.</li>
+  <li><b>Fix, with a preview.</b> Fix shows what each value would become and in how many cells, and you choose what changes. Nothing changes by itself.</li>
+  <li><b>Show what you did.</b> Save an audit report as a PDF: which file it was, what was found, what you marked as fine, and what was changed. Or save a list of every old and new value. You see the result before anything is saved.</li>
+  <li><b>Findings for your script.</b> Do you work with a script? Save the findings as a CSV file that it can read, with the row, column and value of each. A Shortcuts action checks new files in the same way.</li>
+</ul>
+
+<h3>Also new in 1.2.0</h3>
+<ul>
+  <li><b>Select columns by their headings.</b> Click a heading to select the whole column, Shift-click to select every column in between, or ⌘-click to pick separate columns. Then sort by them, or delete or hide them.</li>
+  <li><b>Clearer sorting.</b> Sort from the small button in each heading. Colander says that whole rows are sorted, so the values in a row stay together, and warns when a column with mixed dates or numbers is sorted as text.</li>
+  <li><b>Fill many cells at once.</b> Select a range, type a value and press Return, or drag the small square at the corner of the selection.</li>
+  <li><b>Unsaved changes come back.</b> After a crash, Colander offers to restore the changes you hadn’t saved.</li>
+  <li><b>A tutorial with example files.</b> Colander makes a set of example files, and the tutorial takes you through them step by step.</li>
+  <li><b>Open old Excel workbooks.</b> Sheets of <code>.xls</code> files open as a table too.</li>
+</ul>
 
 <h2>What it doesn’t do, and why</h2>
 <p>Colander doesn’t do data analysis or statistics. Specialised packages such as R, Python, GraphPad Prism and SPSS will always be better at that. Colander comes before them: it helps you get the data right that you put in.</p>
@@ -41,32 +97,16 @@
 <p><b>Need a chart?</b> Save your file, then describe the picture you want to an AI assistant such as Claude: “a line per country, with sales per month”. Give it the column names and a few example rows, and it writes the R or Python script for you. You can run that script again on next month’s file.</p>
 <p>Colander itself never sends your data anywhere. If your file is confidential, give the assistant made-up example rows instead of the file.</p>
 
-<h2>Coming in version 1.1.0</h2>
-<ul>
-  <li><b>Open Excel workbooks.</b> Open a sheet of an <code>.xlsx</code> or <code>.xlsm</code> workbook as a table. The workbook itself is never changed.</li>
-  <li><b>Compare and combine files.</b> Compare two versions of a file on a key column, and combine several files into one table.</li>
-  <li><b>Recent files and tabs.</b> A sidebar shows your recent files, and files open as tabs.</li>
-  <li><b>Move and copy cells.</b> Drag the edge of a selection to move it, or hold Option to copy it.</li>
-  <li><b>Undo a sort.</b> Undo takes back a sort too, among the edits you made.</li>
-</ul>
-
-<h2>Coming after that, in version 1.2.0</h2>
-<ul>
-  <li><b>Check: a heads-up about your data.</b> Colander reads the whole file and shows what each column holds and what to look at: values that don’t fit or are far from the others, dates and numbers written in different ways, typing mistakes, repeated values, empty cells, and spaces and characters you can’t see. Click a finding to see its rows. Check would rather point out too much than too little: you decide what’s wrong.</li>
-  <li><b>Fix, with a preview.</b> Fix shows what each value would become and in how many cells, and you choose what changes. Nothing changes by itself.</li>
-  <li><b>Findings for your script.</b> Do you work with a script? Save the findings as a CSV file that it can read, with the row, column and value of each.</li>
-  <li><b>Show what you did.</b> Save an audit report as a PDF: which file it was, what was found, what you marked as fine, and what was changed. Or save a list of every old and new value.</li>
-  <li><b>Select columns by their headings.</b> Click a heading to select the whole column, and Shift-click another to select every column in between. Then delete or hide them all at once.</li>
-  <li><b>Fill cells by dragging.</b> Drag the small square at the corner of the selection down, up, left or right to copy the selected values into the cells next to it. Several values repeat as a pattern.</li>
-  <li><b>Type once, fill them all.</b> Select a range, type a value and press Return: it goes into every selected cell.</li>
-  <li><b>Sort from the heading’s button.</b> Sort Ascending and Sort Descending are in the small button in each heading, together with the filter, and in the heading’s right-click menu.</li>
-  <li><b>Open old Excel workbooks.</b> Sheets of <code>.xls</code> files open as a table too.</li>
-</ul>
-
 <h2>Price</h2>
-<p>Colander is free to download. Opening, viewing, filtering, sorting, Find and column statistics are always free. Editing, saving, cleaning and splitting (and, from version 1.1.0, comparing and combining) need the full version, a one-time in-app purchase with no subscription. You can try them all free for 14 days first.</p>
+<p><b>iPhone and iPad:</b> free, without ads or purchases.</p>
+<p><b>Mac:</b> free to download. Opening, viewing, filtering, sorting, Find and column statistics are always free. Editing, saving, cleaning, comparing, combining and splitting need the full version, a one-time in-app purchase with no subscription. You can try them all free for 14 days first. In version 1.2.0, Check and saving its findings are free too.</p>
 
-<p>Colander collects no data. Apart from App Store purchases, it doesn’t use the network.</p>
+<h2>Good to know</h2>
+<ul>
+  <li><b>Needs</b> macOS 27, iOS 27 or iPadOS 27, or later.</li>
+  <li><b>Languages:</b> the Mac app is in English, Dutch, Spanish, German and French, with built-in help. The iPhone and iPad app is in English.</li>
+  <li><b>Privacy:</b> Colander collects no data. Apart from App Store purchases on the Mac, it makes no internet connections of its own.</li>
+</ul>
 
 <p><a href="/colander/support/">Support</a> · <a href="/colander/privacy/">Privacy</a></p>
 </main>
