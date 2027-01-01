@@ -154,4 +154,5 @@ It has 21 long guides, `UserGuide_<course>_<en|nl|es>.md`, instead of topics, an
 cd ../LinguaMorpha && python3 Scripts/generate_web_guide.py
 ```
 
-3. The checks and the way to publish are in `LinguaMorpha/web/WORKFLOW.md`.
+3. Its clips have their place in `LinguaMorpha/Scripts/clips/clips.json`, and are made as in `Scripts/clips/README.md` there.
+4. The checks and the way to publish are in `LinguaMorpha/web/WORKFLOW.md`.
