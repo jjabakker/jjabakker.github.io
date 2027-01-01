@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adding a study from a backup — MiceFrailty Help</title>
+<meta name="description" content="To bring a study into another lab, you must be in that lab. Choose File → Restore from Backup… and a backup of studies ( MiceFrailty STUDIES BACKUP ….json…">
+<link rel="canonical" href="https://hansbakkerapps.nl/micefrailty/help/adding-a-study/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/micefrailty/">MiceFrailty</a></span></span>
+<nav aria-label="MiceFrailty"><a href="/micefrailty/help/" aria-current="true">Help</a><a href="/micefrailty/support/">Support</a><a href="/micefrailty/privacy/">Privacy</a><a class="get" href="/micefrailty/#get">Get MiceFrailty</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/micefrailty/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/micefrailty/help/what-it-does/">What MiceFrailty does</a></li><li><a href="/micefrailty/help/who-does-what/">Who does what</a></li><li><a href="/micefrailty/help/how-it-fits-together/">How it fits together</a></li><li><a href="/micefrailty/help/mac-or-iphone/">Mac or iPhone: what you do where</a></li><li><a href="/micefrailty/help/getting-started/">Getting started</a></li></ul><h2>Score on iPhone and iPad</h2><ul><li><a href="/micefrailty/help/studies-on-iphone/">Your studies on the iPhone</a></li><li><a href="/micefrailty/help/recording/">Recording an assessment</a></li><li><a href="/micefrailty/help/voice/">Scoring by voice</a></li><li><a href="/micefrailty/help/iphone-settings/">Settings on the iPhone</a></li></ul><h2>Set up on the Mac</h2><ul><li><a href="/micefrailty/help/mac-window/">The Mac window</a></li><li><a href="/micefrailty/help/mice/">Mice</a></li><li><a href="/micefrailty/help/researchers/">Researchers</a></li><li><a href="/micefrailty/help/studies/">Studies</a></li><li><a href="/micefrailty/help/reference/">The reference for weight and temperature</a></li><li><a href="/micefrailty/help/mac-settings/">Settings on the Mac</a></li><li><a href="/micefrailty/help/demo-study/">Demo study</a></li></ul><h2>Look at the results</h2><ul><li><a href="/micefrailty/help/analysis/">Analysis</a></li><li><a href="/micefrailty/help/corrections/">Corrections</a></li><li><a href="/micefrailty/help/exporting/">Exporting for analysis</a></li></ul><h2>Backups</h2><ul><li><a href="/micefrailty/help/keeping-data-safe/">Keeping data safe and correct</a></li><li><a href="/micefrailty/help/backup-and-export/">Backup and export: the rule</a></li><li><a href="/micefrailty/help/backing-up/">Backing up</a></li><li><a href="/micefrailty/help/restoring/">Restoring</a></li><li><a href="/micefrailty/help/adding-a-study/" aria-current="page">Adding a study from a backup</a></li></ul><h2>Your data and iCloud</h2><ul><li><a href="/micefrailty/help/who-keeps-an-assessment/">Who keeps an assessment</a></li><li><a href="/micefrailty/help/leaving-or-closing-a-lab/">Leaving, closing or deleting a lab</a></li><li><a href="/micefrailty/help/sync/">Sync and iCloud</a></li><li><a href="/micefrailty/help/problems/">When something goes wrong</a></li></ul></div>
+</details>
+<article>
+<h1 id="adding-a-study-from-a-backup">Adding a study from a backup</h1>
+<p>To bring a study into another lab, you must be in that lab. Choose <strong>File → Restore from Backup…</strong> and a backup of studies (<em>MiceFrailty STUDIES BACKUP ….json</em>), and click <strong>Add as New Study…</strong> next to the study. A backup of one study works too, and so do export folders made before 26 November 2026, which held a <code>study.json</code>.</p>
+<p><strong>You will be the owner of the study, and that cannot be changed later.</strong> If someone else should own it, let them do this on their own Mac; the lab manager invites them to the lab first (<a href="/micefrailty/help/researchers/">Researchers</a>).</p>
+<p>The Mac first shows what will come in:</p>
+<ul>
+<li>It gets the next <strong>import number</strong> in the lab (the word you see in its name and in the CSV): 1, 2, 3, … never used twice.</li>
+<li>Its mice are always <strong>new mice</strong>, never mixed with mice already in the lab. Each <strong>keeps its mouse ID and label</strong> if both are free in the lab. If one is taken, that mouse gets the import number after both: <em>M001</em> becomes <strong>M001-imp1</strong>, and <em>Kas001</em> becomes <strong>Kas001-imp1</strong>. Its original ID, label and lab stay recorded.</li>
+<li>Everything else comes along and is linked to the new mice: groups, enlistments, assessments with their corrections, and the history.</li>
+<li>The study is named after the original with the number: study 'Diet (import 1)'. It records the file, the original study and lab, when and by whom it was added. You are its owner, and it shows who owned it originally; add members in this lab.</li>
+<li>A study that is in the lab already cannot be added again. The history of each mouse says with which study it came and who added it.</li>
+<li>In the study's CSV (<a href="/micefrailty/help/exporting/">Exporting for analysis</a>), the columns <code>import</code> and <code>original_mouse_id</code> say which mice came in this way, and what they were called before.</li>
+<li>A safety copy of a study left outside its lab (<a href="/micefrailty/help/leaving-or-closing-a-lab/#s7-2b">Studies not in this lab</a>) cannot be added: it holds no data of the mice, since their lab is gone.</li>
+</ul>
+<p><strong>Mice, from a spreadsheet.</strong> <strong>Import Mice from CSV…</strong> adds mice to the register (<a href="/micefrailty/help/mice/">Mice</a>).</p>
+<nav class="onward" aria-label="Previous and next topic"><a href="/micefrailty/help/restoring/">← Restoring</a><a href="/micefrailty/help/who-keeps-an-assessment/">Who keeps an assessment →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

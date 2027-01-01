@@ -8,10 +8,12 @@
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<header><a href="/">Hans Bakker Apps</a> <span class="app">· MiceFrailty</span></header>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/micefrailty/">MiceFrailty</a></span></span>
+<nav aria-label="MiceFrailty"><a href="/micefrailty/help/">Help</a><a href="/micefrailty/support/" aria-current="page">Support</a><a href="/micefrailty/privacy/">Privacy</a><a class="get" href="/micefrailty/#get">Get MiceFrailty</a></nav></header>
 <main>
 <h1>MiceFrailty — Support</h1>
 <p>MiceFrailty records how frail laboratory mice become over time, using the 31-item mouse clinical frailty index (Whitehead et al., 2014). You set up your lab and analyse the results on the Mac, and score mice on the iPhone or iPad, by touch or by voice. Your data stays in your own iCloud.</p>
+<p>This page answers the common questions. Everything else is in <a href="/micefrailty/help/">MiceFrailty Help</a>.</p>
 
 <h2>Getting started</h2>
 <ul>
@@ -41,18 +43,18 @@
 <p>The full frailty index also scores body weight and temperature against the study’s reference (mean and SD per sex). Until the study’s owner fills that in under <b>Edit Reference</b>, the 29 scored items are used, labelled as a partial index.</p>
 
 <h3>How do I back up my data?</h3>
-<p>On the Mac, choose a folder outside iCloud under <b>Backup</b> in the sidebar. The lab manager’s Mac then backs up the lab every week, and each study owner’s Mac backs up their studies. These commands do it straight away, or bring a study back. The menus changed in version 1.1.0; <b>MiceFrailty → About MiceFrailty</b> shows your version.</p>
+<p>On the Mac, choose a folder outside iCloud under <b>Backup</b> in the sidebar. The lab manager’s Mac then backs up the lab every week, and each study owner’s Mac backs up their studies. These commands do it straight away, or bring data back. The menus changed in version 1.1.0; <b>MiceFrailty → About MiceFrailty</b> shows your version.</p>
 <ul>
-  <li><b>Version 1.1.0 and later:</b> <b>File → Back Up Lab</b>, <b>File → Back Up Study</b> and <b>File → Restore Study…</b></li>
-  <li><b>Version 1.0.2 and earlier:</b> <b>Lab → Back Up</b>, <b>Study → Back Up</b> and <b>Study → Restore…</b></li>
+  <li><b>Version 1.1.0 and later:</b> <b>File → Back Up Now</b> and <b>File → Restore from Backup…</b>, for the lab and your studies</li>
+  <li><b>Version 1.0.2 and earlier:</b> <b>Lab → Back Up</b>, <b>Study → Back Up</b> and <b>Study → Restore…</b>; for a lab, <b>Lab Manager → Restore Lab from Backup…</b></li>
 </ul>
-<p>You restore a lab with <b>Lab Manager → Restore Lab from Backup…</b>. On the iPhone or iPad, the lab manager can also make a backup with <b>Settings (gear) → Your lab → Back Up Lab…</b>.</p>
+<p>On the iPhone or iPad, the lab manager can also make a backup, under <b>Settings (gear) → Your lab</b>.</p>
 
 <h3>How do I analyse a study in Excel or R?</h3>
 <p>Export it on the Mac with <b>File → Export Study…</b> (in version 1.0.2 and earlier: <b>Study → Export…</b>).</p>
 
 <h3>How do I delete my data?</h3>
-<p>On the Mac, a study’s owner can delete it (<b>Delete Study…</b>), and the lab manager can close or delete the lab (<b>Lab → Close or Delete Lab…</b>). Both ask you to save a copy first. To remove everything from iCloud: <b>Settings → [your name] → iCloud → Storage</b> (or <b>Manage Account Storage</b>) <b>→ MiceFrailty → Delete Data</b>. This also deletes your lab and your studies for everyone you share them with, and it cannot be undone, so save a backup first.</p>
+<p>On the Mac, a study’s owner can delete it (<b>Delete Study…</b>), and the lab manager can close or delete the lab (in the <b>Lab</b> menu). Both ask you to save a copy first. To remove everything from iCloud: <b>Settings → [your name] → iCloud → Storage</b> (or <b>Manage Account Storage</b>) <b>→ MiceFrailty → Delete Data</b>. This also deletes your lab and your studies for everyone you share them with, and it cannot be undone, so save a backup first.</p>
 
 <h2>Contact support</h2>
 <p>Questions, problems or suggestions: <a href="mailto:micefrailty@hansbakkerapps.nl?subject=MiceFrailty">micefrailty@hansbakkerapps.nl</a>. You will normally get an answer within 1–2 business days.</p>

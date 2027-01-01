@@ -1,0 +1,34 @@
+{
+  "app": "Shelfellows",
+  "slug": "shelfellows",
+  "source": "help-tools/shelfellows-1.1.html",
+  "title": "Shelfellows Help",
+  "description": "How to use Shelfellows: start a library, invite people, add books, and share what you thought of them.",
+  "get": "/shelfellows/#get",
+  "clips": [
+    {
+      "clip": "add-a-book",
+      "upright": true,
+      "after": "and add the book.</li>",
+      "caption": "Add a book from a website: share the page from Safari, and it goes to your library or wish list."
+    },
+    {
+      "clip": "find-your-next-book",
+      "upright": true,
+      "after": "You can combine conditions, for example",
+      "caption": "Find your next book: see only the books that someone gave five stars and you have not read."
+    },
+    {
+      "clip": "say-what-you-thought",
+      "upright": true,
+      "after": "keeps the book for later",
+      "caption": "Say what you thought: give a book stars and write a short comment. The others see it next to their own."
+    },
+    {
+      "clip": "from-wish-to-library",
+      "upright": true,
+      "after": "Its page shows who wished for it",
+      "caption": "From wish to library. For now, the button in the app is called “Bought: Move to Library”, and you can’t fill in a price yet."
+    }
+  ]
+}

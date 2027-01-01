@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checking a file — Colander Help</title>
+<meta name="description" content="Data ▸ Check (⌥⌘K) tells you what is in the file and what your analysis has to deal with. It looks through the whole file, and there is nothing to set up.…">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/checking/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/">Tutorial</a></li><li><a href="/colander/help/basics/">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/">Reading files and format options</a></li><li><a href="/colander/help/filters/">Filters</a></li><li><a href="/colander/help/sorting/">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/" aria-current="page">Checking a file</a></li><li><a href="/colander/help/editing/">Editing</a></li><li><a href="/colander/help/find-and-replace/">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/">Comparing files</a></li><li><a href="/colander/help/combining-files/">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="checking-a-file">Checking a file</h1>
+<div class="onpage"><p>On this page</p><ul><li><a href="#what-it-looks-for">What it looks for</a></li><li><a href="#fixing">Fixing</a></li><li><a href="#look-first-then-save">Look first, then save</a></li><li><a href="#the-audit-report">The audit report</a></li><li><a href="#seeing-invisible-characters">Seeing invisible characters</a></li><li><a href="#what-each-column-holds">What each column holds</a></li><li><a href="#using-the-findings-in-r">Using the findings in R</a></li><li><a href="#what-it-leaves-out">What it leaves out</a></li></ul></div>
+<p>Data ▸ Check (⌥⌘K) tells you what is in the file and what your analysis has to deal with. It looks through the whole
+file, and there is nothing to set up. What it finds appears in a panel at the right, while the rest of a large file is still
+being checked.</p>
+<p>Without the <a href="/colander/help/free-trial-and-purchase/">free trial or the full version</a>, Check tells what the problems are: the column, the
+kind of problem and how many. The values, their rows and everything below come with the trial or the full version.</p>
+<p>The panel opens on <strong>Columns</strong>, with what each column holds (see below). Click <strong>Findings</strong> for the things to look at:</p>
+<ul>
+<li>Click something in the list to show only its rows, with the column marked. Click it again to show all rows.</li>
+<li><strong>Edit ▸ Find ▸ Go to Row…</strong> (⌘L) goes to a row by its number, such as one from a report or from R.</li>
+<li>To see a row in its context, select it and click the line in the list again: the row stays selected, among the rows
+  around it. Or right-click the row and choose Show in Context.</li>
+<li>You can fix a cell in the table: its row stays where it is and the number in the list goes down; what is solved
+  gets a check mark. (In files of more than 10 million rows, or after you clicked Stop, an orange line says that the list may be out of date: click
+  Check Again there.) Saving then offers a new file, so the
+  original stays as it is. To be able to repeat your work, make the corrections in a script instead.</li>
+<li>Is something in the list fine? Click it, then click Not a Problem. It moves to the bottom, doesn't count any more and
+  isn't in the report. It Is a Problem puts it back. This is remembered until you close the window.</li>
+<li><strong>Export ▸ Audit Report</strong> makes a PDF about the file, to keep or to send: see The audit report, below.</li>
+<li><strong>Export ▸ Copy Report</strong> copies the list as text, with the first row numbers of each problem, for whoever made the file.</li>
+</ul>
+<p>Colander changes nothing by itself. Closing the panel shows all rows again. Column filters stay on while you
+check: the panel says so when they can hide some of the rows.</p>
+<figure class="clip" id="clip-check"><video controls muted playsinline preload="none" width="1920" height="1080" poster="/assets/colander/clips/check.jpg" aria-label="Clip without sound. Check: Colander reads the whole file and shows what each column holds, and what to look at."><source src="/assets/colander/clips/check.mp4" type="video/mp4"></video><figcaption>Check: Colander reads the whole file and shows what each column holds, and what to look at.</figcaption></figure>
+<h2 id="what-it-looks-for">What it looks for</h2>
+<ul>
+<li><strong>Values that don't fit the column</strong>: “two” in a column of numbers, “soon” in a column of dates.</li>
+<li><strong>Dates, numbers and yes/no written in another way</strong> than most in the column: 31/12/2025 or 31 Dec 2025 between dates
+  like 2025-12-31, 85,4 between 85.4 and 90.1, Y between yes and no. Also in a column that Colander shows as text
+  because it is so mixed: when more than half of its values are dates, numbers or yes/no, the others are listed.</li>
+<li><strong>Values far from the others</strong>: a weight of 999, a height of 1.78 between heights in centimetres, a birth date in
+  2062. There must be a clear gap between them and the rest. In a long tail that runs on gradually, as amounts and
+  measurements often have, nothing is reported, so look at such a column yourself when it matters.</li>
+<li><strong>Rows with more or fewer values</strong> than the others, often because of a missing quote or delimiter.</li>
+<li><strong>Repeated values</strong> where nearly all values differ, such as an order number that occurs twice.</li>
+<li><strong>Different ways of writing the same word</strong>: NL and nl. The rows with the less common ones are shown.</li>
+<li><strong>Typing mistakes</strong>: a rare value that differs in one letter from a much more frequent one, such as Amsterdm. The
+  value it looks like is shown in brackets.</li>
+<li><strong>Spaces</strong> before or after a value, which make R see two different values.</li>
+<li><strong>Invisible characters</strong>: non-breaking spaces (often from Excel or a website), tabs and characters without width inside a
+  value, and two or more spaces in a row. The values look the same, but R sees different ones.</li>
+<li><strong>Empty cells</strong>, with their share of the rows. A comment column is often mostly empty, which is fine.
+  A column that is empty altogether isn't listed here; the Columns tab calls it Empty.</li>
+<li><strong>Rows with an empty cell</strong>: how many rows have one in any column, when more than one column has them. Click Not a Problem for a column that may be
+  empty, and that column no longer counts here. What remains are the rows to look at. The same is done for spaces.</li>
+<li><strong>Text that stands for no value</strong> in a text column, such as -, ?, n/a, null or unknown.</li>
+</ul>
+<h2 id="fixing">Fixing</h2>
+<p>Fix something in the file when you use Colander on its own, with no script after it. Are you
+going on with a script, in R or Python for example? Then leave the file as it is and let your script make the changes: it does the same again
+with the next version of the file. See Using the findings in R, below.</p>
+<p>Some problems have one sensible answer: spaces, invisible characters, different ways of writing, typing mistakes,
+and dates and numbers written in another way than the rest of the column. Click such a line and then <strong>Fix…</strong>. A window shows what each value would become and in how many cells:</p>
+<div class="table"><table style="--first: 1ch">
+<thead>
+<tr>
+<th></th>
+<th>Now</th>
+<th>Becomes</th>
+<th>Cells</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>☑</td>
+<td>Amsterdm</td>
+<td>Amsterdam</td>
+<td>1</td>
+</tr>
+<tr>
+<td>☑</td>
+<td>·Gent</td>
+<td>Gent</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Untick what should stay as it is, then click <strong>Change Cells</strong>. What you left out stays in the list of findings: click <strong>Fix…</strong> again
+for the next set. Nothing changes before that, and one Undo (⌘Z) takes it
+all back. The status bar shows an <strong>Undo</strong> button too, for a short time. Fix… looks at the whole file, also at rows that a filter hides. On a line about rows with spaces it takes all columns
+together.</p>
+<figure class="clip" id="clip-fix"><video controls muted playsinline preload="none" width="1920" height="1080" poster="/assets/colander/clips/fix.jpg" aria-label="Clip without sound. Fix: see what each value would become, and choose what changes."><source src="/assets/colander/clips/fix.mp4" type="video/mp4"></video><figcaption>Fix: see what each value would become, and choose what changes.</figcaption></figure>
+<p><strong>Dates</strong> are written as most in the column are: 17/10/2025 and 17 Oct 2025 become 2025-10-17. A date such as 03/04/2025 can
+be 3 April or 4 March. If there are such dates, Fix… goes in two steps: first the dates that can be read in only one way, then
+these, each with a warning sign and the other date it could be. <strong>Skip</strong> goes on without changing the first ones. When the other dates tell which it is (17/10/2025 can only have the day first), Colander
+proposes that and says why; otherwise such dates stay as they are until you choose <strong>Day first</strong> or <strong>Month first</strong>. Check this
+choice: a wrong one gives a date that looks right. With <strong>Not Now</strong> they stay as they are, and you can come back for them later: Colander
+still knows how the dates were written when you opened the file. A year of two digits is read as R does: 68 is 2068, 69 is 1969.</p>
+<p><strong>Numbers</strong> get the decimal separator of the column: 85,4 becomes 85.4.</p>
+<p>There is no Fix… for a value that is far from the others, an empty cell, a repeated value, or yes and no written in another
+way: there, only you can know what is right.</p>
+<p><strong>Export ▸ List of Changes</strong> at the bottom of the panel makes a table, visits_changes.csv, with a line for
+each change you made, by hand or with Fix…, so you can always show what was done:</p>
+<div class="table"><table style="--first: 4ch">
+<thead>
+<tr>
+<th>row</th>
+<th>column</th>
+<th>old</th>
+<th>new</th>
+<th>change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4914</td>
+<td>site</td>
+<td>Amsterdm</td>
+<td>Amsterdam</td>
+<td>changed</td>
+</tr>
+<tr>
+<td>5020</td>
+<td></td>
+<td></td>
+<td></td>
+<td>row_deleted</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The row numbers are those of the file before the changes. You can make the list before you save the file or after it; then
+it has the changes of the last Save. (For files of more than 10 million rows, make the list first.) A column that you split or merged
+is listed as one added column. The words under change are <code>changed</code>, <code>row_deleted</code>, <code>row_added</code>,
+<code>column_added</code>, <code>column_deleted</code> and <code>column_renamed</code>.</p>
+<h2 id="look-first-then-save">Look first, then save</h2>
+<p>Findings, the overview of the columns and the list of changes open as a table in Colander. Nothing is saved yet: the status bar
+says <strong>Not saved yet</strong>. Look through it, sort or filter it, and choose <strong>Save…</strong> there or File ▸ Save (⌘S) to keep it as a CSV file.
+Or just close it: Colander doesn't ask, as it can make the list again.</p>
+<h2 id="the-audit-report">The audit report</h2>
+<p><strong>Export ▸ Audit Report</strong> makes a PDF, visits_audit.pdf, to keep, send or print. You see its pages first, in a
+window of their own: <strong>Save…</strong> or <strong>Print…</strong> at the top does the rest. Each page has the file's name,
+the date and the page number at the bottom. The report says:</p>
+<ul>
+<li>which file was checked and when: its name, folder, size, date, and its SHA-256 fingerprint. A file with the same fingerprint is
+  exactly the same file (<code>shasum -a 256 visits.csv</code> in Terminal shows it).</li>
+<li>what was found, with the first row numbers, and what you marked Not a Problem.</li>
+<li>what was changed and saved with Colander since you opened the file: each old and new value, for every time you saved. Of
+  each save the first 1,000 changes are listed, and long values are cut off. <strong>List of Changes</strong> has every change of the last save, in full.</li>
+<li>what each column holds.</li>
+</ul>
+<p>The report is about a file as it is on disk. With unsaved changes, Colander asks to save them first, and then makes the report.
+Make it before you close the window: Not a Problem and the changes are remembered until then. The report contains values from your
+file, so treat it like the file itself. For a script, use <strong>Findings</strong> and <strong>List of Changes</strong>.</p>
+<h2 id="seeing-invisible-characters">Seeing invisible characters</h2>
+<p>Click a line about spaces, invisible characters, typing mistakes or ways of writing, and the table marks what can't be
+seen. <strong>View ▸ Show Invisible Characters</strong> does so at any time. The marks are only on the screen: editing, copying and
+saving use the values as they are.</p>
+<div class="table"><table style="--first: 6ch">
+<thead>
+<tr>
+<th>Mark</th>
+<th>Stands for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>·</td>
+<td>A space before or after the value, or one of several in a row</td>
+</tr>
+<tr>
+<td>→</td>
+<td>A tab</td>
+</tr>
+<tr>
+<td>⏎</td>
+<td>A line break (always shown)</td>
+</tr>
+<tr>
+<td>[NBSP]</td>
+<td>A non-breaking space</td>
+</tr>
+<tr>
+<td>[200B]</td>
+<td>Another character, by its Unicode number: this one is a space without width</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A single space between words isn't marked.</p>
+<h2 id="what-each-column-holds">What each column holds</h2>
+<p><strong>Columns</strong>, which the panel opens on, is a list of the columns: the type (text, number, date or yes/no) and what the
+column is probably for. Click a column to go to it.</p>
+<ul>
+<li><strong>Sequence number</strong>: 1, 2, 3 and so on, with how many numbers are missing in between.</li>
+<li><strong>Identifier</strong>: codes or numbers that stand for something, such as an order or a patient.</li>
+<li><strong>Category</strong>: a few values that keep coming back.</li>
+<li><strong>Measurement</strong>: numbers that vary.</li>
+<li><strong>Free text</strong>, <strong>Always the same</strong> and <strong>Empty</strong>.</li>
+</ul>
+<p>This is a guess from the values; the name of the column isn't used. The list also shows the number of different values,
+the lowest and highest value, and the shares that are empty or written in another way. When a column is so mixed that the
+table treats it as text, it says so.</p>
+<p><strong>Export ▸ Overview of the Columns</strong> makes a table with a line for each column, visits_columns.csv. It shows what
+changed when you get a new version of a file:</p>
+<pre><code>library(readr)
+old &lt;- read_csv(&quot;visits_january_columns.csv&quot;)
+new &lt;- read_csv(&quot;visits_february_columns.csv&quot;)
+
+# columns with another type than before
+both &lt;- merge(old, new, by = &quot;column&quot;)
+both[both$type.x != both$type.y, ]
+</code></pre>
+<p>Its columns are <code>column</code>, <code>type</code>, <code>guess</code>, <code>values</code>, <code>empty</code>, <code>different</code>, <code>lowest</code>, <code>highest</code>, <code>other_format</code>,
+<code>not_fitting</code> and <code>missing_numbers</code>. Numbers have a decimal point and dates are written as 2025-12-31.</p>
+<h2 id="using-the-findings-in-r">Using the findings in R</h2>
+<p><strong>Export ▸ Findings</strong> makes a table with a line for each cell in the list, visits_findings.csv. What
+you marked Not a Problem is left out. The file you check isn't changed.</p>
+<div class="table"><table style="--first: 4ch">
+<thead>
+<tr>
+<th>row</th>
+<th>column</th>
+<th>value</th>
+<th>finding</th>
+<th>detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>330</td>
+<td>weight_kg</td>
+<td>999</td>
+<td>outlier</td>
+<td></td>
+</tr>
+<tr>
+<td>4914</td>
+<td>site</td>
+<td>Amsterdm</td>
+<td>typo</td>
+<td>Amsterdam</td>
+</tr>
+<tr>
+<td>3498</td>
+<td></td>
+<td></td>
+<td>too_few_values</td>
+<td>9 instead of 17</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The row numbers don't count the header, as in R. A script can then decide what to do with each finding, and do the
+same again for the next version of the file:</p>
+<pre><code>library(readr)
+visits   &lt;- read_csv(&quot;visits.csv&quot;)
+findings &lt;- read_csv(&quot;visits_findings.csv&quot;)
+
+# look at the rows
+visits[unique(findings$row), ]
+
+# and decide
+bad &lt;- subset(findings, column == &quot;weight_kg&quot; &amp; finding == &quot;outlier&quot;)
+visits$weight_kg[bad$row] &lt;- NA
+</code></pre>
+<p>The words under finding are the same in every language of Colander: <code>not_a_number</code>, <code>not_a_date</code>, <code>not_true_false</code>,
+<code>other_number_format</code>, <code>other_date_format</code>, <code>other_true_false</code>,
+<code>outlier</code>, <code>repeated</code>, <code>spelling</code>, <code>typo</code>, <code>spaces</code>, <code>invisible</code>, <code>no_value</code>, <code>empty</code>, <code>too_few_values</code>, <code>too_many_values</code>.</p>
+<p>Use <code>read_csv</code> from readr when the findings have <code>too_many_values</code>: R's own <code>read.csv</code> splits such a row in two
+without a warning, and then the numbers of all later rows are off.</p>
+<p>For a date or number written in another way, the detail column has it as the others are written. A date such as
+03/04/2025 can be read in two ways, and then both are there: you decide which one is meant.</p>
+<p>For <code>invisible</code>, the detail column names the characters, such as non-breaking space U+00A0.</p>
+<h2 id="what-it-leaves-out">What it leaves out</h2>
+<p>Spaces that most values in a column have are probably meant to be there, and aren't reported. In columns of numbers, dates and yes/no values, NA
+counts as an empty cell, as in R.</p>
+<p>Check can't tell whether a value is right. A wrong price that looks like the others isn't found, and
+a value that is far from the others can be right.</p>
+<p>When a whole column is listed with values that don't fit, its type may be wrong: see
+<a href="/colander/help/reading-files/">format options</a>. To change many cells at once, see <a href="/colander/help/cleaning/">Cleaning</a>.</p>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/statistics-and-group-by/">← Statistics and Group By</a><a href="/colander/help/editing/">Editing →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

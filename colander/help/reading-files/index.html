@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading files and format options — Colander Help</title>
+<meta name="description" content="Colander works out how a file is written: the delimiter, the encoding, whether the first row holds column names, and the decimal separator of number…">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/reading-files/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/">Tutorial</a></li><li><a href="/colander/help/basics/">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/" aria-current="page">Reading files and format options</a></li><li><a href="/colander/help/filters/">Filters</a></li><li><a href="/colander/help/sorting/">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/">Checking a file</a></li><li><a href="/colander/help/editing/">Editing</a></li><li><a href="/colander/help/find-and-replace/">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/">Comparing files</a></li><li><a href="/colander/help/combining-files/">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="reading-files-and-format-options">Reading files and format options</h1>
+<div class="onpage"><p>On this page</p><ul><li><a href="#format-options">Format options</a></li><li><a href="#converting-decimal-separators">Converting decimal separators</a></li><li><a href="#excel-workbooks">Excel workbooks</a></li><li><a href="#rows-that-dont-fit">Rows that don't fit</a></li></ul></div>
+<p>Colander works out how a file is written: the delimiter, the encoding, whether the first row holds
+column names, and the decimal separator of number columns. It also works out each column's type
+(text, number, date or yes/no), which is used for sorting, filters and statistics.</p>
+<h2 id="format-options">Format options</h2>
+<p>Open them with <strong>View ▸ Format Options…</strong> (⇧⌘F) or by clicking the format summary in the status bar.</p>
+<ul>
+<li><strong>Delimiter</strong>: comma, semicolon, tab or pipe — the character between columns.</li>
+<li><strong>Encoding</strong>: UTF-8 or Windows-1252. Try Windows-1252 if letters like é or € look wrong. UTF-16
+  files are recognised by themselves (by their byte order mark or layout), and saving keeps UTF-16.</li>
+<li><strong>Header</strong>: whether the first row has column names.</li>
+<li><strong>Decimal</strong>: point (1.5) or comma (1,5). Used for sorting and number filters.</li>
+</ul>
+<p>A setting marked as a best guess means the file gave no clear sign: check that the table looks right.
+When Colander can't tell whether the first row holds column names, a bar above the table asks:
+answer <strong>Column Names</strong> or <strong>Data</strong>.</p>
+<p>Changing a setting reads the file again with it. The settings can't be changed while there are
+unsaved changes: save or undo them first.</p>
+<h2 id="converting-decimal-separators">Converting decimal separators</h2>
+<p><strong>Data ▸ Clean ▸ Convert Numbers to Decimal Comma…</strong> and <strong>…to Decimal Point…</strong> rewrite the number columns
+with the other separator (1,234.50 becomes 1.234,50). This is an edit: it can be undone and is
+written when you save.</p>
+<h2 id="excel-workbooks">Excel workbooks</h2>
+<p>Colander opens a sheet of an Excel workbook (<code>.xlsx</code>, <code>.xlsm</code> or the older <code>.xls</code>) as a table, the same way as a text file:
+with <strong>File ▸ Open…</strong>, by dragging it onto Colander, or with <strong>Open With</strong> in the Finder.</p>
+<ul>
+<li><strong>Which sheet.</strong> When the workbook has more than one, Colander asks. Each sheet is a table of its own:
+  open the workbook again for another one. Hidden sheets are in the list too; charts aren't.</li>
+<li><strong>The workbook is never changed.</strong> The sheet opens as a new table without a file: <strong>Save</strong> and
+  <strong>Save As</strong> suggest a new workbook; choose <strong>Format: Delimited text</strong> there for a CSV file. The new workbook
+  holds the values, not the formulas, formatting and other sheets of the first one. Colander doesn't write
+  over the workbook you opened, also when you choose its name.</li>
+<li><strong>Values, not their looks.</strong> A formula gives its last result. A number comes without currency sign,
+  thousands separators or rounding: a cell that shows € 1,234.57 can be 1234.5678. Leading zeros that only
+  the formatting adds are gone: 00123 becomes 123, unless the cell holds text.</li>
+<li><strong>Dates</strong> are written as 2026-12-15, with a time as 2026-12-15 13:45:00, whatever the cell showed.</li>
+<li><strong>Merged cells</strong> have their value in the first cell; the others are empty.</li>
+<li>Empty rows and columns around the values are left out; empty rows between them stay.</li>
+</ul>
+<p>What Colander shows is what the workbook holds. When it can't be sure, it doesn't open the sheet, and says
+why. The usual reason is a workbook made by another program that left its formulas for Excel to calculate:
+open it in Excel, save it, and open it in Colander again. Some of these workbooks do have results, but ask to
+be recalculated: the results can be right, out of date or 0. Colander warns you then, and <strong>Show Anyway</strong> opens
+the sheet with the results that are in the file. Damaged workbooks are refused too.</p>
+<p>Not read: workbooks from Excel 95 or earlier, binary workbooks (<code>.xlsb</code>) and workbooks with a password. Open these
+in Excel and save them as <code>.xlsx</code>, without a password. From <strong>Numbers</strong>, use <strong>File ▸ Export To ▸ Excel…</strong>.</p>
+<h2 id="rows-that-dont-fit">Rows that don't fit</h2>
+<p>Rows with more or fewer fields than the others are counted as malformed rows in the status bar.
+Empty lines are skipped.</p>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/basics/">← Basic operations</a><a href="/colander/help/filters/">Filters →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

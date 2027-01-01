@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparing files — Colander Help</title>
+<meta name="description" content="Two versions of the same data, and you want to know what changed: this month&#x27;s export against last month&#x27;s, a file before and after someone edited it,…">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/comparing-files/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/">Tutorial</a></li><li><a href="/colander/help/basics/">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/">Reading files and format options</a></li><li><a href="/colander/help/filters/">Filters</a></li><li><a href="/colander/help/sorting/">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/">Checking a file</a></li><li><a href="/colander/help/editing/">Editing</a></li><li><a href="/colander/help/find-and-replace/">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/" aria-current="page">Comparing files</a></li><li><a href="/colander/help/combining-files/">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="comparing-files">Comparing files</h1>
+<div class="onpage"><p>On this page</p><ul><li><a href="#in-short">In short</a></li><li><a href="#starting-a-comparison">Starting a comparison</a></li><li><a href="#how-rows-are-paired">How rows are paired</a></li><li><a href="#how-columns-are-matched">How columns are matched</a></li><li><a href="#when-values-count-as-equal">When values count as equal</a></li><li><a href="#reading-the-results">Reading the results</a></li><li><a href="#tips">Tips</a></li></ul></div>
+<p>Two versions of the same data, and you want to know what changed: this month's export against last
+month's, a file before and after someone edited it, your copy against a colleague's. Colander puts
+the two files next to each other, row by row, and lists exactly what is different: which values
+changed, which rows were removed, and which were added.</p>
+<h2 id="in-short">In short</h2>
+<ol>
+<li>Open both files, or select them both in the sidebar.</li>
+<li>Start the comparison (see below) and check that the right column is ticked under <strong>Pair rows</strong>,
+   usually an id or a number.</li>
+<li>Click <strong>Compare</strong>. The differences open in a window of their own.</li>
+</ol>
+<figure class="clip" id="clip-compare"><video controls muted playsinline preload="none" width="1920" height="1080" poster="/assets/colander/clips/compare.jpg" aria-label="Clip without sound. Compare: which values changed, and which rows came or went."><source src="/assets/colander/clips/compare.mp4" type="video/mp4"></video><figcaption>Compare: which values changed, and which rows came or went.</figcaption></figure>
+<h2 id="starting-a-comparison">Starting a comparison</h2>
+<p>There are two ways:</p>
+<ul>
+<li><strong>From the sidebar.</strong> Under Recent Files, select two files (click one, ⌘-click the other),
+  right-click and choose <strong>Compare … With …</strong>. The files don't have to be open yet.</li>
+<li><strong>From the menu.</strong> With both files open, go to the window (or tab) of the first file and choose
+  <strong>Data ▸ Compare “…” With</strong>: the menu names that file, which becomes A. The submenu lists the other
+  open files; choose the one to be B. With only one file open, open a second one first.</li>
+</ul>
+<p>The two files are called <strong>A</strong> and <strong>B</strong>. A is the "before", B the "after": a value that changed is
+shown as A's value → B's value. Click <strong>Swap</strong> in the dialog to turn them around. To compare with another
+file, cancel and choose the two files again.</p>
+<p>An open file is compared as you see it in its window, including changes you haven't saved yet.</p>
+<h2 id="how-rows-are-paired">How rows are paired</h2>
+<p>To compare, Colander first has to know which row of A belongs with which row of B.</p>
+<p><strong>By a key column (recommended).</strong> Tick <strong>Pair rows</strong> for a column that identifies a row, such as an
+<code>id</code>, a customer number or a product code. A row of A is then compared with the row of B that has the
+same key, wherever that row is. Sorting a file differently, or inserting a row at the top, makes no
+difference. Colander ticks a column called id, key, code or number for you.</p>
+<p>You can tick more than one column when it takes several to identify a row, for example <code>year</code> and
+<code>month</code>.</p>
+<p><strong>By position.</strong> With nothing ticked, row 1 is compared with row 1, row 2 with row 2, and so on.
+That only works when both files have exactly the same rows in the same order: one inserted row and
+every row after it shows as changed.</p>
+<p>If a key appears more than once in a file, those rows are paired in order (the first with the first)
+and the results tell you how many there were.</p>
+<h2 id="how-columns-are-matched">How columns are matched</h2>
+<p><strong>By name.</strong> Each column of A is compared with the column of B that has the same name, wherever it
+is in the file. Upper and lower case don't matter: <code>Price</code> and <code>price</code> are the same column. So a
+different column order doesn't change the result; Colander does point it out, so it doesn't go
+unnoticed.</p>
+<p>Some situations deserve a closer look, and the dialog shows them in an orange box:</p>
+<div class="table"><table style="--first: 24ch">
+<thead>
+<tr>
+<th>Situation</th>
+<th>What Colander does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A column is in one file only (say a column was added or deleted)</td>
+<td>It can't be compared and is left out. <strong>Compare</strong> asks you first.</td>
+</tr>
+<tr>
+<td>A file has two columns with the same name</td>
+<td>They are compared in order: the first <code>price</code> of A with the first <code>price</code> of B. <strong>Compare</strong> asks you first. In the lists they appear with their position, as “price (column 4)”.</td>
+</tr>
+<tr>
+<td>The columns are in a different order</td>
+<td>Compared by name anyway, each column with the one of the same name. <strong>Compare</strong> asks you first, naming the columns that moved.</td>
+</tr>
+<tr>
+<td>Only one of the files has a header row</td>
+<td>Columns are compared by position (column 1 with column 1), not by name. <strong>Compare</strong> asks you first. When the first row of the other file holds the same names, it is probably a header row too: turn on <strong>Header</strong> in that file's <a href="/colander/help/reading-files/">format options</a> (click its status bar) and compare again.</td>
+</tr>
+<tr>
+<td>The files have no column in common</td>
+<td>There is nothing to compare; Compare stays dimmed.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>When Compare asks, choose <strong>Compare Anyway</strong> to compare the columns that do match, or <strong>Cancel</strong> to
+go back to the dialog.</p>
+<p><strong>Files without a header row</strong> have no column names, so their columns are matched by position:
+column 1 with column 1. The same goes when only one of the two files has a header row. The dialog
+says which it is under <strong>Columns</strong>. When neither file has a header row and a column holds numbers or
+dates in one file but not in the other, the columns probably don't line up (a column more in one file,
+or another order): the dialog warns, and <strong>Compare</strong> asks you first.</p>
+<h2 id="when-values-count-as-equal">When values count as equal</h2>
+<p><strong>Text</strong> must be the same. Two options in the dialog make that less strict:</p>
+<ul>
+<li><strong>Ignore upper and lower case</strong>: <code>Paris</code> and <code>PARIS</code> are equal.</li>
+<li><strong>Ignore spaces at the start and end</strong> (on to begin with): <code>Paris</code> and <code>Paris</code> are equal.</li>
+</ul>
+<p><strong>Numbers</strong> are compared as numbers, so <code>1</code>, <code>1.0</code> and <code>1.00</code> are always equal. Each file's own decimal
+separator is used, so <code>1,5</code> in one file equals <code>1.5</code> in the other. How close two numbers must be is
+set under <strong>Default for numbers</strong>, and a column can have its own in the list of columns:</p>
+<div class="table"><table style="--first: 8ch">
+<thead>
+<tr>
+<th>Setting</th>
+<th>Equal when</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Exactly</strong></td>
+<td>the numbers are the same</td>
+<td>1 and 1.001 differ</td>
+</tr>
+<tr>
+<td><strong>Within ±</strong></td>
+<td>they are at most this far apart</td>
+<td>with ±0.01, 10.004 and 10.01 are equal</td>
+</tr>
+<tr>
+<td><strong>Within %</strong></td>
+<td>they are at most this percentage of the larger number apart</td>
+<td>with 1%, 100 and 101 are equal</td>
+</tr>
+<tr>
+<td><strong>Rounded</strong></td>
+<td>they are the same when rounded to this many decimals</td>
+<td>with 2 decimals, 3.141 and 3.144 are equal (both 3.14)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>That setting is the <strong>default</strong> for all columns with numbers. A column can also have its <strong>own</strong>: in
+the <strong>Columns</strong> list, every column with numbers has a menu next to it. Leave it at <strong>Default</strong>, or
+choose, say, <strong>Exactly</strong> for prices and <strong>Within ±</strong> 0.5 for weights. With many columns, type part of
+a name in <strong>Find a column</strong> to show only the columns you're looking for.</p>
+<p>If column names are long, drag the edge of the comparison dialog to make it wider.</p>
+<h2 id="reading-the-results">Reading the results</h2>
+<p>The top of the results window sums it up: how many rows are the same, how many changed (and how many
+values in them), and how many are only in A or only in B. Below it, one line says how rows were
+paired and when values counted as equal. A second line mentions any columns that weren't compared.</p>
+<p>Each difference gets a row:</p>
+<div class="table"><table style="--first: 13ch">
+<thead>
+<tr>
+<th>Mark</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Orange pencil</td>
+<td>The row is in both files, with different values. A changed value is shown as <del>A's value</del> → <strong>B's value</strong>.</td>
+</tr>
+<tr>
+<td>Red minus</td>
+<td>The row is only in A: it was removed.</td>
+</tr>
+<tr>
+<td>Green plus</td>
+<td>The row is only in B: it was added.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li><strong>All / Changed / Only in A / Only in B</strong> shows one kind of difference at a time.</li>
+<li>Each row shows its row number in A and in B, so you can find it in the files.</li>
+<li>Only the columns with a difference are shown. Tick <strong>Show all compared columns</strong> to see the rest
+  too.</li>
+<li><strong>Export Differences…</strong> saves the list as a CSV file, with each column's value in A and in B, to
+  share or to work on further.</li>
+</ul>
+<p>When nothing differs, the window says so. If some columns weren't compared, it says <strong>No differences
+in the compared columns</strong>: every row matches in the columns both files have.</p>
+<h2 id="tips">Tips</h2>
+<ul>
+<li><strong>Use a key column</strong> whenever the files have one. It's the difference between "these 3 rows changed"
+  and "everything after row 12 changed".</li>
+<li><strong>Big numbers, small noise?</strong> Exported numbers often differ in the last decimal. <strong>Rounded</strong> to 2
+  decimals, or a small <strong>Within ±</strong>, hides that noise without hiding real changes.</li>
+<li><strong>A column renamed between versions</strong> counts as one column removed and another added. Rename it in
+  one of the files (right-click its heading, <strong>Rename Column…</strong>) and compare again.</li>
+<li><strong>Comparing against your own edits:</strong> compare the open file with a copy of the original to see
+  everything you changed before you save.</li>
+</ul>
+<p>Comparing files is part of the full version and the free trial.</p>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/cleaning/">← Cleaning</a><a href="/colander/help/combining-files/">Combining files →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

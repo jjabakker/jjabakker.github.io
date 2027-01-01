@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editing — Colander Help</title>
+<meta name="description" content="Changes are kept on top of the file until you save; the file itself isn&#x27;t touched before that. Changed cells have a small mark in their corner. Every…">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/editing/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/">Tutorial</a></li><li><a href="/colander/help/basics/">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/">Reading files and format options</a></li><li><a href="/colander/help/filters/">Filters</a></li><li><a href="/colander/help/sorting/">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/">Checking a file</a></li><li><a href="/colander/help/editing/" aria-current="page">Editing</a></li><li><a href="/colander/help/find-and-replace/">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/">Comparing files</a></li><li><a href="/colander/help/combining-files/">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="editing">Editing</h1>
+<div class="onpage"><p>On this page</p><ul><li><a href="#cells">Cells</a></li><li><a href="#selecting-matching-rows">Selecting matching rows</a></li><li><a href="#rows">Rows</a></li><li><a href="#columns">Columns</a></li></ul></div>
+<p>Changes are kept on top of the file until you save; the file itself isn't touched before that.
+Changed cells have a small mark in their corner. Every change can be undone with <strong>Edit ▸ Undo</strong> (⌘Z).</p>
+<h2 id="cells">Cells</h2>
+<ul>
+<li>Click a cell to make it the current cell (it gets an outline). Move with the arrow keys, Tab and
+  Shift-Tab.</li>
+<li><strong>Double-click</strong> a cell, or press <strong>Return</strong>, to edit its value. Typing on a cell replaces its value,
+  as in a spreadsheet.</li>
+<li>While editing: <strong>Return</strong> keeps the value and moves down, <strong>Tab</strong> keeps it and moves right
+  (Shift-Tab: left), <strong>Esc</strong> cancels.</li>
+<li><strong>Select a block</strong> of cells across columns: drag from one cell to another, Shift-click a cell in
+  another column, or press Shift-← and Shift-→. The block's cells are tinted on the selected rows;
+  the current cell keeps its outline. Shift-↑ and Shift-↓ add rows, as before.</li>
+<li><strong>To the end of the table:</strong> ⌘⇧↓ extends the selection to the last row and ⌘⇧↑ to the first;
+  ⌘⇧→ and ⌘⇧← extend it to the last or first column. Without Shift, ⌘ with an arrow goes to the
+  first or last row or column.</li>
+<li><strong>A whole column:</strong> click its heading. <strong>Several columns:</strong> click the first heading and Shift-click the
+  last one. <strong>Columns that aren't next to each other:</strong> click the first heading and ⌘-click the others; ⌘-click one again
+  to take it out.</li>
+<li><strong>Delete</strong> clears the selected cells.</li>
+<li><strong>Copy</strong>, <strong>Cut</strong> and <strong>Paste</strong> work with tab-separated text, so you can copy to and from a
+  spreadsheet. Pasting starts at the top left cell of the selection and goes right and down, and the
+  pasted cells become the selection; one value pasted on several selected cells goes into each of
+  them. Pasting past the last row or column adds the rows and columns needed; one Undo takes back
+  the paste with them.</li>
+<li><strong>Copy as Markdown</strong> (Edit menu, ⌥⌘C, or right-click a row) copies the selected cells as a
+  Markdown table, with the column names as its first row. Paste it into notes, a GitHub issue or a
+  chat, where it shows as a table. A | in a value is written as | and a line break as &lt;br&gt;.</li>
+<li><strong>Move cells by dragging:</strong> point at the edge of the selected cells (the pointer becomes a hand; with Option, an arrow with a + for copying)
+  and drag them to another place; hold Option to copy them instead. The cells follow the mouse, and an outline shows where they
+  will land. The rows must be next to each other, and the cells stay inside the table.</li>
+<li><strong>One value in many cells:</strong> select the cells, type the value and press <strong>Return</strong> (or Tab). It goes into
+  all of them; Esc cancels, and one Undo takes it back.</li>
+<li><strong>Fill cells by dragging:</strong> drag the small square at the bottom right corner of the selected cells down,
+  up, left or right. The cells you pass get the same value; several selected cells repeat as a pattern.
+  Values are copied as they are (1 stays 1, it doesn't count on), over what was there. One Undo takes it back.</li>
+<li><strong>Below the last row or right of the last column</strong> you can click any cell of the empty area: it
+  gets an outline. Paste or type there, or double-click it, and the empty rows and columns up to it
+  are added first.</li>
+</ul>
+<figure class="clip" id="clip-edit"><video controls muted playsinline preload="none" width="1920" height="1080" poster="/assets/colander/clips/edit.jpg" aria-label="Clip without sound. Edit: type in a cell, or select all cells with the same value and change them by typing once."><source src="/assets/colander/clips/edit.mp4" type="video/mp4"></video><figcaption>Edit: type in a cell, or select all cells with the same value and change them by typing once.</figcaption></figure>
+<p>When a typed value doesn't fit its column — text in a number column, a number with the other decimal
+separator, a date written differently from the others — Colander asks: use the value written as the
+column writes it, <strong>Keep as Typed</strong>, or <strong>Edit Again</strong>. Values that don't fit their column are shown
+in orange.</p>
+<p>You can also edit values in the record panel (<strong>View ▸ Show Record</strong>, ⌥⌘R).</p>
+<h2 id="selecting-matching-rows">Selecting matching rows</h2>
+<p><strong>Edit ▸ Select Matching</strong> (⇧⌘A), also in a cell's right-click menu, selects every shown row that has
+the same value as the selected rows in the current column. With one row selected on "Peeler" in
+Product, the command is called Select Matching “Peeler” and selects all shown Peeler rows; with
+three rows selected on different values it is Select Matching 3 Values and selects the rows with any
+of them. Values must be exactly the same, including upper and lower case and accents; changed cells
+count with their new value.</p>
+<p>The new selection replaces the old one, the current cell stays in its column, and the table scrolls
+to the first selected row. The status bar says how many rows are selected. Then Copy, Cut, Delete
+(clear) and Paste work on the current column of all those rows — pasting one value puts it into every
+one of them — and Edit ▸ Delete Rows deletes the rows. On large files this works in the background, with progress and a stop button in the status bar.</p>
+<h2 id="rows">Rows</h2>
+<ul>
+<li><strong>Edit ▸ Add Row</strong> (⌘Return) adds an empty row below the selected row (at the end when none is
+  selected) and starts editing it.</li>
+<li><strong>Edit ▸ Delete Rows</strong> (⌘Delete) deletes the selected rows. Select whole rows by clicking their
+  row numbers.</li>
+<li>Right-click a row for Insert Row Above, Insert Row Below and Delete Row.</li>
+</ul>
+<h2 id="columns">Columns</h2>
+<p>From the <strong>Edit</strong> menu (inserting, renaming, deleting) and the <strong>View</strong> menu (hiding, freezing), or by right-clicking a column
+header:</p>
+<ul>
+<li><strong>Insert Column Left / Right</strong>, <strong>Rename Column…</strong>, <strong>Delete Column</strong>.</li>
+<li><strong>Several columns at once:</strong> select them (click the first heading, then Shift-click the last or ⌘-click others), then right-click one of their headings (or use the Edit menu, and the View menu to hide). Delete Column and Hide Column then say <strong>Delete 3 Columns</strong> and
+  <strong>Hide 3 Columns</strong> and take all of them; one Undo brings them back.
+  Copy takes the columns side by side. Pasting several values, dragging cells and filling need columns next to each other;
+  otherwise Colander does nothing.</li>
+<li><strong>Hide Column</strong> hides a column in this window; <strong>Show All Columns</strong> shows them again. The status
+  bar says how many are hidden.</li>
+<li>Drag a column's header to move the column. Drag the line at its right edge to change its width;
+  <strong>double-click</strong> that line to make the column just wide enough for its values (of the rows shown)
+  and its name.</li>
+<li><strong>Freeze Columns ▸ Left, up to Here</strong> keeps the row numbers and the columns from the left up to this one
+  in view while you scroll sideways; a line marks their right edge.</li>
+<li><strong>Freeze Columns ▸ Right, from Here to the End</strong> does the same for this column and those right of it: they
+  stay at the right side of the window, for instance a total or a status at the end of each row. You
+  can freeze columns on both sides at once.</li>
+<li><strong>Freeze Columns ▸ Unfreeze Columns</strong> lets all frozen columns scroll again. Frozen columns work as the others: select,
+  edit, find and move through them with the keyboard. Columns can't be dragged into or out of the
+  frozen ones.</li>
+</ul>
+<p>Hiding, moving and freezing columns only changes this window's view: Save writes the columns as they are in the
+file. <strong>Save As</strong> can write only the columns shown, in the order shown.</p>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/checking/">← Checking a file</a><a href="/colander/help/find-and-replace/">Find &amp; Replace →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

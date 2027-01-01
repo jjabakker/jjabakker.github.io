@@ -1,0 +1,12 @@
+{
+  "app": "Days per Country",
+  "slug": "countrydays",
+  "source": "../CountryDays/App/Views/HelpView.swift",
+  "numbers": "../CountryDays/Core/Sources/CountryDaysCore",
+  "title": "Days per Country Help",
+  "intro": "How the app records your days, what each day counts for, and how to edit and set rules. You find the same text in the app under <b>Settings → How it works</b>. Something not working? See <a href=\"/countrydays/support/\">Support</a>.",
+  "description": "How Days per Country records your days, what each day counts for, and how editing and rules work.",
+  "get": "/countrydays/#get",
+  "get_label": "Coming soon",
+  "clips": []
+}

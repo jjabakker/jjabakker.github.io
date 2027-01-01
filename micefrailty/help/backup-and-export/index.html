@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backup and export: the rule — MiceFrailty Help</title>
+<meta name="description" content="There are two kinds of file, and they are used differently:">
+<link rel="canonical" href="https://hansbakkerapps.nl/micefrailty/help/backup-and-export/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/micefrailty/">MiceFrailty</a></span></span>
+<nav aria-label="MiceFrailty"><a href="/micefrailty/help/" aria-current="true">Help</a><a href="/micefrailty/support/">Support</a><a href="/micefrailty/privacy/">Privacy</a><a class="get" href="/micefrailty/#get">Get MiceFrailty</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/micefrailty/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/micefrailty/help/what-it-does/">What MiceFrailty does</a></li><li><a href="/micefrailty/help/who-does-what/">Who does what</a></li><li><a href="/micefrailty/help/how-it-fits-together/">How it fits together</a></li><li><a href="/micefrailty/help/mac-or-iphone/">Mac or iPhone: what you do where</a></li><li><a href="/micefrailty/help/getting-started/">Getting started</a></li></ul><h2>Score on iPhone and iPad</h2><ul><li><a href="/micefrailty/help/studies-on-iphone/">Your studies on the iPhone</a></li><li><a href="/micefrailty/help/recording/">Recording an assessment</a></li><li><a href="/micefrailty/help/voice/">Scoring by voice</a></li><li><a href="/micefrailty/help/iphone-settings/">Settings on the iPhone</a></li></ul><h2>Set up on the Mac</h2><ul><li><a href="/micefrailty/help/mac-window/">The Mac window</a></li><li><a href="/micefrailty/help/mice/">Mice</a></li><li><a href="/micefrailty/help/researchers/">Researchers</a></li><li><a href="/micefrailty/help/studies/">Studies</a></li><li><a href="/micefrailty/help/reference/">The reference for weight and temperature</a></li><li><a href="/micefrailty/help/mac-settings/">Settings on the Mac</a></li><li><a href="/micefrailty/help/demo-study/">Demo study</a></li></ul><h2>Look at the results</h2><ul><li><a href="/micefrailty/help/analysis/">Analysis</a></li><li><a href="/micefrailty/help/corrections/">Corrections</a></li><li><a href="/micefrailty/help/exporting/">Exporting for analysis</a></li></ul><h2>Backups</h2><ul><li><a href="/micefrailty/help/keeping-data-safe/">Keeping data safe and correct</a></li><li><a href="/micefrailty/help/backup-and-export/" aria-current="page">Backup and export: the rule</a></li><li><a href="/micefrailty/help/backing-up/">Backing up</a></li><li><a href="/micefrailty/help/restoring/">Restoring</a></li><li><a href="/micefrailty/help/adding-a-study/">Adding a study from a backup</a></li></ul><h2>Your data and iCloud</h2><ul><li><a href="/micefrailty/help/who-keeps-an-assessment/">Who keeps an assessment</a></li><li><a href="/micefrailty/help/leaving-or-closing-a-lab/">Leaving, closing or deleting a lab</a></li><li><a href="/micefrailty/help/sync/">Sync and iCloud</a></li><li><a href="/micefrailty/help/problems/">When something goes wrong</a></li></ul></div>
+</details>
+<article>
+<h1 id="backup-and-export-the-rule">Backup and export: the rule</h1>
+<p>There are two kinds of file, and they are used differently:</p>
+<div class="table"><table style="--first: 9ch">
+<thead>
+<tr>
+<th>The file</th>
+<th>What it is</th>
+<th>What you do with it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A <strong>backup</strong></td>
+<td>The complete data, for MiceFrailty</td>
+<td><strong>File → Restore from Backup…</strong> puts it back</td>
+</tr>
+<tr>
+<td>An <strong>export</strong></td>
+<td>Tables (CSV) and PDFs, for people and other programs</td>
+<td>Use it in Excel or R, print it, or give it to a colleague</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>An export is one way: nothing in MiceFrailty reads it back. Only a <strong>backup</strong> keeps your data safe.</p>
+<p><strong>Who backs up what.</strong> The lab and the studies are always in separate files.</p>
+<div class="table"><table style="--first: 16ch">
+<thead>
+<tr>
+<th>You are</th>
+<th>Your backup holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lab manager</td>
+<td>The lab: its mice, the history of the register, the researchers, and which mouse is in which study</td>
+</tr>
+<tr>
+<td>Owner of studies</td>
+<td>All studies you own, with their mice, assessments, corrections and history</td>
+</tr>
+<tr>
+<td>Both</td>
+<td>Both, in two files</td>
+</tr>
+<tr>
+<td>Neither</td>
+<td>Nothing: others back up what you work on</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>What restoring does, and who can do it.</strong></p>
+<div class="table"><table style="--first: 15ch">
+<thead>
+<tr>
+<th>The backup holds</th>
+<th>Where you are</th>
+<th>What happens</th>
+<th>Who can do it</th>
+<th>Who owns it then</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The lab</td>
+<td>In that lab, or without a lab</td>
+<td>The lab goes back as it was</td>
+<td>The lab manager</td>
+<td>The lab manager</td>
+</tr>
+<tr>
+<td>A study</td>
+<td>In its own lab, where it still is</td>
+<td>It goes back as it was, after a safety copy</td>
+<td>Only its owner</td>
+<td>The same owner</td>
+</tr>
+<tr>
+<td>A study</td>
+<td>In its own lab, where it was deleted</td>
+<td>It comes back, with the same mice</td>
+<td>Anyone in the lab</td>
+<td>Whoever does it</td>
+</tr>
+<tr>
+<td>A study</td>
+<td>In another lab</td>
+<td>It is added as a new study, with its mice</td>
+<td>Anyone in that lab</td>
+<td>Whoever does it</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>After losing everything, the lab manager restores the lab first; then each owner restores their own studies.</p>
+<p><strong>Handing a study over</strong> to someone else: make a backup, delete the study, and let the new owner restore that backup on their own Mac. In the same lab it keeps its mice and their IDs. The new owner then clicks <strong>Back Up Now</strong>: from that day only they can back it up, and the earlier owner can no longer restore it. The ownership of a study cannot be changed in any other way.</p>
+<p><strong>If an owner has left for good</strong> without deleting the study, the lab manager first removes them under <strong>Researchers</strong> (<a href="/micefrailty/help/researchers/">Researchers</a>). Then someone in the lab can restore the study from a backup, and owns it. That must be someone who is <strong>not a member of the study</strong>: a member still sees the owner's own copy, so the app refuses. If everyone is a member, nobody can take it over in this way.</p>
+<p><strong>A study is never in a lab twice.</strong> If it is there already, it cannot be added again, whoever tries. If you move a study to another lab, delete it in the old one: the app cannot see that for you, and there would be two versions.</p>
+<p>Everything is in the <strong>File</strong> menu: <strong>Back Up Now</strong> (⌘B), <strong>Restore from Backup…</strong>, <strong>Export Study…</strong> and <strong>Export Mouse PDFs…</strong>. (<strong>Import Mice from CSV…</strong> is something else: it adds mice from a spreadsheet, <a href="/micefrailty/help/mice/">Mice</a>.)</p>
+<p>Next to each backup is a readable copy, with tables and PDFs (<a href="/micefrailty/help/backing-up/">Backing up</a>). It lets you see what is in the backup, also without the app, but the JSON file is what you restore.</p>
+<p>Every file says in its name what it is:</p>
+<div class="table"><table style="--first: 15ch">
+<thead>
+<tr>
+<th>Name begins with</th>
+<th>What it is</th>
+<th>Made</th>
+<th>What you do with it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>MiceFrailty LAB BACKUP</em></td>
+<td>The lab's data, without studies, one JSON file</td>
+<td>Weekly, or <strong>Back Up Now</strong> (<a href="/micefrailty/help/backing-up/">Backing up</a>)</td>
+<td>Keep it. To restore the lab: <strong>File → Restore from Backup…</strong>, or <strong>Lab Manager → Restore from Backup…</strong> on a Mac without a lab (<a href="/micefrailty/help/restoring/">Restoring</a>).</td>
+</tr>
+<tr>
+<td><em>MiceFrailty STUDIES BACKUP</em></td>
+<td>All studies you own, one JSON file</td>
+<td>Weekly, or <strong>Back Up Now</strong> (<a href="/micefrailty/help/backing-up/">Backing up</a>)</td>
+<td>Keep it. To undo changes or bring deleted studies back: <strong>File → Restore from Backup…</strong>; also to bring one into another lab (<a href="/micefrailty/help/restoring/">Restoring</a>, <a href="/micefrailty/help/adding-a-study/">Adding a study from a backup</a>). To analyse, make an export instead.</td>
+</tr>
+<tr>
+<td><em>MiceFrailty STUDY BACKUP</em></td>
+<td>One study, one JSON file</td>
+<td>By the Mac until version 1.1.0 (build 13), and now before deleting a study, leaving or closing a lab</td>
+<td>The same.</td>
+</tr>
+<tr>
+<td><em>MiceFrailty STUDY EXPORT</em></td>
+<td>One study, a folder with <code>assessments.csv</code> and <code>history.csv</code></td>
+<td>By hand: <strong>File → Export Study…</strong></td>
+<td>Analyse <code>assessments.csv</code> in R or Excel, or give it to a colleague (<a href="/micefrailty/help/exporting/">Exporting for analysis</a>).</td>
+</tr>
+<tr>
+<td><em>MiceFrailty STUDY FILES</em></td>
+<td>A folder per study in the lab, with a backup (JSON), and <code>assessments.csv</code> and <code>history.csv</code> unless the study is blind for the lab manager. Of a study the lab manager is not a member of, it holds <strong>only the mice</strong></td>
+<td>Before closing a lab with others in it (<a href="/micefrailty/help/leaving-or-closing-a-lab/#s7-4">Closing a lab with others in it</a>)</td>
+<td>Give each study's folder to its owner. Only a file with the whole study can be added to a new lab (<a href="/micefrailty/help/adding-a-study/">Adding a study from a backup</a>), so owners also make their own backup, before the lab is closed.</td>
+</tr>
+<tr>
+<td><em>MiceFrailty STUDIES before leaving</em></td>
+<td>A folder with a backup of each study you own</td>
+<td>Before leaving a lab (<a href="/micefrailty/help/leaving-or-closing-a-lab/#s7-2">Leaving a lab</a>)</td>
+<td>Keep it. In another lab: <strong>File → Restore from Backup…</strong> (<a href="/micefrailty/help/adding-a-study/">Adding a study from a backup</a>).</td>
+</tr>
+<tr>
+<td><em>MiceFrailty BACKUP</em></td>
+<td>A folder with your lab backup and your studies backup</td>
+<td>By hand, on the iPhone or before deleting your lab (<a href="/micefrailty/help/backing-up/">Backing up</a>, <a href="/micefrailty/help/leaving-or-closing-a-lab/#s7-3">Deleting your own lab</a>)</td>
+<td>The same as those two files; you can choose the whole folder when you restore.</td>
+</tr>
+<tr>
+<td><em>MiceFrailty MOUSE PDFS</em></td>
+<td>A folder with a PDF per assessed mouse</td>
+<td><strong>File → Export Mouse PDFs…</strong> (<a href="/micefrailty/help/backing-up/">Backing up</a>)</td>
+<td>Read, print or keep them. They cannot be restored.</td>
+</tr>
+<tr>
+<td><em>MiceFrailty SAFETY COPY</em></td>
+<td>A copy made when a second lab was found (<a href="/micefrailty/help/leaving-or-closing-a-lab/#s7-2a">Two labs in your iCloud</a>), when your data disappeared from iCloud (<em>removed from iCloud</em>, <a href="/micefrailty/help/sync/">Sync and iCloud</a>), of a study not in a lab (<em>study not in lab</em>, <a href="/micefrailty/help/leaving-or-closing-a-lab/#s7-2b">Studies not in this lab</a>), or of the lab or a study just before it was restored (<a href="/micefrailty/help/restoring/">Restoring</a>)</td>
+<td>Automatically, or <strong>Back Up These Studies…</strong></td>
+<td>Keep it until you are sure nothing is missing. Restore it with <strong>File → Restore from Backup…</strong>; a copy from before a restore undoes that restore. Only <em>study not in lab</em> cannot be restored: it holds no data of the mice, so it is just for reading.</td>
+</tr>
+<tr>
+<td><em>&lt;date time&gt; &lt;study&gt; &lt;mouse&gt; &lt;assessor&gt;.pdf</em></td>
+<td>One assessment as a fixed record</td>
+<td>On saving, with <strong>Assessment PDFs</strong> on (iPhone, <a href="/micefrailty/help/iphone-settings/">Settings</a>), and after a correction with <strong>Correction PDFs</strong> on (Mac, <a href="/micefrailty/help/corrections/">Corrections</a>)</td>
+<td>Keep it as a paper record; print it if needed.</td>
+</tr>
+<tr>
+<td><em>My MiceFrailty assessments.csv</em></td>
+<td>Copies of your assessments kept by an earlier version, as first recorded</td>
+<td><strong>My Assessments → Export as CSV</strong>, only when there are any</td>
+<td>Keep it as your record, or read it in R or Excel (<a href="/micefrailty/help/exporting/">Exporting for analysis</a>).</td>
+</tr>
+<tr>
+<td><em>MiceFrailty UNSENT assessments - …</em></td>
+<td>Assessments that could not be sent, because the study was gone</td>
+<td><strong>Save Copy…</strong> in Sync details or on the welcome screen (<a href="/micefrailty/help/who-keeps-an-assessment/">Who keeps an assessment</a>)</td>
+<td>Give it to the study's owner.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Good practice:</strong></p>
+<ul>
+<li>Let the Mac make the backups, into a folder outside iCloud (an external disk or a network drive), and open the Mac app at least once a week so they run.</li>
+<li>The Mac keeps the last five lab backups and the last five studies backups, and removes older ones. So a deleted study is gone from your backups after five newer ones. Backups of one study, exports, study files and safety copies are never removed: tidy them up yourself when you no longer need them.</li>
+<li>To analyse, always use <code>assessments.csv</code>: it has the corrections applied and the index calculated. The JSON of a backup is for the app.</li>
+<li>Adding a study from a backup never changes what is already in the lab: it always comes in as a new, separate study with its own mice (<a href="/micefrailty/help/adding-a-study/">Adding a study from a backup</a>).</li>
+</ul>
+<nav class="onward" aria-label="Previous and next topic"><a href="/micefrailty/help/keeping-data-safe/">← Keeping data safe and correct</a><a href="/micefrailty/help/backing-up/">Backing up →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

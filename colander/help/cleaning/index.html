@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cleaning — Colander Help</title>
+<meta name="description" content="To see what there is to clean, start with Check : it finds the problems.">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/cleaning/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/">Tutorial</a></li><li><a href="/colander/help/basics/">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/">Reading files and format options</a></li><li><a href="/colander/help/filters/">Filters</a></li><li><a href="/colander/help/sorting/">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/">Checking a file</a></li><li><a href="/colander/help/editing/">Editing</a></li><li><a href="/colander/help/find-and-replace/">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/" aria-current="page">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/">Comparing files</a></li><li><a href="/colander/help/combining-files/">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="cleaning">Cleaning</h1>
+<p>To see what there is to clean, start with <a href="/colander/help/checking/">Check</a>: it finds the problems.</p>
+<p><strong>Data ▸ Clean</strong> has tools for changing many cells at once. They act on the rows shown (after filters) and on the
+selected columns. The menu says which, such as "Trim Spaces in “city”". Trim Spaces also works on all columns, when whole
+rows are selected (click a row number); Change Case and Fill Empty Cells from Above only on columns you selected. Right-click a column header for the same tools on that
+column. Each is one change that a single Undo takes back.</p>
+<ul>
+<li><strong>Trim Spaces</strong> removes spaces, tabs, line breaks and no-break spaces at the start and end of values.</li>
+<li><strong>Change Case</strong>: UPPER CASE, lower case or Title Case (the first letter of each word in upper
+  case, the rest in lower case).</li>
+<li><strong>Fill Empty Cells from Above</strong> gives each empty cell the value of the nearest filled cell above
+  it, in the file's row order. Useful for reports that write a group's name only on its first row.
+  This reads every row, so on large files it works in the background, with progress in the status
+  bar.</li>
+<li><strong>Split Column…</strong> adds columns right of the column with the parts of its values, split at a
+  separator (such as a comma or a space). Colander counts how many parts the values have; with
+  <strong>At most</strong>, the last column keeps the rest of the value. The column itself stays.</li>
+<li><strong>Convert Numbers to Decimal Comma…</strong> and <strong>…to Decimal Point…</strong> rewrite the number columns: see
+  <a href="/colander/help/reading-files/">Reading files</a>.</li>
+<li><strong>Merge Columns…</strong> adds a column with the values of the chosen columns joined by a separator. Empty
+  values are left out. The columns themselves stay.</li>
+</ul>
+<h2 id="duplicates">Duplicates</h2>
+<ul>
+<li><strong>Data ▸ Find Duplicates…</strong> asks which columns must be the same. To find a patient who is in the file twice, tick
+  only the patient column. The window says what will be found. Then only the rows with the same values in those columns
+  are shown, the first of each too, so you can compare them. Sort on the column to have them next to each other.</li>
+<li><strong>All columns</strong> finds only rows that are identical everywhere: one difference, even a space, and a row isn't found. Two rows for
+  the same patient on different dates then don't count.</li>
+<li>Values must be exactly the same, including upper and lower case. <strong>Clear All Filters</strong> shows all rows again.</li>
+<li><strong>Delete Duplicates</strong>, in the bar below the table while these rows are shown, keeps only the first of each.</li>
+</ul>
+<h2 id="invalid-values">Invalid values</h2>
+<p>The <a href="/colander/help/filters/">filter</a> of a number, date or yes/no column lists <strong>(Invalid values)</strong>: the values that
+don't fit the column. Use it to find them and correct or clear them.</p>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/find-and-replace/">← Find &amp; Replace</a><a href="/colander/help/comparing-files/">Comparing files →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

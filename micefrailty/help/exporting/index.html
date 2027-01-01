@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exporting for analysis — MiceFrailty Help</title>
+<meta name="description" content="An export is for working with the data outside MiceFrailty: the assessments and the study&#x27;s history as CSV tables. (PDFs are for reading and printing, not…">
+<link rel="canonical" href="https://hansbakkerapps.nl/micefrailty/help/exporting/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/micefrailty/">MiceFrailty</a></span></span>
+<nav aria-label="MiceFrailty"><a href="/micefrailty/help/" aria-current="true">Help</a><a href="/micefrailty/support/">Support</a><a href="/micefrailty/privacy/">Privacy</a><a class="get" href="/micefrailty/#get">Get MiceFrailty</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/micefrailty/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/micefrailty/help/what-it-does/">What MiceFrailty does</a></li><li><a href="/micefrailty/help/who-does-what/">Who does what</a></li><li><a href="/micefrailty/help/how-it-fits-together/">How it fits together</a></li><li><a href="/micefrailty/help/mac-or-iphone/">Mac or iPhone: what you do where</a></li><li><a href="/micefrailty/help/getting-started/">Getting started</a></li></ul><h2>Score on iPhone and iPad</h2><ul><li><a href="/micefrailty/help/studies-on-iphone/">Your studies on the iPhone</a></li><li><a href="/micefrailty/help/recording/">Recording an assessment</a></li><li><a href="/micefrailty/help/voice/">Scoring by voice</a></li><li><a href="/micefrailty/help/iphone-settings/">Settings on the iPhone</a></li></ul><h2>Set up on the Mac</h2><ul><li><a href="/micefrailty/help/mac-window/">The Mac window</a></li><li><a href="/micefrailty/help/mice/">Mice</a></li><li><a href="/micefrailty/help/researchers/">Researchers</a></li><li><a href="/micefrailty/help/studies/">Studies</a></li><li><a href="/micefrailty/help/reference/">The reference for weight and temperature</a></li><li><a href="/micefrailty/help/mac-settings/">Settings on the Mac</a></li><li><a href="/micefrailty/help/demo-study/">Demo study</a></li></ul><h2>Look at the results</h2><ul><li><a href="/micefrailty/help/analysis/">Analysis</a></li><li><a href="/micefrailty/help/corrections/">Corrections</a></li><li><a href="/micefrailty/help/exporting/" aria-current="page">Exporting for analysis</a></li></ul><h2>Backups</h2><ul><li><a href="/micefrailty/help/keeping-data-safe/">Keeping data safe and correct</a></li><li><a href="/micefrailty/help/backup-and-export/">Backup and export: the rule</a></li><li><a href="/micefrailty/help/backing-up/">Backing up</a></li><li><a href="/micefrailty/help/restoring/">Restoring</a></li><li><a href="/micefrailty/help/adding-a-study/">Adding a study from a backup</a></li></ul><h2>Your data and iCloud</h2><ul><li><a href="/micefrailty/help/who-keeps-an-assessment/">Who keeps an assessment</a></li><li><a href="/micefrailty/help/leaving-or-closing-a-lab/">Leaving, closing or deleting a lab</a></li><li><a href="/micefrailty/help/sync/">Sync and iCloud</a></li><li><a href="/micefrailty/help/problems/">When something goes wrong</a></li></ul></div>
+</details>
+<article>
+<h1 id="exporting-for-analysis">Exporting for analysis</h1>
+<p>An export is for working with the data outside MiceFrailty: the assessments and the study's history as CSV tables. (PDFs are for reading and printing, not for working with the data; see the end of this section.) A study is exported by its owner, or by a member when the study is not blind.</p>
+<p>Open the study first. <strong>File → Export Study…</strong> then asks where to put it, and makes a <strong>folder</strong> there, named for example <em>MiceFrailty STUDY EXPORT Diet 2026-11-26 091500 +0100</em>, with two files (afterwards <strong>Show in Finder</strong> opens it):</p>
+<ul>
+<li><strong><code>assessments.csv</code></strong>: the study's assessments, for analysis. One row per assessment, <strong>with corrections applied</strong>:</li>
+</ul>
+<div class="table"><table style="--first: 24ch">
+<thead>
+<tr>
+<th>Column</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>label</code>, <code>mouse_id</code></td>
+<td>The mouse's label (for example Kas001) and its fixed ID in the lab</td>
+</tr>
+<tr>
+<td><code>group</code>, <code>sex</code>, <code>strain</code>, <code>date_of_birth</code></td>
+<td>The mouse's group in the study, and its data from the register</td>
+</tr>
+<tr>
+<td><code>assessed_at</code></td>
+<td>Date and time of the assessment, in UTC, in ISO format (2026-11-26T09:15:00Z)</td>
+</tr>
+<tr>
+<td><code>age_months</code></td>
+<td>Age at the assessment</td>
+</tr>
+<tr>
+<td><code>assessor</code></td>
+<td>Who scored it</td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td><code>complete</code>, <code>incomplete</code> (items skipped) or <code>void</code> (set aside by a correction)</td>
+</tr>
+<tr>
+<td><code>frailty_index</code></td>
+<td>The index; <code>partial_index</code> as long as the reference for weight and temperature is not complete</td>
+</tr>
+<tr>
+<td>one column per item, such as <code>lossOfFurColour</code></td>
+<td>The score: 0, 0.5 or 1; empty when skipped</td>
+</tr>
+<tr>
+<td><code>body_weight_g</code>, <code>body_temperature_c</code></td>
+<td>The measurements</td>
+</tr>
+<tr>
+<td><code>confirmed_warnings</code></td>
+<td>For example a weight outside the plausible values that the assessor kept</td>
+</tr>
+<tr>
+<td><code>inactive_since</code>, <code>inactive_reason</code></td>
+<td>When and why the mouse became inactive</td>
+</tr>
+<tr>
+<td><code>assessed_at_local</code>, <code>time_zone</code></td>
+<td>The clock time where the assessment was made (2026-11-26T10:15:00) and its time zone (Europe/Amsterdam); empty for assessments made before the app recorded this</td>
+</tr>
+<tr>
+<td>one column per item, such as <code>forelimbGripStrength_note</code></td>
+<td>The note on that item, exactly as typed (with corrections applied); empty without a note</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li><strong><code>history.csv</code></strong>: every change in the study, with <code>date</code>, <code>who</code>, <code>mouse</code>, <code>kind</code> and <code>what</code> (for example a correction with its old and new value and the reason).</li>
+</ul>
+<p><strong>Export CSV…</strong> (study → <strong>Assessments</strong>) saves the same table on its own, as <em>&lt;study&gt; assessments.csv</em>. This is the file for R, Python or Excel. Dates are in ISO format and decimals use a point, so it reads straight into R:</p>
+<pre><code class="language-r">fi &lt;- read.csv(&quot;assessments.csv&quot;)
+fi &lt;- subset(fi, status != &quot;void&quot;)
+</code></pre>
+<p>Void assessments stay in the file, marked <code>void</code> and without an index, so you can see what was set aside; leave them out of an analysis.</p>
+<p>Only if you recorded assessments with version 1.1.0 build 11 or earlier: <strong>Export as CSV…</strong> (on the Mac, <strong>Overview → Your data</strong>; on the iPhone, <strong>Settings → My Assessments</strong>) saves the copies that version kept for you: <code>lab</code>, <code>mouse_id</code>, <code>assessed_at</code>, <code>assessor</code>, <code>recorded_from_study</code>, the item scores, weight, temperature, time zone and notes. They are as first recorded, without corrections, group or index, which are in the study (<a href="/micefrailty/help/who-keeps-an-assessment/">Who keeps an assessment</a>).</p>
+<div class="table"><table style="--first: 24ch">
+<thead>
+<tr>
+<th>You want to…</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>analyse in R, Python or Excel</td>
+<td><strong>Export CSV…</strong> (<code>assessments.csv</code>)</td>
+</tr>
+<tr>
+<td>see what changed, and by whom</td>
+<td><code>history.csv</code> from <strong>Export Study…</strong></td>
+</tr>
+<tr>
+<td>get the lab or a study back as it was, or move a study to another lab</td>
+<td>a backup, to restore (<a href="/micefrailty/help/restoring/">Restoring</a>) or to add a study from (<a href="/micefrailty/help/adding-a-study/">Adding a study from a backup</a>)</td>
+</tr>
+<tr>
+<td>show or print something</td>
+<td><strong>Save as PDF…</strong> (below)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>PDFs: for reading and printing.</strong> A PDF shows data, but is not meant for working with it:</p>
+<ul>
+<li><strong>Save as PDF…</strong> in a study's <strong>Assessments</strong> view, and on its <strong>Charts</strong>: the table or the chart, for a report, a presentation or a meeting.</li>
+<li><strong>Assessment PDFs</strong> (iPhone settings, <a href="/micefrailty/help/iphone-settings/">Settings</a>): a PDF of every assessment you save, as a fixed record.</li>
+<li><strong>Correction PDFs</strong> (Mac settings, <a href="/micefrailty/help/mac-settings/">Settings</a>): a PDF of every assessment after a correction.</li>
+</ul>
+<nav class="onward" aria-label="Previous and next topic"><a href="/micefrailty/help/corrections/">← Corrections</a><a href="/micefrailty/help/keeping-data-safe/">Keeping data safe and correct →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

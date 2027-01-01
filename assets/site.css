@@ -67,3 +67,80 @@ footer a { color: var(--muted); }
   .shots { grid-template-columns: 1fr; }
   .shots.three { gap: 8px; grid-template-columns: repeat(3, 1fr); }
 }
+
+/* ---- Shared by every app: the menu at the top, clips, marketing and help ---- */
+header.nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; }
+header.nav .home { margin-right: auto; }
+header.nav nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; font-size: 0.95em; }
+header.nav nav a { font-weight: 400; color: var(--muted); }
+header.nav nav a:hover, header.nav nav a[aria-current] { color: var(--text); }
+header.nav nav a[aria-current] { font-weight: 600; }
+header.nav nav a.get { background: #22396F; color: #fff; font-weight: 600; border-radius: 8px; padding: 4px 14px; }
+a:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; border-radius: 4px; }
+
+/* A clip: always a still picture first, a caption under it. Upright ones stay narrow. */
+.clip { margin: 22px 0 26px; }
+.clip video { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.clip.upright { max-width: 320px; }
+.clip figcaption { color: var(--muted); font-size: 0.9em; margin-top: 8px; }
+
+/* Marketing */
+.hero { text-align: center; padding-top: 20px; }
+.hero .app-icon { display: block; margin: 0 auto; }
+.hero h1 { font-size: clamp(2em, 6vw, 3.1em); line-height: 1.08; margin: 0.5em auto 0.35em; max-width: 15em; text-wrap: balance; }
+.hero .lead { max-width: 36em; margin: 0 auto 18px; text-wrap: balance; }
+.hero .button { margin: 6px 4px; }
+.small { color: var(--muted); font-size: 0.9em; }
+.pitch h2 { font-size: 1.7em; line-height: 1.2; text-wrap: balance; }
+.tiles { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); margin: 22px 0; }
+.tile { background: var(--card); border-radius: 12px; padding: 16px 18px; }
+.tile h3 { margin: 0 0 4px; }
+.tile p { margin: 0; }
+.tile p + p { margin-top: 8px; }
+.tile .sample { font: 600 1.05em/1.4 ui-monospace, Menlo, monospace; margin: 0 0 8px; color: var(--navy); overflow-wrap: anywhere; }
+
+/* Help: the topics at the left, the text beside them */
+main.help { max-width: 1060px; display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 0 48px; align-items: start; }
+.help .topics { font-size: 0.93em; line-height: 1.35; position: sticky; top: 0; max-height: 100vh; overflow-y: auto; padding: 16px 4px 24px; }
+.help .topics summary { display: none; }
+.help .topics h2 { font-size: 0.85em; color: var(--muted); border: 0; margin: 18px 0 4px; padding: 0 10px; }
+.help .topics ul { list-style: none; margin: 0; padding: 0; }
+.help .topics li a { display: block; color: var(--text); text-decoration: none; border-radius: 7px; padding: 5px 10px; }
+.help .topics li a:hover { background: var(--card); }
+.help .topics li a[aria-current] { background: var(--card); color: var(--navy); font-weight: 600; }
+.help input[type=search] { width: 100%; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; }
+.help .results li { margin: 4px 0; }
+.help .results small { display: block; color: var(--muted); }
+.help article { max-width: 680px; }
+.help article > h1:first-child { margin-top: 0.4em; }
+.help article li { margin: 0.35em 0; }
+.help article code, .help article pre { font-family: ui-monospace, Menlo, monospace; font-size: 0.9em; background: var(--card); border-radius: 5px; }
+.help article code { padding: 1px 5px; overflow-wrap: anywhere; }
+.help article pre { padding: 14px 16px; overflow-x: auto; }
+.help article pre code { padding: 0; font-size: 1em; overflow-wrap: normal; }
+.help .table { overflow-x: auto; margin: 16px 0; }
+.help table { border-collapse: collapse; width: 100%; }
+.help th, .help td { text-align: left; vertical-align: top; padding: 8px 14px 8px 0; border-bottom: 1px solid var(--line); }
+/* --first: the longest text in the first column, set by build_help.py */
+.help :is(th, td):first-child { min-width: min(var(--first, 0ch), 32vw); }
+.help .onpage { background: var(--card); border-radius: 10px; padding: 12px 18px; font-size: 0.95em; margin: 18px 0; }
+.help .onpage p { margin: 0 0 4px; font-weight: 600; }
+.help .onpage ul { margin: 0; padding-left: 18px; columns: 2 220px; }
+.help .onward { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line); margin-top: 40px; padding-top: 16px; }
+.help .onward a:last-child { margin-left: auto; text-align: right; }
+@media (max-width: 800px) {
+  main.help { display: block; }
+  .help .topics { position: static; max-height: none; background: var(--card); border-radius: 10px; padding: 12px 14px; }
+  .help .topics summary { display: block; font-weight: 600; cursor: pointer; }
+  .help .topics[open] summary { margin-bottom: 10px; }
+  .help .topics li a[aria-current] { background: var(--bg); }
+}
+
+/* An upright clip or picture with the text beside it */
+.beside { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 0 48px; align-items: center; }
+.beside.turned { grid-template-columns: minmax(0, 1fr) minmax(0, 320px); }
+.beside.turned > figure { order: 2; }
+@media (max-width: 680px) {
+  .beside, .beside.turned { display: flex; flex-direction: column-reverse; align-items: stretch; }
+  .beside .clip.upright { width: 100%; margin-inline: auto; }
+}

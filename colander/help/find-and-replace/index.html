@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find &amp; Replace — Colander Help</title>
+<meta name="description" content="Edit ▸ Find ▸ Find… (⌘F) opens the find bar above the table; Find and Replace… (⌥⌘F) opens it with a replace field. Find searches the rows shown (after…">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/find-and-replace/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/">Tutorial</a></li><li><a href="/colander/help/basics/">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/">Reading files and format options</a></li><li><a href="/colander/help/filters/">Filters</a></li><li><a href="/colander/help/sorting/">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/">Checking a file</a></li><li><a href="/colander/help/editing/">Editing</a></li><li><a href="/colander/help/find-and-replace/" aria-current="page">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/">Comparing files</a></li><li><a href="/colander/help/combining-files/">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="find-replace">Find &amp; Replace</h1>
+<p><strong>Edit ▸ Find ▸ Find…</strong> (⌘F) opens the find bar above the table; <strong>Find and Replace…</strong> (⌥⌘F) opens it
+with a replace field. Find searches the rows shown (after filters), in all columns or one column.</p>
+<ul>
+<li><strong>Find Next</strong> (⌘G) and <strong>Find Previous</strong> (⇧⌘G) go from match to match. Matches are marked in light
+  yellow, the current one in yellow.</li>
+<li><strong>Use Selection for Find</strong> (⌘E) looks for the current cell's value.</li>
+<li><strong>Match Case</strong>: upper and lower case, and accents, must match exactly. Without it, <code>cafe</code> finds
+  <code>Café</code>.</li>
+<li><strong>Whole Cell</strong>: the whole cell must match, not only part of it.</li>
+<li><strong>Regular Expression</strong>: find a pattern (see below).</li>
+<li><strong>Done</strong> or Esc closes the find bar.</li>
+</ul>
+<h2 id="replacing">Replacing</h2>
+<ul>
+<li><strong>Replace</strong> replaces the matches in the current match's cell and goes to the next match.</li>
+<li><strong>Replace All</strong> replaces every match in the rows shown (and the chosen column) as one change,
+  which a single Undo takes back. It is quick, whatever the number of cells.</li>
+</ul>
+<h2 id="regular-expressions">Regular expressions</h2>
+<p>Patterns use ICU syntax, as in most Mac apps. Accents are not ignored in patterns. In the replacement,
+<code>$1</code> is the text of the first group in parentheses, <code>$2</code> the second, and so on; write <code>\$</code> for a
+dollar sign.</p>
+<div class="table"><table style="--first: 23ch">
+<thead>
+<tr>
+<th>Find</th>
+<th>Replace with</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>\d{4}-\d{2}-\d{2}</code></td>
+<td></td>
+<td>Finds dates like 2024-03-15</td>
+</tr>
+<tr>
+<td><code>(\d{2})-(\d{2})-(\d{4})</code></td>
+<td><code>$3-$2-$1</code></td>
+<td>15-03-2024 becomes 2024-03-15</td>
+</tr>
+<tr>
+<td><code>^\s+\|\s+$</code></td>
+<td>(empty)</td>
+<td>Removes spaces at the start and end</td>
+</tr>
+<tr>
+<td><code>\s{2,}</code></td>
+<td><code></code></td>
+<td>Turns runs of spaces into one space</td>
+</tr>
+<tr>
+<td><code>^(\w+), (\w+)$</code></td>
+<td><code>$2 $1</code></td>
+<td>"Lee, Ann" becomes "Ann Lee"</td>
+</tr>
+<tr>
+<td><code>^$</code></td>
+<td><code>(none)</code></td>
+<td>Fills empty cells (with Whole Cell off or on)</td>
+</tr>
+<tr>
+<td><code>[^0-9]</code></td>
+<td>(empty)</td>
+<td>Keeps only the digits</td>
+</tr>
+</tbody>
+</table>
+</div>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/editing/">← Editing</a><a href="/colander/help/cleaning/">Cleaning →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

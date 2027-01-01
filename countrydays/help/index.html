@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Days per Country Help</title>
+<meta name="description" content="How Days per Country records your days, what each day counts for, and how editing and rules work.">
+<link rel="canonical" href="https://hansbakkerapps.nl/countrydays/help/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/countrydays/">Days per Country</a></span></span>
+<nav aria-label="Days per Country"><a href="/countrydays/help/" aria-current="page">Help</a><a href="/countrydays/support/">Support</a><a href="/countrydays/privacy/">Privacy</a><a class="get" href="/countrydays/#get">Coming soon</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>On this page</summary>
+<div class="menu"><h2>On this page</h2><ul><li><a href="#how-the-app-knows-where-you-are">How the app knows where you are</a></li><li><a href="#what-a-day-counts-for">What a day counts for</a></li><li><a href="#editing">Editing</a></li><li><a href="#rules">Rules</a></li><li><a href="#your-record">Your record</a></li></ul></div>
+</details>
+<article>
+<h1>Days per Country Help</h1>
+<p>How the app records your days, what each day counts for, and how to edit and set rules. You find the same text in the app under <b>Settings → How it works</b>. Something not working? See <a href="/countrydays/support/">Support</a>.</p>
+<h2 id="how-the-app-knows-where-you-are">How the app knows where you are</h2>
+<p>iPhone wakes the app when the phone has moved about half a kilometre or changes cell tower, also when the app is closed. That needs location access set to Always.</p>
+<p>For days the phone stays in one place, the app also asks iPhone for a check in the morning and in the evening. iPhone chooses the moment and can skip it, for example in Low Power Mode or after you swipe the app away. It needs Background App Refresh, in iPhone's Settings → General.</p>
+<p>The app then works out the country on the phone itself, from a map of borders it carries. It stores the country, the time and the date. Your position is not stored and never leaves the phone.</p>
+<p>iPhone delivers a new position every five to ten minutes at most, so a crossing shows up some minutes after the border. Passing through a country in a few minutes without stopping can leave no trace: add that day by hand.</p>
+<p>While the phone is off or in flight mode nothing is recorded. Settings → Check log lists every event iPhone gave the app.</p>
+<h2 id="what-a-day-counts-for">What a day counts for</h2>
+<p>A day runs from midnight to midnight in the local time where the phone is. A day on which you were in two countries counts for both.</p>
+<p><b>Seen:</b> the phone was located in that country that day.</p>
+<p><b>Inferred:</b> there was no location check that day, so the app took the country the phone was last known to be in. That is the app's reasoning, not a measurement.</p>
+<p><b>Edited:</b> you entered the day yourself, with a reason.</p>
+<h2 id="editing">Editing</h2>
+<p>Under Days you can add days the phone missed, or change what a day counts for. Every edit asks for a reason.</p>
+<p>An edit adds countries to a day or replaces an inferred country. It cannot remove a country the phone saw: what was measured always counts.</p>
+<p>If a measurement is wrong, for example a position error at a border, add a remark to that day. It changes nothing in the count and travels with the day in the report and the export.</p>
+<p>Every edit and remark is a line in the edit log. Lines cannot be changed or removed.</p>
+<h2 id="rules">Rules</h2>
+<p>Every country is held to staying under 183 days in the default counting period, with a warning at 150, until you give it a rule of its own under Settings → Rules.</p>
+<p>A rule is a number of days, a direction and a period: stay under 90 in a tax year that starts on 6 April, or reach at least 183 in the calendar year.</p>
+<p>A limit to stay under warns when you near it. A target to reach warns when the days the period has left are running short. The warnings are notifications, so allow those.</p>
+<p>A country can have a second rule where two counts apply to you at once, for example one per calendar year and one per any twelve months.</p>
+<p>Which rules apply to you is a question for your tax adviser.</p>
+<h2 id="your-record">Your record</h2>
+<p>The record is kept on the phone and, when you are signed in to iCloud, in your own private iCloud, encrypted. It comes back on a new phone with the same Apple Account.</p>
+<p>The report is a PDF for an accountant or a tax office. The two exports are CSV files for a spreadsheet.</p>
+<p>After the 14-day trial the record is locked until you unlock it with one purchase. Recording goes on in the meantime, so no day is lost.</p>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

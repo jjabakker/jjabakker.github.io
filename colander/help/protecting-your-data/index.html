@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Colander protects your data — Colander Help</title>
+<meta name="description" content="Your file may be the only copy there is. This is what Colander does to keep it safe, and how that is checked.">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/protecting-your-data/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/">Tutorial</a></li><li><a href="/colander/help/basics/">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/">Reading files and format options</a></li><li><a href="/colander/help/filters/">Filters</a></li><li><a href="/colander/help/sorting/">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/">Checking a file</a></li><li><a href="/colander/help/editing/">Editing</a></li><li><a href="/colander/help/find-and-replace/">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/">Comparing files</a></li><li><a href="/colander/help/combining-files/">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/" aria-current="page">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="how-colander-protects-your-data">How Colander protects your data</h1>
+<div class="onpage"><p>On this page</p><ul><li><a href="#your-file">Your file</a></li><li><a href="#your-changes">Your changes</a></li><li><a href="#see-for-yourself">See for yourself</a></li><li><a href="#how-this-is-checked">How this is checked</a></li></ul></div>
+<p>Your file may be the only copy there is. This is what Colander does to keep it safe, and how that is checked.</p>
+<h2 id="your-file">Your file</h2>
+<ul>
+<li><strong>Opening changes nothing.</strong> Look, filter, sort and check as much as you like: Colander only writes to your file when you save.</li>
+<li><strong>Your original can stay.</strong> The first time you save changes, Colander offers to put them in a new file, such as
+  visits_changed.csv. See <a href="/colander/help/saving/">Saving and Save As</a>.</li>
+<li><strong>What you didn't change stays the same.</strong> Change a cell, and every other row is copied byte for byte, with its own quotes
+  and line endings. Adding or deleting a column, or changing many cells at once, for example with Trim Spaces, writes the
+  rows anew: the other values stay the same.</li>
+<li><strong>A save is all or nothing.</strong> Colander first writes the whole new file, and only then puts it in place of the old one. If
+  something goes wrong before that, your file is still as it was.</li>
+</ul>
+<h2 id="your-changes">Your changes</h2>
+<ul>
+<li><strong>Undo goes back to the start.</strong> ⌘Z takes back every change since you opened or last saved the file, one step at a time.</li>
+<li><strong>Colander asks first</strong>: before a window with unsaved changes closes, also when you are still typing in a cell, and before a
+  save replaces what <a href="/colander/help/changes-by-other-programs/">another program</a> changed in the file.</li>
+<li><strong>A file that is open in another tab isn't written over.</strong> Files with the same name show their folder.</li>
+<li><strong>After a crash or a power cut</strong> you can restore your unsaved changes when you open the file again. Colander writes them down
+  a moment after you make them, so the very last ones can be missing.</li>
+</ul>
+<h2 id="see-for-yourself">See for yourself</h2>
+<ul>
+<li><strong><a href="/colander/help/comparing-files/">Data ▸ Compare</a></strong> shows every difference between your original and the changed file.</li>
+<li><strong>The <a href="/colander/help/checking/">audit report</a></strong> lists what you changed and saved, with the old and new values, and the file's
+  SHA-256 fingerprint.</li>
+</ul>
+<h2 id="how-this-is-checked">How this is checked</h2>
+<p>Each promise on this page has an automatic test, run again before every new version. The hardest is the torture test. It opens a
+file in two windows and does hundreds of random things to it: type, sort, filter, add, delete, clean, undo. After every
+step it compares the table with a second one, kept apart from Colander's own editing. At the end it undoes everything, and
+the file must be the same as the original to the last byte.</p>
+<p>It runs on small files made to be difficult, and has run on real files of up to 474,000 rows.</p>
+<p>No program can promise that nothing will ever go wrong. Keep a backup of files you can't replace, for example with Time Machine.</p>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/printing/">← Printing and PDF</a><a href="/colander/help/changes-by-other-programs/">Changes by other programs →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

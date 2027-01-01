@@ -1,0 +1,26 @@
+{
+  "app": "Colander",
+  "slug": "colander",
+  "source": "../Colander/Help",
+  "title": "Colander Help",
+  "intro": "How everything in Colander for Mac works. On iPhone or iPad? See <a href=\"/colander/support/#on-iphone-and-ipad\">the questions about that app</a>.",
+  "get": "/colander/#get",
+  "groups": {
+    "Start here": ["what-colander-is-for", "getting-started", "tutorial", "basics"],
+    "Look at your data": ["reading-files", "filters", "sorting", "statistics-and-group-by"],
+    "Check and change": ["checking", "editing", "find-and-replace", "cleaning"],
+    "Work with files": ["comparing-files", "combining-files", "splitting-files", "saving", "printing"],
+    "Good to know": ["protecting-your-data", "changes-by-other-programs", "shortcuts", "keyboard-shortcuts", "free-trial-and-purchase"]
+  },
+  "clips": [
+    {"topic": "basics", "clip": "select", "after": "selection never includes rows a filter hides", "caption": "Select: drag over cells, click a heading for the whole column, or select every cell with the same value at once."},
+    {"topic": "editing", "clip": "edit", "after": "all of them; Esc cancels", "caption": "Edit: type in a cell, or select all cells with the same value and change them by typing once."},
+    {"topic": "filters", "clip": "filter", "after": "only occur in hidden rows are listed separately", "caption": "Filter: tick the values you want to see. The other rows are only hidden."},
+    {"topic": "sorting", "clip": "sort", "after": "all rows are sorted", "caption": "Sort: put the largest orders at the top. Whole rows move, so every order stays complete."},
+    {"topic": "sorting", "clip": "mixed-dates", "after": "hides the bar for this column", "caption": "Sort mixed dates: Colander warns you, and Fix writes them in one way. Dates that can be read in two ways get a warning sign."},
+    {"topic": "sorting", "clip": "sort-two-columns", "after": "change their order with the arrows", "caption": "Sort by two columns: first by region, then by total."},
+    {"topic": "checking", "clip": "check", "after": "Colander changes nothing by itself", "caption": "Check: Colander reads the whole file and shows what each column holds, and what to look at."},
+    {"topic": "checking", "clip": "fix", "after": "Nothing changes before that, and one Undo", "caption": "Fix: see what each value would become, and choose what changes."},
+    {"topic": "comparing-files", "clip": "compare", "after": "The differences open in a window of their own", "caption": "Compare: which values changed, and which rows came or went."}
+  ]
+}

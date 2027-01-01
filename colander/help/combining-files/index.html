@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combining files — Colander Help</title>
+<meta name="description" content="Data ▸ Split and Combine ▸ Combine Files… puts the rows of several files one after the other, in a new table: the counterpart of Split File . It starts…">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/combining-files/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/">Tutorial</a></li><li><a href="/colander/help/basics/">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/">Reading files and format options</a></li><li><a href="/colander/help/filters/">Filters</a></li><li><a href="/colander/help/sorting/">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/">Checking a file</a></li><li><a href="/colander/help/editing/">Editing</a></li><li><a href="/colander/help/find-and-replace/">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/">Comparing files</a></li><li><a href="/colander/help/combining-files/" aria-current="page">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="combining-files">Combining files</h1>
+<p><strong>Data ▸ Split and Combine ▸ Combine Files…</strong> puts the rows of several files one after the other, in a new table: the
+counterpart of <a href="/colander/help/splitting-files/">Split File</a>. It starts with the front file; add others with
+<strong>Add Open File</strong> or <strong>Add Files…</strong>, and change their order with the arrows. In the sidebar, select
+two or more recent files (⌘-click), right-click and choose <strong>Combine Files…</strong> to start with those.</p>
+<h2 id="when-the-columns-differ">When the columns differ</h2>
+<p>When every file has the same columns in the same order, the rows are simply put together. When they
+don't, Colander says how they differ (a column only some files have, columns in another order, a
+different number of columns, or a header row in only some files) and asks how to line them up:</p>
+<ul>
+<li><strong>By name</strong>: columns with the same name go together, wherever they are in each file. A column some
+  files don't have stays empty for their rows; it comes after the first file's columns. A name used
+  twice in a file pairs in order, the first with the first.</li>
+<li><strong>By position</strong>: column 1 with column 1, and so on, whatever their names. This is the only choice
+  when some files have no header row.</li>
+</ul>
+<h2 id="the-new-table">The new table</h2>
+<ul>
+<li>Of an <strong>Excel workbook</strong> you add, the first sheet is used. For another sheet, open it first and add it with
+  <strong>Add Open File</strong>; in that way you can also combine the sheets of one workbook.</li>
+<li><strong>Add a column with the file name</strong> adds a first column, <em>File</em>, saying which file each row came
+  from.</li>
+<li>The table has the first file's delimiter, its column names and its decimal separator: numbers
+  from files with the other decimal separator are converted. It is in UTF-8, so no characters are
+  lost.</li>
+<li>An open file is combined as shown in its window, with its unsaved changes; filters and sorting
+  don't count, all rows are used.</li>
+<li>The table opens as a new, untitled window: look at it, then <strong>Save</strong> it where you want, or use
+  <strong>Save As</strong> for another format. Combining a large file happens in the background, with progress
+  in the status bar.</li>
+</ul>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/comparing-files/">← Comparing files</a><a href="/colander/help/splitting-files/">Splitting files →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

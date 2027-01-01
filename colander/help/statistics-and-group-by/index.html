@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistics and Group By — Colander Help</title>
+<meta name="description" content="Data ▸ Column Statistics… (⌥⌘I), or Column Statistics… in a column header&#x27;s right-click menu, shows statistics of the current column: the number of rows,…">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/statistics-and-group-by/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/">Tutorial</a></li><li><a href="/colander/help/basics/">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/">Reading files and format options</a></li><li><a href="/colander/help/filters/">Filters</a></li><li><a href="/colander/help/sorting/">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/" aria-current="page">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/">Checking a file</a></li><li><a href="/colander/help/editing/">Editing</a></li><li><a href="/colander/help/find-and-replace/">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/">Comparing files</a></li><li><a href="/colander/help/combining-files/">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="statistics-and-group-by">Statistics and Group By</h1>
+<h2 id="column-statistics">Column statistics</h2>
+<p><strong>Data ▸ Column Statistics…</strong> (⌥⌘I), or <strong>Column Statistics…</strong> in a column header's right-click menu,
+shows statistics of the current column: the number of rows, values, empty cells and different
+values; for number and date columns also the smallest and largest value, the sum (numbers), the mean
+and the median. While filters are active you can choose between the rows shown and all rows.
+<strong>Copy</strong> copies the statistics as text.</p>
+<ul>
+<li><strong>Histogram</strong>: number and date columns show how their values are spread. Numbers are divided into
+  about 20 ranges of a round width (whole numbers one per bar when they are close together); dates
+  are shown by day when they span up to two months, by month up to six years, and otherwise by year.</li>
+<li><strong>Most frequent values</strong>: the ten values that occur most, with how many rows have each and their
+  share of the rows. Click one to show only the rows with that value: it sets the column's value
+  filter (as ticking only that value in the filter popover), and the statistics then show those rows.
+  A column with more than 2,000,000 different values has no list: too many to count each.</li>
+</ul>
+<h2 id="group-by">Group By</h2>
+<p><strong>Group By…</strong> in the statistics makes a new table with a row for each combination of values in the
+columns you choose, such as each country and city. Each row has the number of rows of that group,
+and — when you choose a number column — the sum, mean, smallest and largest of its numbers (empty and
+invalid cells are left out).</p>
+<p>The result opens as a new, untitled document: you can filter and sort it like any other table, and
+save it as a CSV file (File ▸ Save, or Save As). Closing it asks whether to save it.</p>
+<p>Grouping uses the rows shown or all rows, as the statistics do. Columns with more than 2,000,000
+different values can't be grouped by.</p>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/sorting/">← Sorting</a><a href="/colander/help/checking/">Checking a file →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

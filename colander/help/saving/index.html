@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saving and Save As — Colander Help</title>
+<meta name="description" content="File ▸ Save (⌘S) saves your changes. The first time you save changes to a file, Colander asks where they go:">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/saving/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/">Tutorial</a></li><li><a href="/colander/help/basics/">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/">Reading files and format options</a></li><li><a href="/colander/help/filters/">Filters</a></li><li><a href="/colander/help/sorting/">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/">Checking a file</a></li><li><a href="/colander/help/editing/">Editing</a></li><li><a href="/colander/help/find-and-replace/">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/">Comparing files</a></li><li><a href="/colander/help/combining-files/">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/" aria-current="page">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="saving-and-save-as">Saving and Save As</h1>
+<div class="onpage"><p>On this page</p><ul><li><a href="#save">Save</a></li><li><a href="#after-a-crash-or-a-power-cut">After a crash or a power cut</a></li><li><a href="#save-as">Save As</a></li><li><a href="#excel-workbooks">Excel workbooks</a></li><li><a href="#open-in-numbers">Open in Numbers</a></li><li><a href="#limits">Limits</a></li></ul></div>
+<h2 id="save">Save</h2>
+<p><strong>File ▸ Save</strong> (⌘S) saves your changes. The first time you save changes to a file, Colander asks where they go:</p>
+<ul>
+<li><strong>Save as “visits_changed.csv”…</strong> puts them in a new file. The original visits.csv stays as it is, so you can
+  always see what was changed by hand: open both and choose <strong>Data ▸ Compare</strong>. The window goes on with the new file.</li>
+<li><strong>Save and Replace Original</strong> writes them into the file itself.</li>
+</ul>
+<p>After that, ⌘S saves without asking until you close the file. It doesn't ask either in a file whose name already ends
+in _changed, or in one you just made with Save As. Closing a file with changes asks the same question, with <strong>Close Without Saving</strong> to drop the changes.</p>
+<p>Rows you didn't change are copied byte for
+byte, so their quoting and line endings stay exactly as they were; changed and added rows are written
+in the file's own format. Saving writes a new file next to the old one and then swaps it in, so the
+file is never left half-written.</p>
+<p>Save writes all rows in the file's order and all columns, also when this window shows them filtered,
+sorted, hidden or moved.</p>
+<p>A table from an <a href="/colander/help/reading-files/">Excel workbook</a> has no file of its own: Save asks for a name and suggests a
+new workbook.</p>
+<p><strong>File ▸ Revert To Saved</strong> throws your changes away and reads the file again.</p>
+<h2 id="after-a-crash-or-a-power-cut">After a crash or a power cut</h2>
+<p>Colander keeps your unsaved changes in a small file of its own on this Mac, never in your file. When Colander stops before
+you saved, open the file again and choose <strong>Restore</strong> to put the changes back, or <strong>Delete the Changes</strong>. You can't undo the
+restored changes one by one; Revert To Saved drops them all.</p>
+<p>If the file was changed after the crash, Colander can't restore the changes: they could end up in the wrong rows.</p>
+<p>The small file is deleted when you save, or close without saving, and after 30 days if you don't open the file again.
+A new table, or a sheet of an Excel workbook, isn't kept this way until you have saved it once.</p>
+<h2 id="save-as">Save As</h2>
+<p><strong>File ▸ Save As…</strong> (⇧⌘S) writes a copy, with choices under the save panel:</p>
+<ul>
+<li><strong>Delimiter</strong>, <strong>Encoding</strong> (UTF-8, UTF-16 LE or BE, Windows-1252; UTF-8 can get a byte order mark,
+  which helps Excel on Windows), <strong>Decimal</strong> (as in the file, point or comma) and <strong>Include column
+  names</strong>.</li>
+<li><strong>Rows</strong> (with filters or a sort): all rows in file order, or only the rows shown, in the order
+  shown.</li>
+<li><strong>Columns</strong> (with hidden or moved columns): all columns in file order, or only the columns shown,
+  in the order shown.</li>
+</ul>
+<p>Saving without changing these writes an exact copy. Characters that don't exist in Windows-1252 are
+written as "?", and Colander says how many. After Save As the window shows the new file. When you save only the rows or columns shown while
+there are unsaved changes, the new file opens in a tab of its own instead: your changes stay where they are, to save or not.
+Colander doesn't save over a file that is open in another tab: close that one first, or choose another name.</p>
+<h2 id="excel-workbooks">Excel workbooks</h2>
+<p>Choose <strong>Format: Excel Workbook (.xlsx)</strong> under the Save As panel to save a workbook that Excel and
+Numbers open directly. The <strong>Rows</strong> and <strong>Columns</strong> choices work as for CSV (all, or only those
+shown, in the order shown); delimiter, encoding and decimal don't apply.</p>
+<ul>
+<li>Numbers, dates and true/false become real Excel values, read the way Colander reads the column
+  (also numbers with a decimal comma, such as 1.249,50, and dates such as 24.03.2021). Dates show in
+  your Mac's date format. Cells that don't fit their column's type stay text.</li>
+<li>Yes and no stay as written: as Excel values they would show as TRUE and FALSE.</li>
+<li>Numbers with a leading zero (007) or more than 15 digits stay text, so Excel doesn't change them.</li>
+<li>The column names are the first row, in bold, and stay in view while you scroll.</li>
+<li>Text is kept as it is, also text that looks like a formula (=SUM(A1)): it is never calculated.
+  Control characters are kept the way Excel itself writes them; a NUL character is left out.</li>
+<li>Dates before 1 March 1900 stay text: Excel's calendar shows them a day off.</li>
+</ul>
+<p>Excel has limits on rows, columns and cell length: see <strong>Limits</strong> below.</p>
+<p>After saving a workbook the window stays on your file. To see the workbook in Colander, open it: see
+<a href="/colander/help/reading-files/">Reading files</a>.</p>
+<h2 id="open-in-numbers">Open in Numbers</h2>
+<p><strong>File ▸ Open in Numbers</strong> opens the rows and columns this window shows (filtered, sorted, without
+hidden columns, in the order shown) in Numbers, as a new spreadsheet. The header row is in bold.
+Numbers asks for a name when you save it there, as a Numbers document or in another format. With
+<strong>Format: Excel Workbook</strong> chosen in Save As, the panel has an <strong>Open in Numbers</strong> button too; it
+uses the choices made in the panel.</p>
+<ul>
+<li>Numbers holds fewer rows and columns than Excel: see <strong>Limits</strong> below.</li>
+<li>The workbook Colander makes for Numbers is a temporary file. It is removed once Numbers has read it,
+  and at the latest when Colander quits or starts again.</li>
+<li>The command is dimmed when Numbers isn't installed. Numbers is free on the Mac App Store.</li>
+</ul>
+<h2 id="limits">Limits</h2>
+<p>Colander itself opens and saves files of any size. Excel and Numbers can't hold everything a CSV
+file can, so saving a workbook or opening in Numbers has these limits:</p>
+<div class="table"><table style="--first: 15ch">
+<thead>
+<tr>
+<th></th>
+<th>CSV and other text files</th>
+<th>Excel workbook</th>
+<th>Open in Numbers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rows</td>
+<td>No limit</td>
+<td>1,048,576 per sheet, the column names included; more rows go on more sheets</td>
+<td>1,000,000, the column names included</td>
+</tr>
+<tr>
+<td>Columns</td>
+<td>No limit</td>
+<td>16,384</td>
+<td>1,000</td>
+</tr>
+<tr>
+<td>Text in one cell</td>
+<td>No limit</td>
+<td>32,767 characters</td>
+<td>32,767 characters</td>
+</tr>
+<tr>
+<td>Numbers kept as numbers</td>
+<td>All</td>
+<td>Up to 15 digits</td>
+<td>Up to 15 digits</td>
+</tr>
+<tr>
+<td>Dates kept as dates</td>
+<td>All</td>
+<td>From 1 March 1900 to 31 December 9999</td>
+<td>From 1 March 1900 to 31 December 9999</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>What happens when a table goes past a limit:</p>
+<ul>
+<li><strong>Too many rows for Excel:</strong> nothing is lost. The rows continue on Sheet 2, Sheet 3 and so on,
+  each starting with the column names. The Save As panel says how many sheets it will be.</li>
+<li><strong>Too many rows for Numbers:</strong> Colander doesn't open the table in Numbers, and says how many rows
+  are shown. Filter the rows to show fewer, or make smaller files with <strong>Data ▸ Split and Combine ▸ Split File…</strong> and
+  open those one by one. With more than 200,000 rows Numbers becomes slow, so Colander asks before
+  opening.</li>
+<li><strong>Too many columns:</strong> Colander doesn't save the workbook or open it in Numbers. Hide the columns
+  you don't need, then choose <strong>Only the columns shown</strong> in Save As (Open in Numbers always takes
+  only the columns shown). Or save as CSV, which has no limit.</li>
+<li><strong>Long text:</strong> text past 32,767 characters is cut off. Colander tells you how many cells that
+  was; the rest of the row is saved in full.</li>
+<li><strong>Numbers with more than 15 digits, or with a leading zero</strong> (an account number, 007): saved as
+  text, so they look exactly as in your file. As a number, Excel would round them or drop the
+  zeros.</li>
+<li><strong>Dates before 1 March 1900:</strong> saved as text, as written in your file. Excel's calendar counts
+  a 29 February 1900 that never existed, so it would show these dates a day off.</li>
+</ul>
+<p>Saving a large file happens in the background; the status bar shows its progress and has a stop
+button.</p>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/splitting-files/">← Splitting files</a><a href="/colander/help/printing/">Printing and PDF →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

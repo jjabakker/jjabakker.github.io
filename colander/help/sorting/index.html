@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorting — Colander Help</title>
+<meta name="description" content="Click the small button in a column&#x27;s heading and choose Sort Rows Ascending or Sort Rows Descending , or right-click the heading for the same commands. An…">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/sorting/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/">Tutorial</a></li><li><a href="/colander/help/basics/">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/">Reading files and format options</a></li><li><a href="/colander/help/filters/">Filters</a></li><li><a href="/colander/help/sorting/" aria-current="page">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/">Checking a file</a></li><li><a href="/colander/help/editing/">Editing</a></li><li><a href="/colander/help/find-and-replace/">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/">Comparing files</a></li><li><a href="/colander/help/combining-files/">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="sorting">Sorting</h1>
+<div class="onpage"><p>On this page</p><ul><li><a href="#numbers-dates-and-text">Numbers, dates and text</a></li><li><a href="#when-values-change">When values change</a></li><li><a href="#sorting-on-several-columns">Sorting on several columns</a></li><li><a href="#sorting-one-column-on-its-own">Sorting one column on its own</a></li></ul></div>
+<p>Click the small button in a column's heading and choose <strong>Sort Rows Ascending</strong> or <strong>Sort Rows Descending</strong>, or
+right-click the heading for the same commands. An arrow in the heading shows the direction. Click the
+empty heading above the row numbers to go back to the order of the file.</p>
+<p>Colander sorts <strong>whole rows</strong>: the values in a row stay together. The first time you sort, a bar above the table says so.
+It doesn't matter how many cells or rows are selected: all rows are sorted.</p>
+<figure class="clip" id="clip-sort"><video controls muted playsinline preload="none" width="1920" height="1080" poster="/assets/colander/clips/sort.jpg" aria-label="Clip without sound. Sort: put the largest orders at the top. Whole rows move, so every order stays complete."><source src="/assets/colander/clips/sort.mp4" type="video/mp4"></video><figcaption>Sort: put the largest orders at the top. Whole rows move, so every order stays complete.</figcaption></figure>
+<p>Sorting a large file happens in the background; the status bar shows its progress.</p>
+<h2 id="numbers-dates-and-text">Numbers, dates and text</h2>
+<p>Numbers sort as numbers and dates as dates. Values that don't fit, such as "soon" in a column of dates, come after the
+others in the order of the file, and empty cells come last, whether you sort up or down.</p>
+<p>Text sorts ignoring case and accents, with numbers in text in their natural order: item2 comes before item10, and 1 and 01
+count as the same number.</p>
+<p>A column counts as numbers or dates when nearly all its values (95%) are written as such, in the same way. When dates or numbers are
+written in different ways, such as 2025-10-17 and 17/10/2025, the column sorts as text, and that isn't the order of the
+dates. A yellow bar above the table then says so:</p>
+<ul>
+<li><strong>Fix Dates…</strong> or <strong>Fix Numbers…</strong> shows what each value would become, as Fix… in <a href="/colander/help/checking/">Check</a> does. After the change
+  the rows are sorted again, now by date or by number. One Undo (⌘Z) takes back both.</li>
+<li><strong>Undo Sort</strong> puts the rows back in the order they were in.</li>
+<li><strong>×</strong> hides the bar for this column until you open the file again. The status bar keeps saying <strong>as text</strong>.</li>
+</ul>
+<figure class="clip" id="clip-mixed-dates"><video controls muted playsinline preload="none" width="1920" height="1080" poster="/assets/colander/clips/mixed-dates.jpg" aria-label="Clip without sound. Sort mixed dates: Colander warns you, and Fix writes them in one way. Dates that can be read in two ways get a warning sign."><source src="/assets/colander/clips/mixed-dates.mp4" type="video/mp4"></video><figcaption>Sort mixed dates: Colander warns you, and Fix writes them in one way. Dates that can be read in two ways get a warning sign.</figcaption></figure>
+<h2 id="when-values-change">When values change</h2>
+<p>The rows stay where they are when you change values in a sorted column, so that a row doesn't jump away while you work.
+The status bar then shows <strong>Sort Again</strong>. Click it, or choose Sort Rows Ascending or Sort Rows Descending again.</p>
+<h2 id="sorting-on-several-columns">Sorting on several columns</h2>
+<ul>
+<li>Select the columns, the one to sort by first at the start: click its heading and ⌘-click the others. Then right-click one of them and
+  choose <strong>Sort Rows by 2 Columns…</strong>. The Sort window has them in the order you clicked them; there you can still change it.</li>
+<li>Right-click another heading and choose <strong>Add to Sort</strong> to add it as the next sort key: rows with the
+  same value in the first column are sorted by the second, and so on. Choose it again for a key column
+  to reverse its direction.</li>
+<li><strong>Data ▸ Sort…</strong> opens a dialog with the sort keys: choose a column and Ascending or Descending for
+  each, add keys with <strong>Add Column</strong>, remove them with −, and change their order with the arrows.</li>
+</ul>
+<figure class="clip" id="clip-sort-two-columns"><video controls muted playsinline preload="none" width="1920" height="1080" poster="/assets/colander/clips/sort-two-columns.jpg" aria-label="Clip without sound. Sort by two columns: first by region, then by total."><source src="/assets/colander/clips/sort-two-columns.mp4" type="video/mp4"></video><figcaption>Sort by two columns: first by region, then by total.</figcaption></figure>
+<p>With several keys the headers show each key's direction and place (↑1, ↓2), and the status bar lists
+them all, such as "Rows sorted by country ↑, total ↓".</p>
+<p>Sorting changes only how this window shows the rows. Save keeps the file's order; <strong>Save As</strong> can
+write the rows in the order shown.</p>
+<p><strong>Undo</strong> (⌘Z) takes back a sort, one step at a time, among the edits you made: sorted by accident,
+press ⌘Z to get the order before it back. Sorting doesn't count as a change to the file, so it never
+asks you to save.</p>
+<h2 id="sorting-one-column-on-its-own">Sorting one column on its own</h2>
+<p>In a data file each row belongs together: this patient, this date, this weight. Sorting one column on its own would put its
+values in other rows, next to another patient, and nothing in the file would show it. So there is no command for it. (Excel asks
+whether to "expand the selection"; Colander always does.)</p>
+<p>When a column has nothing to do with the others, such as a separate list beside the table, you can still do it:</p>
+<ol>
+<li>Click the column's heading and choose <strong>Edit ▸ Copy</strong> (⌘C).</li>
+<li>Choose <strong>File ▸ New</strong>, click the first cell and choose <strong>Edit ▸ Paste</strong> (⌘V).</li>
+<li>Sort the new table, click the column's heading and copy it again.</li>
+<li>In the first table, click the first cell of the column and paste.</li>
+</ol>
+<p>Clear the filters in the first table first, and go back to the order of the file, so that all rows are there and in their place.
+Undo (⌘Z) takes back the paste.</p>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/filters/">← Filters</a><a href="/colander/help/statistics-and-group-by/">Statistics and Group By →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

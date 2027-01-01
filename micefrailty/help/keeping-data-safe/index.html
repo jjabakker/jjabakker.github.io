@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keeping data safe and correct — MiceFrailty Help</title>
+<meta name="description" content="Keeping data safe and correct">
+<link rel="canonical" href="https://hansbakkerapps.nl/micefrailty/help/keeping-data-safe/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/micefrailty/">MiceFrailty</a></span></span>
+<nav aria-label="MiceFrailty"><a href="/micefrailty/help/" aria-current="true">Help</a><a href="/micefrailty/support/">Support</a><a href="/micefrailty/privacy/">Privacy</a><a class="get" href="/micefrailty/#get">Get MiceFrailty</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/micefrailty/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/micefrailty/help/what-it-does/">What MiceFrailty does</a></li><li><a href="/micefrailty/help/who-does-what/">Who does what</a></li><li><a href="/micefrailty/help/how-it-fits-together/">How it fits together</a></li><li><a href="/micefrailty/help/mac-or-iphone/">Mac or iPhone: what you do where</a></li><li><a href="/micefrailty/help/getting-started/">Getting started</a></li></ul><h2>Score on iPhone and iPad</h2><ul><li><a href="/micefrailty/help/studies-on-iphone/">Your studies on the iPhone</a></li><li><a href="/micefrailty/help/recording/">Recording an assessment</a></li><li><a href="/micefrailty/help/voice/">Scoring by voice</a></li><li><a href="/micefrailty/help/iphone-settings/">Settings on the iPhone</a></li></ul><h2>Set up on the Mac</h2><ul><li><a href="/micefrailty/help/mac-window/">The Mac window</a></li><li><a href="/micefrailty/help/mice/">Mice</a></li><li><a href="/micefrailty/help/researchers/">Researchers</a></li><li><a href="/micefrailty/help/studies/">Studies</a></li><li><a href="/micefrailty/help/reference/">The reference for weight and temperature</a></li><li><a href="/micefrailty/help/mac-settings/">Settings on the Mac</a></li><li><a href="/micefrailty/help/demo-study/">Demo study</a></li></ul><h2>Look at the results</h2><ul><li><a href="/micefrailty/help/analysis/">Analysis</a></li><li><a href="/micefrailty/help/corrections/">Corrections</a></li><li><a href="/micefrailty/help/exporting/">Exporting for analysis</a></li></ul><h2>Backups</h2><ul><li><a href="/micefrailty/help/keeping-data-safe/" aria-current="page">Keeping data safe and correct</a></li><li><a href="/micefrailty/help/backup-and-export/">Backup and export: the rule</a></li><li><a href="/micefrailty/help/backing-up/">Backing up</a></li><li><a href="/micefrailty/help/restoring/">Restoring</a></li><li><a href="/micefrailty/help/adding-a-study/">Adding a study from a backup</a></li></ul><h2>Your data and iCloud</h2><ul><li><a href="/micefrailty/help/who-keeps-an-assessment/">Who keeps an assessment</a></li><li><a href="/micefrailty/help/leaving-or-closing-a-lab/">Leaving, closing or deleting a lab</a></li><li><a href="/micefrailty/help/sync/">Sync and iCloud</a></li><li><a href="/micefrailty/help/problems/">When something goes wrong</a></li></ul></div>
+</details>
+<article>
+<h1 id="keeping-data-safe-and-correct">Keeping data safe and correct</h1>
+<h2 id="s3-1">How data is kept from being lost</h2>
+<ul>
+<li><strong>Every assessment is kept in its study,</strong> in the iCloud of the study's owner, whoever recorded it. There is no second copy with the researcher (<a href="/micefrailty/help/who-keeps-an-assessment/">Who keeps an assessment</a>), so the owner's backups are what protects it (<a href="/micefrailty/help/backing-up/">Backing up</a>).</li>
+<li><strong>Saved assessments are safe without a network.</strong> The iPhone saves an assessment on the device first and sends it when the connection returns. The sync status shows how many changes are still waiting.</li>
+<li><strong>An unfinished assessment is kept too,</strong> on the iPhone or iPad you score on, after every answer (<a href="/micefrailty/help/recording/">Recording an assessment</a>). It is not in iCloud or in a backup until you save it.</li>
+<li><strong>Automatic backups.</strong> While the Mac app is open, it writes a full backup of the lab every week, and of each study you own, to a folder you choose. Choose one outside iCloud, such as an external disk or a network drive. The Mac first fetches the newest data from iCloud, so the backup is up to date. The last five backups are kept, and the Mac warns when the last backup is older than two weeks or no folder is chosen. The lab manager can also make a backup by hand, on the Mac or the iPhone (<a href="/micefrailty/help/backing-up/">Backing up</a>).</li>
+<li><strong>Open formats.</strong> Backups and exports are JSON and CSV files, readable without MiceFrailty, for example in Excel or R (<a href="/micefrailty/help/exporting/">Exporting for analysis</a>).</li>
+<li><strong>A PDF of every assessment, if you want one.</strong> With <strong>Assessment PDFs</strong> switched on (iPhone settings, <a href="/micefrailty/help/iphone-settings/">Settings</a>), every assessment you save is also written as a PDF into a folder you choose, for example in iCloud Drive; on the Mac, <strong>Correction PDFs</strong> does the same after each correction (<a href="/micefrailty/help/corrections/">Corrections</a>). Together they form a paper record of the study, outside the app.</li>
+<li><strong>Deleting a study or a lab requires a backup first:</strong> one made just before, unless you deliberately choose to skip it. You also type its name. Closing a lab with others in it also requires a file for every study (<a href="/micefrailty/help/leaving-or-closing-a-lab/#s7-4">Closing a lab with others in it</a>).</li>
+<li><strong>When something unexpected is found</strong> (two labs in one account, or studies left behind after a lab was closed), the Mac first writes a safety copy, and only then offers to clean up (<a href="/micefrailty/help/leaving-or-closing-a-lab/#s7-2a">Two labs in your iCloud</a>, <a href="/micefrailty/help/leaving-or-closing-a-lab/#s7-2b">Studies not in this lab</a>). Safety copies are never removed automatically.</li>
+<li><strong>Changes to a study can be undone.</strong> <strong>File → Restore from Backup…</strong> puts a study back exactly as it was in a backup, and brings back a study deleted by mistake (<a href="/micefrailty/help/restoring/">Restoring</a>). A safety copy of the study as it is now is saved first, so the restore itself can be undone too.</li>
+<li><strong>Deleting the app is not deleting the data.</strong> Everything comes back from iCloud on reinstalling, or on a new device with the same Apple account.</li>
+</ul>
+<h2 id="s3-2">How the data is kept correct</h2>
+<ul>
+<li><strong>Who, when and from where.</strong> Every assessment records the mouse, the assessor's name, the date and time, and the study it was recorded from. A later change of name does not change saved assessments.</li>
+<li><strong>A saved assessment is never overwritten.</strong> On the iPhone it cannot be changed once saved. On the Mac, the study's owner can correct it (<a href="/micefrailty/help/corrections/">Corrections</a>). Each correction is a new record with who made it, when, the old and the new value and the reason, so the original always remains and the history can be viewed.</li>
+<li><strong>Nothing is deleted, only voided.</strong> An assessment cannot be deleted. It can be marked void, which is itself a logged correction and can be undone. The one exception is restoring a study from a backup (<a href="/micefrailty/help/restoring/">Restoring</a>): assessments recorded after that backup are removed then, by the study's owner only, after seeing exactly which, and after a safety copy that keeps them.</li>
+<li><strong>Checks while scoring.</strong> Only active mice enlisted in the study can be scored. A weight or temperature outside a plausible range is questioned at once. The assessor either corrects it or keeps it, and a kept value is recorded with the confirmed warning.</li>
+<li><strong>One mouse, one study.</strong> A mouse is in one study at a time. If two people enlist the same mouse at the same moment, the first one counts and the other is told.</li>
+<li><strong>Mouse IDs are never reused.</strong> A deleted mouse's ID is not given to a new one, so a history always belongs to one animal.</li>
+<li><strong>History of every change.</strong> The register, every mouse and every assessment have a history on the Mac.</li>
+<li><strong>Blind scoring.</strong> In a blind study, assessors see no groups, ages or earlier scores while scoring.</li>
+<li><strong>Who sees what.</strong> A study and its assessments are shared, through iCloud, only with its members, so others in the lab cannot read them.</li>
+</ul>
+<h2 id="s3-3">Limits you should know</h2>
+<ul>
+<li><strong>Automatic backups only run while the Mac app is open.</strong> Open it regularly, or make a backup by hand.</li>
+<li><strong>Some rules are kept by the app, not by iCloud.</strong> For example, only the owner corrects assessments and only the lab manager adds mice (apart from those that come with a study from a backup, <a href="/micefrailty/help/adding-a-study/">Adding a study from a backup</a>). Members of a study can technically write to it, because they have to save their assessments there. The app keeps these rules, and every change is logged.</li>
+<li><strong>Deleting the app's data in iCloud</strong> (iPhone Settings → [your name] → iCloud) removes it for good, for everyone it is shared with. Only a backup brings it back.</li>
+</ul>
+<nav class="onward" aria-label="Previous and next topic"><a href="/micefrailty/help/exporting/">← Exporting for analysis</a><a href="/micefrailty/help/backup-and-export/">Backup and export: the rule →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

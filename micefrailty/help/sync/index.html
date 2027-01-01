@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sync and iCloud — MiceFrailty Help</title>
+<meta name="description" content="Sync and iCloud">
+<link rel="canonical" href="https://hansbakkerapps.nl/micefrailty/help/sync/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/micefrailty/">MiceFrailty</a></span></span>
+<nav aria-label="MiceFrailty"><a href="/micefrailty/help/" aria-current="true">Help</a><a href="/micefrailty/support/">Support</a><a href="/micefrailty/privacy/">Privacy</a><a class="get" href="/micefrailty/#get">Get MiceFrailty</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/micefrailty/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/micefrailty/help/what-it-does/">What MiceFrailty does</a></li><li><a href="/micefrailty/help/who-does-what/">Who does what</a></li><li><a href="/micefrailty/help/how-it-fits-together/">How it fits together</a></li><li><a href="/micefrailty/help/mac-or-iphone/">Mac or iPhone: what you do where</a></li><li><a href="/micefrailty/help/getting-started/">Getting started</a></li></ul><h2>Score on iPhone and iPad</h2><ul><li><a href="/micefrailty/help/studies-on-iphone/">Your studies on the iPhone</a></li><li><a href="/micefrailty/help/recording/">Recording an assessment</a></li><li><a href="/micefrailty/help/voice/">Scoring by voice</a></li><li><a href="/micefrailty/help/iphone-settings/">Settings on the iPhone</a></li></ul><h2>Set up on the Mac</h2><ul><li><a href="/micefrailty/help/mac-window/">The Mac window</a></li><li><a href="/micefrailty/help/mice/">Mice</a></li><li><a href="/micefrailty/help/researchers/">Researchers</a></li><li><a href="/micefrailty/help/studies/">Studies</a></li><li><a href="/micefrailty/help/reference/">The reference for weight and temperature</a></li><li><a href="/micefrailty/help/mac-settings/">Settings on the Mac</a></li><li><a href="/micefrailty/help/demo-study/">Demo study</a></li></ul><h2>Look at the results</h2><ul><li><a href="/micefrailty/help/analysis/">Analysis</a></li><li><a href="/micefrailty/help/corrections/">Corrections</a></li><li><a href="/micefrailty/help/exporting/">Exporting for analysis</a></li></ul><h2>Backups</h2><ul><li><a href="/micefrailty/help/keeping-data-safe/">Keeping data safe and correct</a></li><li><a href="/micefrailty/help/backup-and-export/">Backup and export: the rule</a></li><li><a href="/micefrailty/help/backing-up/">Backing up</a></li><li><a href="/micefrailty/help/restoring/">Restoring</a></li><li><a href="/micefrailty/help/adding-a-study/">Adding a study from a backup</a></li></ul><h2>Your data and iCloud</h2><ul><li><a href="/micefrailty/help/who-keeps-an-assessment/">Who keeps an assessment</a></li><li><a href="/micefrailty/help/leaving-or-closing-a-lab/">Leaving, closing or deleting a lab</a></li><li><a href="/micefrailty/help/sync/" aria-current="page">Sync and iCloud</a></li><li><a href="/micefrailty/help/problems/">When something goes wrong</a></li></ul></div>
+</details>
+<article>
+<h1 id="sync-and-icloud">Sync and iCloud</h1>
+<ul>
+<li>Changes made elsewhere arrive by themselves within seconds: iCloud tells the apps. Besides that, the apps sync when they come to the front, every 30 seconds while open, and when you ask (pull down on the iPhone, <strong>Sync Now</strong> on the Mac).</li>
+<li>Recording works without a network. The data is sent when the connection returns. The sync status shows how many changes are still waiting.</li>
+<li>Where data is kept: the lab and its mice in the <strong>lab manager's iCloud</strong>; a study with all its assessments, whoever recorded them, in its <strong>owner's iCloud</strong>. Assessments recorded with an earlier version of the app may still be in the lab; they are still shown in their study.</li>
+<li><strong>Another Apple account:</strong> if you sign in with another Apple account, the app puts the data of the earlier account aside on that device and shows the data of the new one. It tells you how many changes were not sent to iCloud yet. Sign in with the earlier account again and open the app: its data comes back by itself and those changes are sent. Do not delete the app before that, because the data put aside is deleted with it.</li>
+<li>If the account changes while the app is open, the app stops sending and fetching, and asks you to close it completely and open it again.</li>
+<li><strong>Your own devices find your data by themselves.</strong> On a new iPhone or Mac signed in to the same Apple account, MiceFrailty finds your lab and studies in iCloud and skips the welcome screen. The first start needs a network connection for that.</li>
+<li><strong>Deleting the app is not deleting your data.</strong> Deleting MiceFrailty from a device only removes that device's copy; reinstalling brings everything back from iCloud. Deleting the app's data in iCloud (<strong>Settings → [your name] → iCloud → Storage (or Manage Account Storage) → MiceFrailty → Delete Data</strong>) is different: it removes what is kept in your iCloud from all your devices, and for everyone you share it with. For a lab manager that is the lab and its mice; for a study owner, their studies and the assessments recorded in them. A backup (<a href="/micefrailty/help/backing-up/">Backing up</a>) brings a lab back.</li>
+<li><strong>If your data disappears from iCloud</strong>, through <strong>Delete Data</strong> or because the encrypted data of your Apple account was reset, MiceFrailty stops using it on your devices as well. Each device that still had the data first puts a <strong>safety copy</strong> aside and tells you. Choose <strong>Save Copy…</strong> in <strong>Sync details</strong>, or on the first screen, to keep it as a folder with backup files, or <strong>Delete Copy…</strong> if you deleted the data on purpose. Nothing goes back to iCloud by itself. To get a lab back, save the copy and use <strong>Lab Manager → Restore from Backup…</strong> on a Mac without a lab; invite the researchers again. Deleting the app deletes its safety copies too. A safety copy does not replace making backups (<a href="/micefrailty/help/backing-up/">Backing up</a>): a device that did not have the data has no copy.</li>
+</ul>
+<nav class="onward" aria-label="Previous and next topic"><a href="/micefrailty/help/leaving-or-closing-a-lab/">← Leaving, closing or deleting a lab</a><a href="/micefrailty/help/problems/">When something goes wrong →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

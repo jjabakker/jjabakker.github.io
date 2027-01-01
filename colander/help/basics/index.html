@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basic operations — Colander Help</title>
+<meta name="description" content="The everyday moves in a table, in one place. The details are in Editing .">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/basics/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/">Tutorial</a></li><li><a href="/colander/help/basics/" aria-current="page">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/">Reading files and format options</a></li><li><a href="/colander/help/filters/">Filters</a></li><li><a href="/colander/help/sorting/">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/">Checking a file</a></li><li><a href="/colander/help/editing/">Editing</a></li><li><a href="/colander/help/find-and-replace/">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/">Comparing files</a></li><li><a href="/colander/help/combining-files/">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="basic-operations">Basic operations</h1>
+<div class="onpage"><p>On this page</p><ul><li><a href="#moving-around">Moving around</a></li><li><a href="#selecting">Selecting</a></li><li><a href="#copy-cut-and-paste">Copy, cut and paste</a></li><li><a href="#editing-a-cell">Editing a cell</a></li><li><a href="#rows-and-columns">Rows and columns</a></li><li><a href="#undo">Undo</a></li><li><a href="#finding-sorting-and-filtering">Finding, sorting and filtering</a></li></ul></div>
+<p>The everyday moves in a table, in one place. The details are in <a href="/colander/help/editing/">Editing</a>.</p>
+<h2 id="moving-around">Moving around</h2>
+<ul>
+<li><strong>Click a cell</strong> to make it the current cell: it gets an outline, and its row is selected.</li>
+<li><strong>Arrow keys</strong> move the current cell; <strong>Tab</strong> and <strong>Shift-Tab</strong> move right and left.</li>
+<li><strong>⌘ with an arrow</strong> jumps to the first or last row, or the first or last column.</li>
+<li>Scroll as usual; the column names stay at the top. To keep columns on the left in view while you
+  scroll sideways, right-click a column heading and choose <strong>Freeze Columns ▸ Left, up to Here</strong>; for
+  columns on the right, <strong>Freeze Columns ▸ Right, from Here to the End</strong>.</li>
+</ul>
+<h2 id="selecting">Selecting</h2>
+<div class="table"><table style="--first: 24ch">
+<thead>
+<tr>
+<th>To select</th>
+<th>Do this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One cell</td>
+<td>Click it</td>
+</tr>
+<tr>
+<td>A block of cells</td>
+<td>Drag from one cell to another, or click one and Shift-click another</td>
+</tr>
+<tr>
+<td>Down to the last row</td>
+<td>⇧⌘↓ (⇧⌘↑ up to the first)</td>
+</tr>
+<tr>
+<td>To the last or first column</td>
+<td>⇧⌘→ or ⇧⌘←</td>
+</tr>
+<tr>
+<td>More rows, one by one</td>
+<td>Shift-↑ and Shift-↓</td>
+</tr>
+<tr>
+<td>Whole rows</td>
+<td>Click a row number; Shift-click another for the rows between, ⌘-click to add or remove one</td>
+</tr>
+<tr>
+<td>A whole column</td>
+<td>Click its heading</td>
+</tr>
+<tr>
+<td>Several columns</td>
+<td>Click the first heading and Shift-click the last; ⌘-click a heading to add or remove one</td>
+</tr>
+<tr>
+<td>All rows</td>
+<td><strong>Edit ▸ Select All</strong> (⌘A): all rows of the current column, or whole rows after you clicked a row number</td>
+</tr>
+<tr>
+<td>Every row with the same value</td>
+<td>Select a cell, then <strong>Edit ▸ Select Matching</strong> (⇧⌘A)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The status bar says how many rows are selected. Filters decide which rows are there to select: a
+selection never includes rows a filter hides.</p>
+<figure class="clip" id="clip-select"><video controls muted playsinline preload="none" width="1920" height="1080" poster="/assets/colander/clips/select.jpg" aria-label="Clip without sound. Select: drag over cells, click a heading for the whole column, or select every cell with the same value at once."><source src="/assets/colander/clips/select.mp4" type="video/mp4"></video><figcaption>Select: drag over cells, click a heading for the whole column, or select every cell with the same value at once.</figcaption></figure>
+<h2 id="copy-cut-and-paste">Copy, cut and paste</h2>
+<ul>
+<li><strong>Copy</strong> (⌘C), <strong>Cut</strong> (⌘X) and <strong>Paste</strong> (⌘V) work with tab-separated text, so cells go to and
+  from Numbers, Excel and other tables as cells.</li>
+<li><strong>Copy as Markdown</strong> (⌥⌘C) copies the cells as a table for notes, issues and chats.</li>
+<li>Pasting starts at the current cell and fills right and down; pasting past the last row or column
+  adds rows and columns.</li>
+<li>To <strong>move</strong> cells, drag the edge of the selection; hold Option to copy them instead.</li>
+<li>To <strong>fill</strong> the cells next to a selection, drag the small square at its corner. See <a href="/colander/help/editing/">Editing</a>.</li>
+</ul>
+<h2 id="editing-a-cell">Editing a cell</h2>
+<ul>
+<li><strong>Type</strong> on a cell to replace its value, or <strong>double-click</strong> it (or press <strong>Return</strong>) to change it.</li>
+<li><strong>Return</strong> keeps the value and moves down, <strong>Tab</strong> keeps it and moves right, <strong>Esc</strong> cancels.</li>
+<li><strong>The same value in many cells</strong>: select them, type the value and press <strong>Return</strong>.</li>
+<li><strong>Delete</strong> clears the selected cells.</li>
+</ul>
+<h2 id="rows-and-columns">Rows and columns</h2>
+<ul>
+<li><strong>Add a row</strong>: ⌘Return, or right-click a row for <strong>Insert Row Above</strong> or <strong>Below</strong>.</li>
+<li><strong>Delete rows</strong>: select them and press ⌘Delete.</li>
+<li><strong>Columns</strong>: right-click a column heading to insert, rename, hide, delete or freeze columns, or to
+  fit its width; drag a heading to move the column. With several columns selected, Delete and Hide take
+  all of them.</li>
+</ul>
+<h2 id="undo">Undo</h2>
+<p><strong>Edit ▸ Undo</strong> (⌘Z) takes back the last change, one step at a time: edits, pastes, deleted rows,
+cleaning, and sorting. <strong>Redo</strong> (⇧⌘Z) does it again. Nothing is written to the file before you save.</p>
+<h2 id="finding-sorting-and-filtering">Finding, sorting and filtering</h2>
+<ul>
+<li><strong>Find</strong> (⌘F) searches the table; <strong>Find and Replace</strong> (⌥⌘F) changes what it finds. See
+  <a href="/colander/help/find-and-replace/">Find &amp; Replace</a>.</li>
+<li><strong>Sort</strong>: click the small button in a column heading, or right-click the heading, and choose <strong>Sort
+  Rows Ascending</strong> or <strong>Sort Rows Descending</strong>; click the empty heading above the row numbers for the file's own order. See <a href="/colander/help/sorting/">Sorting</a>.</li>
+<li><strong>Filter</strong>: click the small button in a column heading. See <a href="/colander/help/filters/">Filters</a>.</li>
+</ul>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/tutorial/">← Tutorial</a><a href="/colander/help/reading-files/">Reading files and format options →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

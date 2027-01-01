@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filters — Colander Help</title>
+<meta name="description" content="Every column header has a filter button, which appears when the pointer is on the header: at the right edge, or at the left edge above numbers. Click it…">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/filters/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/">Tutorial</a></li><li><a href="/colander/help/basics/">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/">Reading files and format options</a></li><li><a href="/colander/help/filters/" aria-current="page">Filters</a></li><li><a href="/colander/help/sorting/">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/">Checking a file</a></li><li><a href="/colander/help/editing/">Editing</a></li><li><a href="/colander/help/find-and-replace/">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/">Comparing files</a></li><li><a href="/colander/help/combining-files/">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="filters">Filters</h1>
+<p>Every column header has a filter button, which appears when the pointer is on the header: at the right
+edge, or at the left edge above numbers. Click it to choose which rows to show.
+A filtered column's button is filled in, and the status bar says how many rows are shown and how many
+filters are active.</p>
+<h2 id="values">Values</h2>
+<p>The popover lists the column's values with how often each occurs. Tick the values to show; <strong>Select
+All</strong> ticks or clears them all. Type in the search field to narrow the list down (the list shows at
+most 1,000 values at a time; search to find others).</p>
+<ul>
+<li><strong>(Invalid values)</strong>, at the top of the list, appears in number, date and yes/no columns that have
+  values that don't fit the column, such as <code>n/a</code> in a number column. Its tick box selects or clears
+  all of them at once.</li>
+<li><strong>(Blanks)</strong>, at the end of the list, stands for empty cells.</li>
+<li>When other filters are active, the counts are for the rows those filters show, and values that
+  only occur in hidden rows are listed separately, greyed out.</li>
+</ul>
+<figure class="clip" id="clip-filter"><video controls muted playsinline preload="none" width="1920" height="1080" poster="/assets/colander/clips/filter.jpg" aria-label="Clip without sound. Filter: tick the values you want to see. The other rows are only hidden."><source src="/assets/colander/clips/filter.mp4" type="video/mp4"></video><figcaption>Filter: tick the values you want to see. The other rows are only hidden.</figcaption></figure>
+<p>Columns with more than 2,000,000 different values have no value list; use a condition instead.</p>
+<h2 id="conditions">Conditions</h2>
+<p>Below the values you can add conditions:</p>
+<ul>
+<li>Text: contains, begins with, ends with, is. Text conditions ignore upper and lower case and
+  accents.</li>
+<li>Numbers: =, &gt;, ≥, &lt;, ≤, between.</li>
+<li>Dates: before, after, between.</li>
+</ul>
+<p>Tick <strong>Not</strong> in front of a condition for the rows that don't meet it, such as <em>not ends with .pdf</em>. Rows
+where the cell is empty are then shown too.</p>
+<p>With more than one condition, choose <strong>All</strong> (every condition must hold) or <strong>Any</strong> (at least one).
+<strong>Apply</strong> shows the result; <strong>Clear Filter</strong> removes this column's filter.</p>
+<p>Filters of different columns work together: a row is shown when it passes all of them.</p>
+<h2 id="clearing-filters">Clearing filters</h2>
+<p><strong>Data ▸ Clear All Filters</strong> (⇧⌘L), or the toolbar button, removes every filter, including the
+Duplicates filter of <a href="/colander/help/cleaning/">Find Duplicates</a>.</p>
+<p>The row you selected stays selected and in view when you change or clear filters, or sort, as long as it is still
+shown. So to see a row among the rows around it, select it and clear the filters, or right-click it and choose
+<strong>Show in Context</strong>, which does both.</p>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/reading-files/">← Reading files and format options</a><a href="/colander/help/sorting/">Sorting →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

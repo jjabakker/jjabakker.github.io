@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mice — MiceFrailty Help</title>
+<meta name="description" content="Researchers can see the register but not change it, except for the mice in a study they own: in that study, select a mouse and choose Edit Mouse… or Mark…">
+<link rel="canonical" href="https://hansbakkerapps.nl/micefrailty/help/mice/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/micefrailty/">MiceFrailty</a></span></span>
+<nav aria-label="MiceFrailty"><a href="/micefrailty/help/" aria-current="true">Help</a><a href="/micefrailty/support/">Support</a><a href="/micefrailty/privacy/">Privacy</a><a class="get" href="/micefrailty/#get">Get MiceFrailty</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/micefrailty/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/micefrailty/help/what-it-does/">What MiceFrailty does</a></li><li><a href="/micefrailty/help/who-does-what/">Who does what</a></li><li><a href="/micefrailty/help/how-it-fits-together/">How it fits together</a></li><li><a href="/micefrailty/help/mac-or-iphone/">Mac or iPhone: what you do where</a></li><li><a href="/micefrailty/help/getting-started/">Getting started</a></li></ul><h2>Score on iPhone and iPad</h2><ul><li><a href="/micefrailty/help/studies-on-iphone/">Your studies on the iPhone</a></li><li><a href="/micefrailty/help/recording/">Recording an assessment</a></li><li><a href="/micefrailty/help/voice/">Scoring by voice</a></li><li><a href="/micefrailty/help/iphone-settings/">Settings on the iPhone</a></li></ul><h2>Set up on the Mac</h2><ul><li><a href="/micefrailty/help/mac-window/">The Mac window</a></li><li><a href="/micefrailty/help/mice/" aria-current="page">Mice</a></li><li><a href="/micefrailty/help/researchers/">Researchers</a></li><li><a href="/micefrailty/help/studies/">Studies</a></li><li><a href="/micefrailty/help/reference/">The reference for weight and temperature</a></li><li><a href="/micefrailty/help/mac-settings/">Settings on the Mac</a></li><li><a href="/micefrailty/help/demo-study/">Demo study</a></li></ul><h2>Look at the results</h2><ul><li><a href="/micefrailty/help/analysis/">Analysis</a></li><li><a href="/micefrailty/help/corrections/">Corrections</a></li><li><a href="/micefrailty/help/exporting/">Exporting for analysis</a></li></ul><h2>Backups</h2><ul><li><a href="/micefrailty/help/keeping-data-safe/">Keeping data safe and correct</a></li><li><a href="/micefrailty/help/backup-and-export/">Backup and export: the rule</a></li><li><a href="/micefrailty/help/backing-up/">Backing up</a></li><li><a href="/micefrailty/help/restoring/">Restoring</a></li><li><a href="/micefrailty/help/adding-a-study/">Adding a study from a backup</a></li></ul><h2>Your data and iCloud</h2><ul><li><a href="/micefrailty/help/who-keeps-an-assessment/">Who keeps an assessment</a></li><li><a href="/micefrailty/help/leaving-or-closing-a-lab/">Leaving, closing or deleting a lab</a></li><li><a href="/micefrailty/help/sync/">Sync and iCloud</a></li><li><a href="/micefrailty/help/problems/">When something goes wrong</a></li></ul></div>
+</details>
+<article>
+<h1 id="mice">Mice</h1>
+<ul>
+<li><strong>Add Mouse…</strong> or <strong>Add Mice…</strong> for a batch with the same sex, strain and date of birth. A batch gets its labels as a prefix with numbers (for example Kas001, Kas002, …).</li>
+<li><strong>Import Mice from CSV…</strong> (File menu, or <strong>More → Import Mice from CSV…</strong> below the list) first explains the expected format and what will happen, then adds mice from a spreadsheet: one row per mouse with the columns <code>label</code>, <code>sex</code>, <code>date_of_birth</code> and <code>strain</code>, all four filled in, saved as CSV (commas or semicolons). Write dates preferably as 2026-01-15; 15-01-2026, 15/01/26 and 15 Jan 2026 also work. A date such as 03/04/2026 is read as 3 April, unless other dates in the file show that it writes the month first (01/15/2026); the preview then says so. A date of birth is the same day wherever in the world the lab is used. A preview shows every mouse and any problems per line; fix the file and try again until there are none. <strong>Save Template…</strong> in the preview gives an example file. Undo removes the whole import.</li>
+<li>Every mouse needs a <strong>label</strong>: what it is marked with, on the animal or its cage. You select mice by it. A label must be unique among the active mice; the label of an inactive mouse may be used again. The app also gives every mouse an ID (M001, M002, …) that never changes and is never used again, also not after the mouse is deleted. So there can be gaps in the numbers: after a deleted mouse, and after restoring the lab. If a lost lab in which others worked comes back from a backup, 100 numbers are skipped, because mice added after that backup may still be in someone's study.</li>
+<li><strong>Edit…</strong> (<strong>Edit Mouse…</strong> in the Mice menu), <strong>Mark Inactive…</strong> (for an animal that died, was euthanised or left the colony; choose the date and a reason: Died, Euthanised: humane endpoint, Euthanised: end of study, or Other with a few words; nothing is deleted), and <strong>Delete…</strong> (<strong>Delete Mice…</strong> in the Mice menu; only for a mouse entered by mistake, without assessments and never in a study).</li>
+<li><strong>Register History…</strong> (Mice menu, or <strong>More → Register History…</strong> below the list) shows every change to the register: mice registered, edited, marked inactive, active again and deleted, with who and when.</li>
+<li><strong>Show History…</strong> (right-click, or <strong>Mice → Show Mouse History…</strong>) shows the assessments of a mouse in your studies, and under <strong>All Changes</strong> everything that happened to it: when it was registered, changes to its data, the studies it was enlisted in, moved in and removed from, and the corrections, with who and when.</li>
+<li>Each row is coloured by where the mouse stands, also shown in the <strong>Study</strong> column: <strong>Available</strong> (green, never in a study), the study's name (blue, in that study now) or <strong>Was in …</strong> (grey, it has been in a study). Inactive mice are grey. Hover for its full history. Use <strong>Show</strong> above the list to see only one kind, for example the available mice before a new study.</li>
+</ul>
+<p>Researchers can see the register but not change it, except for the mice in a study they own: in that study, select a mouse and choose <strong>Edit Mouse…</strong> or <strong>Mark Inactive…</strong> (right-click, or the Mice menu).</p>
+<nav class="onward" aria-label="Previous and next topic"><a href="/micefrailty/help/mac-window/">← The Mac window</a><a href="/micefrailty/help/researchers/">Researchers →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

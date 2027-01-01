@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutorial — Colander Help</title>
+<meta name="description" content="A tour of Colander, with files made for it. All data in them is made up. Each part stands on its own, unless it says which part comes first, so you can…">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/tutorial/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/" aria-current="page">Tutorial</a></li><li><a href="/colander/help/basics/">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/">Reading files and format options</a></li><li><a href="/colander/help/filters/">Filters</a></li><li><a href="/colander/help/sorting/">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/">Checking a file</a></li><li><a href="/colander/help/editing/">Editing</a></li><li><a href="/colander/help/find-and-replace/">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/">Comparing files</a></li><li><a href="/colander/help/combining-files/">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="tutorial">Tutorial</h1>
+<div class="onpage"><p>On this page</p><ul><li><a href="#before-you-start">Before you start</a></li><li><a href="#1-look-at-a-file-you-dont-know">1. Look at a file you don't know</a></li><li><a href="#2-put-it-right">2. Put it right</a></li><li><a href="#3-sort-a-column-with-mixed-dates">3. Sort a column with mixed dates</a></li><li><a href="#4-invalid-values-in-a-sorted-column">4. Invalid values in a sorted column</a></li><li><a href="#5-sort-by-several-columns">5. Sort by several columns</a></li><li><a href="#6-filter-and-add-up">6. Filter and add up</a></li><li><a href="#7-what-changed-since-last-month">7. What changed since last month?</a></li><li><a href="#8-duplicates-and-spaces">8. Duplicates and spaces</a></li><li><a href="#9-split-a-name-fill-the-gaps">9. Split a name, fill the gaps</a></li><li><a href="#10-files-that-often-give-trouble">10. Files that often give trouble</a></li><li><a href="#11-on-to-your-analysis">11. On to your analysis</a></li><li><a href="#and-then">And then</a></li></ul></div>
+<p>A tour of Colander, with files made for it. All data in them is made up. Each part stands on its own, unless it says
+which part comes first, so you can start with the one you need.</p>
+<h2 id="before-you-start">Before you start</h2>
+<ol>
+<li>Choose <strong>Help ▸ Tutorial ▸ Create Tutorial Files…</strong> and a place for the folder.</li>
+<li>The folder <strong>Colander Tutorial</strong> appears in the Finder. Open the files in it from there, or with <strong>File ▸ Open…</strong> (⌘O).</li>
+</ol>
+<p>Try anything: nothing changes in a file until you save it, and Undo (⌘Z) takes back a change. For a fresh set, create the files
+again; that makes a second folder. Looking, filtering and sorting are always free. The details in Check, changing, comparing and combining need the
+<a href="/colander/help/free-trial-and-purchase/">free trial or the full version</a>.</p>
+<p>The small button in a column's heading, used below, appears when the pointer is on the heading.</p>
+<h2 id="1-look-at-a-file-you-dont-know">1. Look at a file you don't know</h2>
+<p><em>File: 1 Visits.csv</em></p>
+<ol>
+<li>Open <code>1 Visits.csv</code>. It has 240 visits of patients, and looks fine at first sight.</li>
+<li>Choose <strong>Data ▸ Check</strong> (⌥⌘K). A panel opens at the right, with what each column holds.</li>
+<li>Click <strong>Findings</strong>. There are 13 things to look at. Each shows the column in bold, with what was found below it. A column can be
+   in the list more than once.</li>
+<li>Click the first one, <strong>visit_date</strong>, with the date 2025-02-30, which doesn't exist. The table shows only that row, number 88.
+   Click it again to see all rows.</li>
+<li>Look at <strong>weight_kg</strong>. It is there three times; click the third, with the value 999. A weight of 999 often stands for "not known", and would spoil an average.</li>
+</ol>
+<p>Colander can't know whether a value is right. If it is, click the line and then <strong>Not a Problem</strong>.</p>
+<h2 id="2-put-it-right">2. Put it right</h2>
+<p><em>The same file: 1 Visits.csv</em></p>
+<ol>
+<li>Look further down at <strong>site</strong>. Click the one with the typing mistake Amsterdm, and then <strong>Fix…</strong>.</li>
+<li>The window shows what would change: Amsterdm becomes Amsterdam, and one Utrecht loses a character that can't be seen.</li>
+<li>Click <strong>Change Cells</strong>. The finding gets a check mark.</li>
+<li>Want to see how Undo works? Press ⌘Z: the old values are back. Then press ⇧⌘Z to put the change back, as the next step saves it.</li>
+<li>Save the change: choose <strong>File ▸ Save</strong> (⌘S), then <strong>Save as “1 Visits_changed.csv”…</strong>, and then <strong>Save</strong>. The original stays as
+   it was, and the window goes on with the new file. (Is Save grey? Then the change was taken back in step 4: press ⇧⌘Z.)</li>
+<li>Choose <strong>Export ▸ Audit Report</strong> at the bottom of the panel: a report about the new file, with what you changed in it, to save
+   as a PDF or print.</li>
+</ol>
+<p>Working with a script? Then leave the file as it is, and use <strong>Export ▸ Findings</strong> in your script: see <a href="/colander/help/checking/">Checking a file</a>.</p>
+<h2 id="3-sort-a-column-with-mixed-dates">3. Sort a column with mixed dates</h2>
+<p><em>File: 2 Mixed dates and numbers.csv</em></p>
+<ol>
+<li>Open another file: <code>2 Mixed dates and numbers.csv</code>, from the same folder. It has 300 visits. The file of parts 1 and 2 has a
+   column visit_date too, so check the name at the top of the window.</li>
+<li>Click the small button in the heading of <strong>visit_date</strong> and choose <strong>Sort Rows Ascending</strong>.</li>
+<li>A yellow bar says that the rows are sorted as text, not by date. Look at the top rows: 1 may 2025 comes before 01/03/2025.
+   The dates are written in three ways, and as text they have no sensible order.</li>
+<li>Click <strong>Fix Dates…</strong> in the bar. It goes in two steps. The first shows the dates that can be read in only one way, and what each
+   becomes. Click <strong>Change and Next</strong>: that changes 51 cells.</li>
+<li>The second step shows the 13 cells with a date that can be read in two ways: 04/02/2025 could be 4 February or 2 April.
+   Colander proposes <strong>Day first</strong>, because 22/08/2025 can't be read in any other way. Only you can know whether that is right.</li>
+<li>Click <strong>Change Cells</strong>. All dates are written alike now, and the rows are sorted by date: 2025-01-02 is at the top.</li>
+</ol>
+<p>The first time, a blue bar then says that whole rows were sorted: a patient always keeps their own date and weight. The row
+numbers at the left are still those of the file.</p>
+<h2 id="4-invalid-values-in-a-sorted-column">4. Invalid values in a sorted column</h2>
+<p><em>The same file, after part 3: 2 Mixed dates and numbers.csv</em></p>
+<ol>
+<li>Scroll to the last row. It is row 151 of the file, with <em>soon</em> as its date, in orange. That isn't a date, so it has no place among
+   them. Such values come after all the others, also when you sort descending.</li>
+<li>To see only the invalid values, click the small button in the heading of <strong>visit_date</strong>. Click <strong>Select All</strong> to untick everything,
+   tick <strong>(Invalid values)</strong> and click <strong>Apply</strong>. One row is left.</li>
+<li>Click the cell with <em>soon</em> and press Delete to make it empty. Or type the right date, if you know it.</li>
+<li>Choose <strong>Data ▸ Clear All Filters</strong> (⇧⌘L) to see all rows again.</li>
+<li>Now sort by <strong>weight_kg</strong>. The yellow bar is back: some weights have a decimal comma, such as 73,3. Click <strong>Fix Numbers…</strong> and
+   <strong>Change Cells</strong>. That changes 38 cells. Scroll to the top: the lowest weight, 52.4, comes first.</li>
+</ol>
+<h2 id="5-sort-by-several-columns">5. Sort by several columns</h2>
+<p><em>The same file, after part 3: 2 Mixed dates and numbers.csv. Then 6 Sales.csv</em></p>
+<ol>
+<li>Click the heading of <strong>site</strong>, and ⌘-click the heading of <strong>visit_date</strong>. Both columns are selected.</li>
+<li>Right-click one of the two and choose <strong>Sort Rows by 2 Columns…</strong>. The Sort window has site first and visit_date second: the order
+   in which you clicked them.</li>
+<li>Click <strong>Sort</strong>. All visits in Amsterdam come first, from the earliest to the latest,
+   then those in Gent, and so on. The headings show ↑1 and ↑2.</li>
+<li>Open <code>6 Sales.csv</code> and do the same with <strong>region</strong> and <strong>total</strong>. In the Sort window, set total to <strong>Descending</strong>.</li>
+<li>Click <strong>Sort</strong>. Each region now starts with its largest orders: 599.40 at the top of East.</li>
+</ol>
+<p>In the Sort window you can also add columns, and change their order with the arrows. <strong>Undo</strong> (⌘Z) takes back a sort, and a click on the
+empty heading above the row numbers brings back the order of the file. More in <a href="/colander/help/sorting/">Sorting</a>.</p>
+<h2 id="6-filter-and-add-up">6. Filter and add up</h2>
+<p><em>File: 6 Sales.csv</em></p>
+<ol>
+<li>Open <code>6 Sales.csv</code>, or go back to it if it is still open from part 5. It has 2,000 orders.</li>
+<li>Click the small button in the heading of <strong>region</strong>. Click <strong>Select All</strong> to untick everything, tick <strong>East</strong> and click
+   <strong>Apply</strong>. The status bar says that 515 of the 2,000 rows are shown.</li>
+<li>Choose <strong>Data ▸ Clear All Filters</strong> (⇧⌘L).</li>
+<li>Click the heading of region and choose <strong>Data ▸ Column Statistics…</strong>. It shows how often each region occurs.</li>
+<li>Click <strong>Group By…</strong> there. <strong>region</strong> is ticked already. Choose <strong>total</strong> at <strong>Numbers</strong> and click <strong>Group</strong>.</li>
+<li>A new table has a row for each region, with the number of orders and the sum, mean, smallest and largest of total. East has the highest
+   sum: 68103.73.</li>
+</ol>
+<p>To give each region a file of its own, go back to the sales and choose <strong>Data ▸ Split and Combine ▸ Split File…</strong>. Click <strong>One file per
+value of</strong>, choose <strong>region</strong>, and then <strong>Choose Folder…</strong>. Pick a folder and click <strong>Split</strong>: it gets four files, one for each region.</p>
+<h2 id="7-what-changed-since-last-month">7. What changed since last month?</h2>
+<p><em>Files: 3 Visits January.csv and 3 Visits February.csv</em></p>
+<ol>
+<li>Open both files.</li>
+<li>Go to the window or tab of January. In the <strong>Data</strong> menu, choose <strong>Compare “3 Visits January.csv” With</strong> and then February.</li>
+<li>Tick <strong>patient</strong> under <strong>Pair rows</strong>, so that each patient is compared with the same patient, and click <strong>Compare</strong>.</li>
+<li>The result: 51 rows are the same, 7 changed, 2 are only in A (January) and 3 only in B (February). Each change shows the old and
+   the new value.</li>
+</ol>
+<p>Without that tick, row 18 is compared with row 18. The patient in that row is gone in February, so most rows after it would seem changed.</p>
+<p>To put the two under each other, go back to January and choose <strong>Data ▸ Split and Combine ▸ Combine Files…</strong>. Choose February under
+<strong>Add Open File</strong>, tick <strong>Add a column with the file name</strong> to see where each row came from, and click <strong>Combine</strong>. The new table has 121 rows.</p>
+<h2 id="8-duplicates-and-spaces">8. Duplicates and spaces</h2>
+<p><em>File: 4 Duplicates and spaces.csv</em></p>
+<ol>
+<li>Open <code>4 Duplicates and spaces.csv</code>. It has 75 rows.</li>
+<li>Choose <strong>Data ▸ Find Duplicates…</strong>, tick only <strong>email</strong> and click <strong>Find</strong>.</li>
+<li>You see 10 rows: 5 addresses that are in the file twice. Row 75 has the name in capitals, so comparing whole rows
+   would have missed it.</li>
+<li><strong>Delete Duplicates</strong> at the bottom keeps the first of each. Or keep them all, with <strong>Data ▸ Clear All Filters</strong> (⇧⌘L).</li>
+<li>Click the heading of <strong>city</strong> and choose <strong>Data ▸ Clean ▸ Trim Spaces in “city”</strong>.</li>
+<li>With city still selected, choose <strong>Data ▸ Clean ▸ Change Case in “city” ▸ Title Case</strong>. UTRECHT becomes Utrecht.</li>
+</ol>
+<h2 id="9-split-a-name-fill-the-gaps">9. Split a name, fill the gaps</h2>
+<p><em>File: 5 Names to split.csv</em></p>
+<ol>
+<li>Open <code>5 Names to split.csv</code>. It has 40 rows.</li>
+<li>Click the heading of <strong>name</strong> and choose <strong>Data ▸ Clean ▸ Split Column…</strong>. Colander proposes to split at the comma, in 2 parts.</li>
+<li>Click <strong>Add 2 Columns</strong>. The last and the first name now have a column each, name 1 and name 2; name itself stays.</li>
+<li>The region is only in the first row of each group. Click its heading and choose <strong>Data ▸ Clean ▸ Fill Empty Cells from Above in “region”</strong>. Now
+   every row has its region, and you can filter and sort on it.</li>
+</ol>
+<h2 id="10-files-that-often-give-trouble">10. Files that often give trouble</h2>
+<ul>
+<li><code>7 European format.csv</code> has semicolons, decimal commas, days first, and an older way of storing letters such as é. It opens as it should.
+  The right end of the status bar says how the file was read; click it to change that.</li>
+<li><code>8 Difficult file.csv</code> has no column names, and line breaks inside values, shown as ⏎. Rows 4 and 6 have too few and too many
+  values: their numbers are orange, and the status bar counts them.</li>
+<li><code>9 Workbook.xlsx</code> is an Excel workbook with three sheets. Colander asks which one you want, and never changes the workbook.</li>
+</ul>
+<h2 id="11-on-to-your-analysis">11. On to your analysis</h2>
+<p><em>File: 2 Mixed dates and numbers.csv, after parts 3 and 4</em></p>
+<ol>
+<li>Choose <strong>File ▸ Save As…</strong> and save the file as <code>visits_clean.csv</code>. The original stays as it was.</li>
+<li>Open the new file in the package you use, such as GraphPad Prism, SPSS, R or Python.</li>
+</ol>
+<p>The dates and weights are now all written in the same way. What a package does with a value written in another way differs, and it may not
+warn you. This is what happens in R:</p>
+<pre><code>library(readr)
+visits &lt;- read_csv(&quot;visits_clean.csv&quot;)
+</code></pre>
+<p>With the clean file, visit_date holds dates and weight_kg numbers. With the original file, visit_date is text, and a weight of 97,9
+becomes 979, without a warning. That is why it pays to check a file first.</p>
+<h2 id="and-then">And then</h2>
+<p>Try it on a file of your own, and start with <strong>Data ▸ Check</strong>. A file of several gigabytes works in the same way. To see how that feels,
+create the tutorial files again with <strong>Also a large file</strong> ticked.</p>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/getting-started/">← Getting started</a><a href="/colander/help/basics/">Basic operations →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>

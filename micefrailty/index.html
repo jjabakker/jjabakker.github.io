@@ -3,33 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MiceFrailty</title>
-<meta name="description" content="MiceFrailty records how frail laboratory mice become over time, scored by touch or by voice on the 31-item clinical frailty index. The data stays in your own iCloud.">
+<title>MiceFrailty — the frailty index for laboratory mice</title>
+<meta name="description" content="Score laboratory mice on the 31-item clinical frailty index, by touch or by voice on iPhone and iPad, and follow every mouse and group on the Mac.">
+<meta property="og:title" content="MiceFrailty — the frailty index for laboratory mice">
+<meta property="og:description" content="Score by touch or by voice on iPhone and iPad. Follow every mouse and group on the Mac.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hansbakkerapps.nl/micefrailty/">
+<meta property="og:image" content="https://hansbakkerapps.nl/assets/icons/micefrailty.png">
+<link rel="canonical" href="https://hansbakkerapps.nl/micefrailty/">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<header><a href="/">Hans Bakker Apps</a> <span class="app">· MiceFrailty</span></header>
-<main>
-<h1>MiceFrailty</h1>
-<p>MiceFrailty records how frail laboratory mice become over time, and shows how frailty develops in each mouse and each group. The Mac app sets up the lab, its mice and its studies; the iPhone and iPad app records the assessments.</p>
-<p><a href="https://apps.apple.com/app/id6838501150">MiceFrailty in the App Store</a>, for iPhone, iPad and Mac.</p>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/micefrailty/">MiceFrailty</a></span></span>
+<nav aria-label="MiceFrailty"><a href="/micefrailty/help/">Help</a><a href="/micefrailty/support/">Support</a><a href="/micefrailty/privacy/">Privacy</a><a class="get" href="/micefrailty/#get">Get MiceFrailty</a></nav></header>
+<main class="wide pitch">
+<div class="hero">
+<img class="app-icon" src="/assets/icons/micefrailty.png" alt="" width="88" height="88">
+<h1>From the mouse in your hand to the chart on your Mac</h1>
+<p class="lead">Score laboratory mice on the 31-item clinical frailty index, by touch or by voice. See how frailty develops in every mouse and every group.</p>
+<p><a class="button" href="https://apps.apple.com/app/id6838501150">App Store for iPhone, iPad and Mac</a></p>
+<p class="small">Free. The Mac sets up your lab and studies; the iPhone or iPad records the assessments.</p>
+</div>
+<div class="shots three">
+<img class="shot" src="/assets/micefrailty/iphone_scoring.webp" width="660" height="1434" loading="lazy" alt="Scoring one item on iPhone, with large buttons for 0, a half and 1">
+<img class="shot" src="/assets/micefrailty/iphone_mouse.webp" width="660" height="1434" loading="lazy" alt="One mouse on iPhone: its frailty index against age, and all its assessments">
+<img class="shot" src="/assets/micefrailty/iphone_study.webp" width="660" height="1434" loading="lazy" alt="A study on iPhone, with a chart of the mean frailty index per group">
+</div>
 
-<h2>What it does</h2>
-<ul>
-  <li><b>Score by touch or by voice.</b> Researchers score mice against the 31-item mouse clinical frailty index (Whitehead et al., 2014), with each item’s definition at hand. With the microphone on, the iPhone or iPad reads each item aloud and listens for the answer, so your hands stay free for the animal.</li>
-  <li><b>A full frailty index from the start.</b> Each study sets its own reference for weight and temperature, and the index is calculated right after recording.</li>
-  <li><b>Blind by default.</b> Members see no groups, ages, earlier scores or results while they score. The study’s owner sees everything, and can lift blinding at the end.</li>
-  <li><b>Analyse on the Mac.</b> Every mouse’s index against age, group means with their standard deviation, and a heatmap of every item over time. Export tables as CSV and charts as PDF.</li>
-  <li><b>A complete record.</b> Every change is kept with who made it and when, and corrections are made with a reason and kept in a history.</li>
-  <li><b>For a lab, or for one person.</b> Start on your own, or as a lab where the lab manager keeps the register of mice and invites researchers.</li>
-</ul>
+<h2>Keep your hands on the animal</h2>
+<p>Turn on the microphone, and the iPhone reads each item aloud and listens for your answer: “absent”, “mild” or “severe”. At the end, say “save”. Is it noisy, or does it mishear you? Voice training teaches it how you speak.</p>
+<p>Prefer to tap? Every item has its own screen, with large buttons and the definition from the paper (Whitehead et al., 2014) at hand.</p>
+<p><a href="/micefrailty/help/voice/">How scoring by voice works</a></p>
 
-<h2>Your data, in your iCloud</h2>
-<p>There is no MiceFrailty server and no account to create. The lab lives in the lab manager’s iCloud and each study in its owner’s iCloud. Backups go to a folder you choose, and every study can be exported in open formats.</p>
+<h2>The index, as soon as you save</h2>
+<p>No spreadsheet to fill in afterwards. Each study has its own reference for weight and temperature, and MiceFrailty calculates the frailty index right after recording.</p>
+<div class="tiles">
+<div class="tile"><h3>Every mouse</h3><p>Its index against age, with each assessment behind it.</p></div>
+<div class="tile"><h3>Every group</h3><p>Group means with their standard deviation.</p></div>
+<div class="tile"><h3>Every item</h3><p>A heatmap shows which signs of frailty appear, and when.</p></div>
+</div>
+<p>The charts are on the Mac. Take the data along as CSV for R, Python or Excel, and the charts as PDF. <a href="/micefrailty/help/analysis/">More about the analysis</a></p>
 
-<p>MiceFrailty is a research tool for laboratory animals. It is not a medical device and makes no claims about human health.</p>
+<h2>Results you can defend</h2>
+<div class="tiles">
+<div class="tile"><h3>Blind by default</h3><p>Members see no groups, ages, earlier scores or results while they score.</p></div>
+<div class="tile"><h3>Nothing is overwritten</h3><p>A correction needs a reason, and the original score stays on record.</p></div>
+<div class="tile"><h3>Who, what and when</h3><p>Every change to a mouse, a study or a score is kept in its history.</p></div>
+</div>
+<p><a href="/micefrailty/help/keeping-data-safe/">How your data is kept safe and correct</a></p>
 
-<p><a href="/micefrailty/support/">Support</a> · <a href="/micefrailty/privacy/">Privacy</a></p>
+<h2>For a whole lab, or just for you</h2>
+<p>The lab manager keeps the register of mice and invites the researchers. Any researcher can start a study, enlist mice in groups such as Control and Treated, and add colleagues. Working alone? Then you do it all yourself, and the app leaves the rest out.</p>
+<p><a href="/micefrailty/help/how-it-fits-together/">See how it fits together, with an example</a></p>
+
+<h2>Your data stays in your own iCloud</h2>
+<p>There is no MiceFrailty server and no account to create. The lab is kept in the lab manager’s iCloud, and each study in its owner’s. The Mac makes backups in a folder you choose, with a copy you can read without the app.</p>
+
+<h2 id="get">Get MiceFrailty</h2>
+<p>To look around first, tap <b>No lab yet? Open Demo Lab</b> on the iPhone or iPad: a study with made-up mice that you can score by touch and by voice. For a lab or study of your own you need a Mac. Were you invited to a lab? Then an iPhone or iPad is enough to score.</p>
+<p><a class="button" href="https://apps.apple.com/app/id6838501150">App Store for iPhone, iPad and Mac</a></p>
+<p class="small">Needs iOS 18, iPadOS 18 or macOS 15, or later. MiceFrailty is a research tool for laboratory animals. It is not a medical device and makes no claims about human health.</p>
 </main>
 <footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
 </body>

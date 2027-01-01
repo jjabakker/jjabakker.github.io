@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!-- Made by help-tools/build_help.py from the help in the app. Don't edit this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shortcuts — Colander Help</title>
+<meta name="description" content="Colander adds five actions to the Shortcuts app, under Colander . They work on files without opening Colander or a window, so you can use them in…">
+<link rel="canonical" href="https://hansbakkerapps.nl/colander/help/shortcuts/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="nav"><span class="home"><a href="/">Hans Bakker Apps</a> <span class="app">· <a class="app" href="/colander/">Colander</a></span></span>
+<nav aria-label="Colander"><a href="/colander/help/" aria-current="true">Help</a><a href="/colander/support/">Support</a><a href="/colander/privacy/">Privacy</a><a class="get" href="/colander/#get">Get Colander</a></nav></header>
+<main class="help">
+<details class="topics" open><summary>Help topics</summary>
+<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/colander/help/search.json">
+<ul class="results" aria-live="polite" hidden></ul>
+<div class="menu"><h2>Start here</h2><ul><li><a href="/colander/help/what-colander-is-for/">What Colander is for</a></li><li><a href="/colander/help/getting-started/">Getting started</a></li><li><a href="/colander/help/tutorial/">Tutorial</a></li><li><a href="/colander/help/basics/">Basic operations</a></li></ul><h2>Look at your data</h2><ul><li><a href="/colander/help/reading-files/">Reading files and format options</a></li><li><a href="/colander/help/filters/">Filters</a></li><li><a href="/colander/help/sorting/">Sorting</a></li><li><a href="/colander/help/statistics-and-group-by/">Statistics and Group By</a></li></ul><h2>Check and change</h2><ul><li><a href="/colander/help/checking/">Checking a file</a></li><li><a href="/colander/help/editing/">Editing</a></li><li><a href="/colander/help/find-and-replace/">Find &amp; Replace</a></li><li><a href="/colander/help/cleaning/">Cleaning</a></li></ul><h2>Work with files</h2><ul><li><a href="/colander/help/comparing-files/">Comparing files</a></li><li><a href="/colander/help/combining-files/">Combining files</a></li><li><a href="/colander/help/splitting-files/">Splitting files</a></li><li><a href="/colander/help/saving/">Saving and Save As</a></li><li><a href="/colander/help/printing/">Printing and PDF</a></li></ul><h2>Good to know</h2><ul><li><a href="/colander/help/protecting-your-data/">How Colander protects your data</a></li><li><a href="/colander/help/changes-by-other-programs/">Changes by other programs</a></li><li><a href="/colander/help/shortcuts/" aria-current="page">Shortcuts</a></li><li><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a></li></ul></div>
+</details>
+<article>
+<h1 id="shortcuts">Shortcuts</h1>
+<p>Colander adds five actions to the Shortcuts app, under <strong>Colander</strong>. They work on files without
+opening Colander or a window, so you can use them in shortcuts, Quick Actions in the Finder, and
+automations. Each takes a file and gives back files or text for the next action.</p>
+<ul>
+<li><strong>Convert CSV File</strong> writes the file with another delimiter, encoding (UTF-8, with or without a
+  byte order mark, UTF-16 or Windows-1252), decimal separator, line endings, with or without the
+  column names — or as an Excel workbook (.xlsx). Options left at "As in the file" keep the file's
+  own. This is the same as Save As in Colander.</li>
+<li><strong>Split CSV File</strong> splits the file every number of rows, into files of about a size, or into one
+  file per value of a column, as Data ▸ Split and Combine ▸ Split File does. Each file gets the column names. It gives
+  back the list of files.</li>
+<li><strong>Clean CSV File</strong> trims spaces around values and removes rows that repeat an earlier row: in all
+  columns, or only in the columns you name. The result keeps the file's format.</li>
+<li>
+<p><strong>Get CSV Statistics</strong> gives the number of rows and columns and, for every column (or the columns
+  you name), the statistics of the Column Statistics window as text, with the most frequent values.</p>
+</li>
+<li>
+<p><strong>Check CSV File</strong> does what <a href="/colander/help/checking/">Data ▸ Check</a> does and gives a CSV file: the <strong>Findings</strong>, with a line for each cell
+  found, or the <strong>Overview of the columns</strong>, with a line for each column. When nothing is found, the findings have only
+  the line with column names. Use it to check a file that arrives every week, before you analyse it.</p>
+</li>
+</ul>
+<p>The file can also be an Excel workbook (.xlsx). <strong>Sheet</strong> says which of its sheets to use, by name or number;
+left empty, it is the first one that isn't hidden. Split and Clean then write CSV files.</p>
+<p>Columns are named as in the file's first row (capitals don't matter), or numbered from 1, separated
+by commas: <code>customer, product</code> or <code>2, 6</code>.</p>
+<p>The results are new files; your file is never changed. Save them with an action such as <strong>Save
+File</strong>, or pass them on.</p>
+<p>Get CSV Statistics is free. The other four need the free trial or the full version, as in the app;
+without it, they stop with a message saying so (see <a href="/colander/help/free-trial-and-purchase/">Free trial and purchase</a>).</p>
+<h2 id="example-convert-a-file-to-excel-from-the-finder">Example: convert a file to Excel from the Finder</h2>
+<p>This shortcut turns a CSV file into an Excel workbook from the Finder's right-click menu.</p>
+<ul>
+<li>In the Shortcuts app, choose <strong>File ▸ New Shortcut</strong> and name it <code>Convert to Excel</code> (click the
+  name at the top of the window to change it).</li>
+<li>Click the <strong>Shortcut Details</strong> button (ⓘ) in the toolbar, and on the <strong>Details</strong> tab turn on
+  <strong>Use as Quick Action</strong> and <strong>Finder</strong>. A <strong>Receive</strong> block appears at the top of the shortcut:
+  click its list of types and keep only <strong>Files</strong>.</li>
+<li>In the action list on the right, search for <code>Convert CSV File</code> and drag it below the Receive
+  block. Its <strong>File</strong> should be <strong>Shortcut Input</strong>; click it and choose that if not. Click the
+  format, <strong>Delimited text (CSV, TSV…)</strong>, and choose <strong>Excel Workbook (.xlsx)</strong>. Leave <strong>Include
+  column names</strong> on to keep the first row as headings.</li>
+<li>Add <strong>Save File</strong> below it. With <strong>Ask Where to Save</strong> on, it asks each time for the folder to put
+  the workbook in; turn it off to save straight into a folder you choose. A file with the same name is kept and
+  the new one gets a number (<code>orders-2.xlsx</code>), unless you turn on <strong>Replace Existing Files</strong>.</li>
+</ul>
+<p>Now right-click a CSV file in the Finder and choose <strong>Quick Actions ▸ Convert to Excel</strong>. The
+workbook gets the file's name with <code>.xlsx</code>; your CSV file isn't changed.</p>
+<h2 id="from-applescript-or-terminal">From AppleScript or Terminal</h2>
+<p>Any shortcut can be run from a script, with a file as its input. It runs in the background, without
+opening the Shortcuts app.</p>
+<p>In AppleScript (Script Editor), give the file's full path as a <code>POSIX file</code>:</p>
+<p><code>tell application "Shortcuts Events" to run shortcut "Convert to Excel" with input (POSIX file "/Users/me/Documents/orders.csv")</code></p>
+<p>A plain path in quotes, without <code>POSIX file</code>, reaches the shortcut as text instead of a file. The
+command gives back the shortcut's result, such as the text of Get CSV Statistics.</p>
+<p>In Terminal, use the <code>shortcuts</code> command; the file's path can be relative to the current folder:</p>
+<p><code>shortcuts run "Convert to Excel" -i orders.csv</code></p>
+<p>Add <code>-o</code> and a file name to write the shortcut's result to a file, such as the statistics:
+for a shortcut that ends with Get CSV Statistics, <code>shortcuts run "CSV Statistics" -i orders.csv -o statistics.txt</code>. Without <code>-o</code>, a text result is
+shown in Terminal.</p>
+<p>Where the files go is up to the shortcut's own actions, as when it runs from the Finder: with <strong>Ask
+Where to Save</strong> on, Save File still asks for a folder. With it off and no folder chosen, the file goes
+to the <strong>Shortcuts</strong> folder in iCloud Drive. When an action stops with a message, such as the one
+about the free trial, AppleScript gets it as an error and Terminal shows it after <code>Error:</code>.</p>
+<nav class="onward" aria-label="Previous and next topic"><a href="/colander/help/changes-by-other-programs/">← Changes by other programs</a><a href="/colander/help/keyboard-shortcuts/">Keyboard shortcuts →</a></nav>
+</article>
+</main>
+<footer>© 2026 Hans Bakker · <a href="/">Hans Bakker Apps</a></footer>
+<script src="/assets/help.js" defer></script>
+</body>
+</html>
