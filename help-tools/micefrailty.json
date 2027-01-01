@@ -5,5 +5,85 @@
   "title": "MiceFrailty Help",
   "intro": "How everything in MiceFrailty works, on the Mac, the iPhone and the iPad. Where it says iPhone, the iPad is meant too. New here? Begin with <a href=\"/micefrailty/help/how-it-fits-together/\">a simple example</a>.",
   "get": "/micefrailty/#get",
-  "clips": []
+  "clips": [
+    {
+      "topic": "getting-started",
+      "clip": "try-it",
+      "upright": true,
+      "after": "the small link below step 2",
+      "caption": "Open the demo lab: type your name, and score 40 made-up mice. Nothing leaves your iPhone."
+    },
+    {
+      "topic": "recording",
+      "clip": "record",
+      "upright": true,
+      "after": "Compare with Previous Assessment",
+      "caption": "Record an assessment: an answer on each screen, the two measurements, and the frailty index at the end."
+    },
+    {
+      "topic": "recording",
+      "clip": "finish-later",
+      "upright": true,
+      "after": "<strong>Finish Later</strong>",
+      "caption": "Called away? Your answers are kept, and you go on where you stopped."
+    },
+    {
+      "topic": "recording",
+      "clip": "change-an-answer",
+      "upright": true,
+      "after": "A saved assessment cannot be changed on the iPhone",
+      "caption": "Before you save, you can still change everything: tap the last answer at the top, then the right score."
+    },
+    {
+      "topic": "voice",
+      "clip": "voice",
+      "upright": true,
+      "after": "The microphone is only on while the phone waits",
+      "caption": "Score by voice, from the first item to “save”. Without sound: what you say is in the captions."
+    },
+    {
+      "topic": "voice",
+      "clip": "train-a-word",
+      "upright": true,
+      "after": "<em>Last training</em>",
+      "caption": "Train one word: say it three times, and the iPhone learns what it hears when you say it."
+    },
+    {
+      "topic": "studies-on-iphone",
+      "clip": "follow-a-mouse",
+      "upright": true,
+      "after": "Tap a mouse for its history chart",
+      "caption": "From a study to one mouse, with its chart and all its assessments."
+    },
+    {
+      "topic": "mice",
+      "clip": "add-mice",
+      "after": "Kas002",
+      "caption": "Add twenty mice at once, with the labels Kas001 to Kas020."
+    },
+    {
+      "topic": "studies",
+      "clip": "new-study",
+      "after": "(for example Control and Treated)",
+      "caption": "Make a study with two groups, and enlist ten mice in each."
+    },
+    {
+      "topic": "analysis",
+      "clip": "chart-to-mouse",
+      "after": "with that assessment highlighted",
+      "caption": "One value stands out in the chart: point at it, click it, and see the mouse’s history."
+    },
+    {
+      "topic": "corrections",
+      "clip": "correct",
+      "after": "the old and new value, and the reason",
+      "caption": "Correct one score, with a reason. The old score stays in the history."
+    },
+    {
+      "topic": "restoring",
+      "clip": "restore-a-study",
+      "after": "a deleted study returns with its mice",
+      "caption": "Make a backup, and bring a deleted study back with all its mice and assessments."
+    }
+  ]
 }
