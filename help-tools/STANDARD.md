@@ -71,8 +71,8 @@ never "User Guide" or "Manual".
 | Days per Country | The shared window |
 | LinguaMorpha | Its own code, because of its three languages and six courses, with the same layout |
 
-`help-tools/next/<app>.json` has the help settings for a version that isn't in the App Store yet.
-When it is: move it over `help-tools/<app>.json`, run `build_help.py <app>` and correct the links to the help.
+The web help follows the newest version that testers have, so it may be ahead of the App Store. `help-tools/next/shelfellows.json` has the settings for Shelfellows' help as topics:
+move it over `help-tools/shelfellows.json`, run `build_help.py shelfellows` and correct the links to the help.
 
 ## The clips
 
@@ -120,6 +120,6 @@ written says TODO, and the check fails until none is left. Then:
 4. Make the pictures and the clips, and give each clip its place.
 5. Run `check_site.py`. Look at the pages with `safari_look.swift` at 1200, 1000 and 375.
 6. Add the pages to `site` in `release-tools/apps/<app>.json`.
-7. Publish only when Hans says so.
+7. Publish with `publish.py`, only when Hans says so.
 
 Something new that works well for one app becomes part of this standard, and then every app gets it.

@@ -11,7 +11,7 @@ cd /Users/hans/HansBakkerApps/Website
 
 1. You change the text in **one place**: the folder `Help` in the app's own project.
 2. The **app** gets it with its next version.
-3. The **website** gets it when you make its pages and push them. Do that when that version is in the App Store, not before.
+3. The **website** gets it when you make its pages and publish them. That is when testers get the version, not when it is in the App Store.
 
 | App | Help text | Short help behind the ? |
 |---|---|---|
@@ -84,52 +84,44 @@ Then open the app, go to its help, and read your topic there once.
 
 ## Put the web help online
 
-The web help describes **the version people can get in the App Store**. So do this when the new version is out.
-An app that isn't in the store yet may go online any time.
+The web help follows **the newest version that testers have** in TestFlight: they are its main readers now. So publish it together
+with a test version. Where it matters to someone with the App Store version, say "from version 1.1.0".
 
-1. Is there a `help-tools/next/<app>.json`? Then move it over `help-tools/<app>.json`.
-2. In the app's project, be on the version that was released.
-3. Make the pages (`colander`, `countrydays`, `micefrailty` or `shelfellows`):
+1. Make the pages (`colander`, `countrydays`, `micefrailty` or `shelfellows`):
 
 ```bash
 python3 help-tools/build_help.py colander
 ```
 
-4. Check everything. There must be no ✗ for this app:
-
-```bash
-python3 help-tools/check_site.py
-```
-
-5. Look at the pages: start this, and open <http://localhost:8765/colander/help/>. Ctrl-C stops it.
+2. Look at them: start this, and open <http://localhost:8765/colander/help/>. Ctrl-C stops it.
 
 ```bash
 python3 -m http.server 8765
 ```
 
-6. Does the support page or the marketing page say something that has changed? Correct it.
-7. Commit, and bring it to `main`. **A push to `main` puts it online**, for all apps at once. So look first at what would go along:
+3. Does the support page or the marketing page say something that has changed? Correct it, and commit everything in `Website`.
+4. Publish everything that is waiting:
 
 ```bash
-git log --oneline origin/main..HEAD
+python3 help-tools/publish.py
 ```
 
-### A mistake that is online now
+Or only one app, and the rest keeps waiting:
 
-Correct it in `Help`. If the topics have nothing in them yet about a coming version, put the web help online as above.
-If they have, the web page has to be made from the released version: ask Claude to "correct this in the web help of the released version".
+```bash
+python3 help-tools/publish.py colander
+```
+
+It checks the pages, shows what changes online, and asks. Only after **yes** it puts them online.
+Is something wrong? Then it says what, and publishes nothing.
+
+Shelfellows' web help is still the single page of version 1.1. For the topics, first move `help-tools/next/shelfellows.json` over
+`help-tools/shelfellows.json`, and correct the links to the help on its other pages.
 
 ## What is online, and what is waiting?
 
-- `check_site.py` says **"the help isn't up to date"** for an app: its `Help` is newer than the pages in `Website`.
-  That is normal while a version is being made. It waits for the release.
-- Commits that are made but not online yet:
-
-```bash
-git fetch && git log --oneline origin/main..HEAD
-```
-
-- Which version of each app has the shared window: the table under "The help in the app" in STANDARD.md.
+Run `publish.py` and don't answer yes: it shows what is waiting, and changes nothing.
+If it says "the help isn't up to date", the `Help` of that app is newer than its web pages: make the pages.
 
 ## Change the help window itself
 
