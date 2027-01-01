@@ -106,6 +106,10 @@ a:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid
 .hero h1 { font-size: clamp(2em, 6vw, 3.1em); line-height: 1.08; margin: 0.5em auto 0.35em; max-width: 15em; text-wrap: balance; }
 .hero .lead { max-width: 36em; margin: 0 auto 18px; text-wrap: balance; }
 .hero .button { margin: 6px 4px; }
+/* Apple's own App Store badges: never changed, at least 40px high, with a quarter of the height free around them */
+.badge { display: inline-block; margin: 12px 24px 12px 0; vertical-align: top; }
+.badge img { display: block; height: 48px; width: auto; }
+.hero .badge { margin: 12px; }
 .small { color: var(--muted); font-size: 0.9em; }
 .pitch h2 { font-size: 1.7em; line-height: 1.2; text-wrap: balance; }
 .tiles { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); margin: 22px 0; }

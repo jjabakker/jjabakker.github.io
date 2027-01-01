@@ -19,16 +19,21 @@ when a page moves, a redirect stays in its place.
 
 ## The marketing page
 
-1. Icon, a headline that says what you get (not the app's name), one sentence, the App Store button,
+1. Icon, a headline that says what you get (not the app's name), one sentence, the App Store badge,
    and the price in a small line.
 2. The introduction clip: see "The clips".
 3. Three pictures of the app, side by side, with made-up data. Never somebody's real data.
 4. Four to six short parts, each about one thing you can do, each with a link to its help.
    Two or three of them have a clip.
-5. `id="get"`: the price, what you need, the App Store button.
+5. `id="get"`: the price, what you need, the App Store badge.
 
 About 500 words. Nothing the app in the App Store can't do yet, and no version numbers.
-An app that isn't out yet says "Coming soon" where the button would be.
+An app that isn't out yet says "Coming soon" where the badge would be.
+
+The badge is Apple's own picture, black, from `/assets/badges/`. Apple doesn't allow a drawn or changed one. With two,
+the App Store comes before the Mac App Store. The badge doesn't name the devices, so the small line below it does.
+LinguaMorpha has them in its three languages. Every page with a badge has Apple's trademark line in its footer.
+Source and rules: https://developer.apple.com/app-store/marketing/guidelines/
 
 ## The help
 
@@ -83,7 +88,7 @@ Every app gets ample clips: one for each thing that is easier to see than to rea
 - They are made by `Scripts/clips/render.swift` in the app's project, from pictures of made-up data.
   A new app starts with a copy of Colander's (Mac) or Shelfellows' (iPhone).
 
-Every app also has one **introduction clip**, `intro`, right under the title and the App Store button. It impresses
+Every app also has one **introduction clip**, `intro`, right under the title and the App Store badge. It impresses
 and doesn't explain:
 
 - 15 to 20 seconds, three or four of the app's best moments, and the icon with the name at the end.

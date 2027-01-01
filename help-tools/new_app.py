@@ -16,6 +16,9 @@ import sys
 sys.dont_write_bytecode = True
 from build_help import SITE, nav
 
+TRADEMARKS = ("Apple, the Apple logo, iPhone, iPad and Mac are trademarks of Apple Inc., registered in the U.S. and other "
+              "countries and regions. App Store is a service mark of Apple Inc.")
+
 
 def document(title, about, path, body, wide=False):
     return f"""<!DOCTYPE html>
@@ -62,7 +65,7 @@ def main():
             setup["groups"] = {"TODO: put the topics in groups": sorted(f.stem for f in source.glob("*.md") if f.stem != "index")}
     setup["clips"] = []
 
-    get = (f'<p><a class="button" href="https://apps.apple.com/app/id{a.app_store}">TODO: App Store for iPhone, iPad and Mac</a></p>'
+    get = (f'<p><a class="badge" href="https://apps.apple.com/app/id{a.app_store}"><img src="/assets/badges/app-store.svg" width="144" height="48" alt="Download {a.name} on the App Store"></a></p>'
            if a.app_store else "<p><b>Coming soon to the App Store, TODO: for iPhone, iPad and Mac</b></p>")
     shots = "\n".join(f'<img class="shot" src="/assets/{slug}/TODO_{n}.webp" width="660" height="1434" loading="lazy" alt="TODO: what you see">' for n in (1, 2, 3))
     front = f"""{nav(setup)}
@@ -72,7 +75,7 @@ def main():
 <h1>TODO: what you get, not the name</h1>
 <p class="lead">TODO: one sentence that says what the app does for you.</p>
 {get}
-<p class="small">TODO: the price, in one line.</p>
+<p class="small">TODO: the price and the devices, in one line.</p>
 </div>
 <div class="shots three">
 {shots}
@@ -136,7 +139,10 @@ def main():
     for place, title, body in (("", f"{app} — TODO", front), ("support/", f"{app} — Support", support), ("privacy/", f"{app} — Privacy Policy", privacy)):
         folder = SITE / slug / place
         folder.mkdir(parents=True)
-        (folder / "index.html").write_text(document(title, "TODO: one sentence for search engines", f"{slug}/{place}", body), encoding="utf-8")
+        page = document(title, "TODO: one sentence for search engines", f"{slug}/{place}", body)
+        if 'class="badge"' in page:
+            page = page.replace("</footer>", f"<br>{TRADEMARKS}</footer>")
+        (folder / "index.html").write_text(page, encoding="utf-8")
     (SITE / "assets" / slug / "clips").mkdir(parents=True, exist_ok=True)
     home.write_text(text.replace(end, card + end), encoding="utf-8")
     print(f"Started {slug}. Next: the steps under “A new app” in help-tools/STANDARD.md; check_site.py {slug} says what is left.")

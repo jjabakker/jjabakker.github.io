@@ -84,6 +84,11 @@ def check_app(slug):
     for clip in sorted(stored):
         if not (SITE / "assets" / slug / "clips" / f"{clip}.jpg").is_file():
             wrong.append(f"the clip {clip} has no still picture")
+    front = read(SITE / slug / "index.html")
+    if 'class="button" href="https://apps.apple.com' in front:
+        wrong.append("the marketing page must have Apple's App Store badge, not a button")
+    if 'class="badge"' in front and "trademarks of Apple" not in front:
+        wrong.append("the marketing page has a badge, but no trademark line in its footer")
     if not stored:
         notes.append("no clips yet")
     elif (SITE / slug / "index.html").is_file() and not on_front:
