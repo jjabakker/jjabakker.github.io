@@ -38,8 +38,6 @@ The app's own help is the only source. `help-tools/<app>.json` says where it is,
 | One HTML guide | One page | Shelfellows |
 
 A new app always gets the folder of topics, with the shared help window (next part). Wrong text? Change it in the app and build again.
-An app that also has a numbered manual, for a PDF, keeps that as the source: MiceFrailty's `Scripts/make-help.py` cuts it into
-the folder of topics.
 
 ## The help in the app
 
