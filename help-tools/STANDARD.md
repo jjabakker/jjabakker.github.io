@@ -50,10 +50,11 @@ never "User Guide" or "Manual".
 
 - The code is in `help-tools/app-help/`. `python3 help-tools/app_help.py` copies it to the apps in its list `APPS`;
   never change the copy in an app. `check_site.py` says when a copy differs.
-- The text is the folder `Help` in the app: `index.md` with `## Group` and `- [Title](topic.md)`, and a Markdown file per
+- The text is the folder `Help` at the top of the app's project, in every app at that same place, and in git there. The pages
+  under `/<app>/help/` are made from it. It has `index.md` with `## Group` and `- [Title](topic.md)`, and a Markdown file per
   topic that starts with `# Title`. Use headings: the search opens at them,
   and a link can too, `[Save As](saving.md#save-as)`. The website uses the same files and groups.
-- In `project.yml` the folder is a source with `type: folder`, and excluded from the sources around it.
+- In `project.yml` the folder is a source: `- path: Help` with `type: folder`.
 - Mac: `Window("<App> Help", id: HelpWindow.id) { HelpWindow(title: "<App> Help") }`, opened from the Help menu, ⌘?.
   iPhone and iPad: `.helpSheet("<App> Help", isPresented:)`, from Help in the settings.
 - There are two helps, and they must not look like the same one. The whole help is "<App> Help". A question mark on a
@@ -69,7 +70,7 @@ never "User Guide" or "Manual".
 | Colander | The shared window, in the version after 1.2.0. Mac only: the viewer for iPhone and iPad leads to the website |
 | MiceFrailty | The shared window, in version 1.1.0 |
 | Days per Country | One short screen; to be replaced |
-| LinguaMorpha | Its own code, because of its courses and languages, with the same layout |
+| LinguaMorpha | Its own code, because of its three languages and six courses, with the same layout |
 
 `help-tools/next/<app>.json` has the help settings for a version that isn't in the App Store yet.
 When it is: move it over `help-tools/<app>.json`, run `build_help.py <app>` and correct the links to the help.

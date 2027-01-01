@@ -1,7 +1,7 @@
 {
   "app": "Shelfellows",
   "slug": "shelfellows",
-  "source": "../Shelfellows/App/Help",
+  "source": "../Shelfellows/Help",
   "title": "Shelfellows Help",
   "description": "How to use Shelfellows: start a library, invite people, add books, and share what you thought of them.",
   "get": "/shelfellows/#get",
