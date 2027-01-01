@@ -54,8 +54,11 @@ never "User Guide" or "Manual".
 - In `project.yml` the folder is a source with `type: folder`, and excluded from the sources around it.
 - Mac: `Window("<App> Help", id: HelpWindow.id) { HelpWindow(title: "<App> Help") }`, opened from the Help menu, ⌘?.
   iPhone and iPad: `.helpSheet("<App> Help", isPresented:)`, from Help in the settings.
-- A question mark on a screen gives short help with that screen, and a way to its topic:
+- There are two helps, and they must not look like the same one. The whole help is "<App> Help". A question mark on a
+  screen gives the short help with that screen: titled "Help with This Page", with the screen's name above the list, and
+  at the bottom "More in <App> Help", which opens the topic about that screen:
   `HelpNavigation.shared.open("topic")`, then open the window or sheet. Shelfellows' `HelpView.swift` is the example.
+- A welcome or first screen has Help too, which opens "Getting started": people have the most questions there.
 - Test that every file is in the index and every link opens a topic: copy Shelfellows' `Tests/HelpTests.swift`.
 
 | App | Help in the app |
