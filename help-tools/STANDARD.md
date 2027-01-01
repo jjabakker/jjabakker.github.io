@@ -101,6 +101,10 @@ It follows this standard in its own way:
 - A new course also goes into the list in `web/docs/assets/js/nav-expand.js`.
 - Before publishing: `mkdocs build --strict`, `check_web_links.py` and `check_web_translations.py`.
 
+Its help text is in `LinguaMorpha/App/Resources/Help`, not in a `Help` folder at the top of the project as in the other apps.
+It differs because it is 21 long guides, a general one and one per course, each in English, Dutch and Spanish, and not a file per
+topic; many scripts use that path. Leave it there, unless the guides are ever split into topics.
+
 ## A new app
 
     python3 help-tools/new_app.py <address> "<Name>" --help-source ../<Project>/Help --icon <picture> [--app-store <id>]
