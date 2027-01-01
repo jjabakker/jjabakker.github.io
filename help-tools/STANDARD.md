@@ -64,7 +64,8 @@ never "User Guide" or "Manual".
 | App | Help in the app |
 |---|---|
 | Shelfellows | The shared window, in the version after 1.1 |
-| Colander, MiceFrailty | A window of their own that looks much like it; to be replaced |
+| Colander | The shared window, in the version after 1.2.0. Mac only: the viewer for iPhone and iPad leads to the website |
+| MiceFrailty | A window of its own that looks much like it; to be replaced |
 | Days per Country | One short screen; to be replaced |
 | LinguaMorpha | Its own code, because of its courses and languages, with the same layout |
 

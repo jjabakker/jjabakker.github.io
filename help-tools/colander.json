@@ -5,13 +5,6 @@
   "title": "Colander Help",
   "intro": "How everything in Colander for Mac works. On iPhone or iPad? See <a href=\"/colander/support/#on-iphone-and-ipad\">the questions about that app</a>.",
   "get": "/colander/#get",
-  "groups": {
-    "Start here": ["what-colander-is-for", "getting-started", "tutorial", "basics"],
-    "Look at your data": ["reading-files", "filters", "sorting", "statistics-and-group-by"],
-    "Check and change": ["checking", "editing", "find-and-replace", "cleaning"],
-    "Work with files": ["comparing-files", "combining-files", "splitting-files", "saving", "printing"],
-    "Good to know": ["protecting-your-data", "changes-by-other-programs", "shortcuts", "keyboard-shortcuts", "free-trial-and-purchase"]
-  },
   "clips": [
     {"topic": "basics", "clip": "select", "after": "selection never includes rows a filter hides", "caption": "Select: drag over cells, click a heading for the whole column, or select every cell with the same value at once."},
     {"topic": "editing", "clip": "edit", "after": "all of them; Esc cancels", "caption": "Edit: type in a cell, or select all cells with the same value and change them by typing once."},

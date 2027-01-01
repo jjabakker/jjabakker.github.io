@@ -12,7 +12,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent
 SHARED = SITE / "help-tools" / "app-help"
 # The folder for the copy, seen from HansBakkerApps.
-APPS = {"shelfellows": "Shelfellows/App/AppHelp"}
+APPS = {"colander": "Colander/Colander/AppHelp", "shelfellows": "Shelfellows/App/AppHelp"}
 
 
 def different():
