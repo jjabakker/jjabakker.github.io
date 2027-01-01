@@ -7,7 +7,7 @@ one Markdown manual with numbered sections, cut into topics as its .json says.
     python3 help-tools/build_help.py colander --check   fail if the pages aren't what the topics give
 
 Never edit a page under /<app>/help/: change the topic in the app's project and run this again.
-help-tools/<app>.json has the topic groups, and where each clip goes: after the block that holds "after".
+help-tools/<app>.json has the topic groups (without them, a folder's index.md gives them), and where each clip goes: after the block that holds "after".
 Needs: pip3 install markdown
 """
 import html
@@ -233,10 +233,25 @@ def cut_manual(setup, source):
     return texts
 
 
+def index_groups(source):
+    """The groups in the folder's index.md, the ones the help window in the app shows: ## Group, - [Title](topic.md)."""
+    groups = {}
+    for line in (source / "index.md").read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            names = groups.setdefault(line[3:].strip(), [])
+        elif topic := re.match(r"- \[[^\]]*\]\((.+?)\.md\)", line):
+            if not groups:
+                sys.exit(f"{source / 'index.md'}: a topic comes before the first ## group")
+            names.append(topic[1])
+    return groups
+
+
 def build(setup):
     source = (SITE / setup["source"]).resolve()
     if source.suffix in (".html", ".swift"):
         return build_guide(setup, source)
+    if "groups" not in setup and source.is_dir():
+        setup["groups"] = index_groups(source)
     slug, pages, search = setup["slug"], {}, []
     order = [n for names in setup["groups"].values() for n in names]
     texts = cut_manual(setup, source) if source.is_file() else {

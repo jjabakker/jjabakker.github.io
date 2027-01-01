@@ -39,7 +39,34 @@ The app's own help is the only source. `help-tools/<app>.json` says where it is,
 | One HTML guide | One page | Shelfellows |
 | A help screen in Swift, `part("Title", "symbol", [...])` | One page | Days per Country |
 
-For a new app with much to explain, take the folder of topics. Wrong text? Change it in the app and build again.
+A new app always gets the folder of topics, with the shared help window (next part). Wrong text? Change it in the app and build again.
+
+## The help in the app
+
+One help window for all apps, on Mac, iPhone and iPad: topics in groups at the left, a search above them that shows
+where the words are, the topic at the right. On iPhone the list comes first. It is called "<App> Help" everywhere,
+never "User Guide" or "Manual".
+
+- The code is in `help-tools/app-help/`. `python3 help-tools/app_help.py` copies it to the apps in its list `APPS`;
+  never change the copy in an app. `check_site.py` says when a copy differs.
+- The text is the folder `Help` in the app: `index.md` with `## Group` and `- [Title](topic.md)`, and a Markdown file per
+  topic that starts with `# Title`. Use headings: the search opens at them. The website uses the same files and groups.
+- In `project.yml` the folder is a source with `type: folder`, and excluded from the sources around it.
+- Mac: `Window("<App> Help", id: HelpWindow.id) { HelpWindow(title: "<App> Help") }`, opened from the Help menu, ⌘?.
+  iPhone and iPad: `.helpSheet("<App> Help", isPresented:)`, from Help in the settings.
+- A question mark on a screen gives short help with that screen, and a way to its topic:
+  `HelpNavigation.shared.open("topic")`, then open the window or sheet. Shelfellows' `HelpView.swift` is the example.
+- Test that every file is in the index and every link opens a topic: copy Shelfellows' `Tests/HelpTests.swift`.
+
+| App | Help in the app |
+|---|---|
+| Shelfellows | The shared window, in the version after 1.1 |
+| Colander, MiceFrailty | A window of their own that looks much like it; to be replaced |
+| Days per Country | One short screen; to be replaced |
+| LinguaMorpha | Its own code, because of its courses and languages, with the same layout |
+
+`help-tools/next/<app>.json` has the help settings for a version that isn't in the App Store yet.
+When it is: move it over `help-tools/<app>.json`, run `build_help.py <app>` and correct the links to the help.
 
 ## The clips
 
@@ -77,11 +104,12 @@ It follows this standard in its own way:
 This makes all pages, the menu, the help settings and the card on the home page. Everything that still has to be
 written says TODO, and the check fails until none is left. Then:
 
-1. Write the marketing page, support and privacy from what the app really does: its code, its store texts.
-2. Put the topics in groups in `help-tools/<app>.json`, and run `build_help.py <app>`.
-3. Make the pictures and the clips, and give each clip its place.
-4. Run `check_site.py`. Look at the pages with `safari_look.swift` at 1200, 1000 and 375.
-5. Add the pages to `site` in `release-tools/apps/<app>.json`.
-6. Publish only when Hans says so.
+1. Give the app the shared help window and write its topics ("The help in the app").
+2. Write the marketing page, support and privacy from what the app really does: its code, its store texts.
+3. Put the topics in groups in the app's `Help/index.md`, and run `build_help.py <app>`.
+4. Make the pictures and the clips, and give each clip its place.
+5. Run `check_site.py`. Look at the pages with `safari_look.swift` at 1200, 1000 and 375.
+6. Add the pages to `site` in `release-tools/apps/<app>.json`.
+7. Publish only when Hans says so.
 
 Something new that works well for one app becomes part of this standard, and then every app gets it.

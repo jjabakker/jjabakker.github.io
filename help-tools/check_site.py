@@ -9,6 +9,7 @@ import re
 import sys
 
 sys.dont_write_bytecode = True
+from app_help import different
 from build_help import SITE, build, nav
 
 LINGUA = SITE.parent / "LinguaMorpha" / "web"
@@ -73,6 +74,9 @@ def check_app(slug):
                 check_links(name, text, wrong)
     except (SystemExit, OSError, KeyError, AttributeError) as error:
         wrong.append(f"the help can't be made: {error}")
+    for app, name in different():
+        if app == slug:
+            wrong.append(f"the app's copy of the help window differs ({name}): run app_help.py")
     placed = {c["clip"] for c in setup["clips"]}
     stored = {f.stem for f in (SITE / "assets" / slug / "clips").glob("*.mp4")}
     for clip in sorted(stored - placed):

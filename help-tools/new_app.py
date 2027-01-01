@@ -57,7 +57,9 @@ def main():
     if not a.app_store:
         setup["get_label"] = "Coming soon"
     if source.is_dir():
-        setup["groups"] = {"TODO: put the topics in groups": sorted(f.stem for f in source.glob("*.md") if f.stem != "index")}
+        index = source / "index.md"
+        if not (index.is_file() and "\n## " in index.read_text(encoding="utf-8")):   # otherwise that has the groups
+            setup["groups"] = {"TODO: put the topics in groups": sorted(f.stem for f in source.glob("*.md") if f.stem != "index")}
     elif source.suffix == ".md":
         setup |= {"leave_out": [], "groups": {}, "topics": {}}   # micefrailty.json shows how
     elif source.suffix == ".swift":
