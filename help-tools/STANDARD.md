@@ -30,13 +30,12 @@ An app that isn't out yet says "Coming soon" where the button would be.
 ## The help
 
 The app's own help is the only source. `help-tools/<app>.json` says where it is, and
-`build_help.py <app>` makes the pages. It reads three kinds:
+`build_help.py <app>` makes the pages. It reads two kinds:
 
 | Help in the app | On the web | Example |
 |---|---|---|
 | A folder with a Markdown file per topic | A page per topic, with search | Colander, MiceFrailty |
 | One HTML guide | One page | Shelfellows |
-| A help screen in Swift, `part("Title", "symbol", [...])` | One page | Days per Country |
 
 A new app always gets the folder of topics, with the shared help window (next part). Wrong text? Change it in the app and build again.
 An app that also has a numbered manual, for a PDF, keeps that as the source: MiceFrailty's `Scripts/make-help.py` cuts it into
@@ -69,7 +68,7 @@ never "User Guide" or "Manual".
 | Shelfellows | The shared window, in the version after 1.1 |
 | Colander | The shared window, in the version after 1.2.0. Mac only: the viewer for iPhone and iPad leads to the website |
 | MiceFrailty | The shared window, in version 1.1.0 |
-| Days per Country | One short screen; to be replaced |
+| Days per Country | The shared window |
 | LinguaMorpha | Its own code, because of its three languages and six courses, with the same layout |
 
 `help-tools/next/<app>.json` has the help settings for a version that isn't in the App Store yet.

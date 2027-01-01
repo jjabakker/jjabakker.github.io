@@ -60,8 +60,6 @@ def main():
         index = source / "index.md"
         if not (index.is_file() and "\n## " in index.read_text(encoding="utf-8")):   # otherwise that has the groups
             setup["groups"] = {"TODO: put the topics in groups": sorted(f.stem for f in source.glob("*.md") if f.stem != "index")}
-    elif source.suffix == ".swift":
-        setup["numbers"] = "TODO: the folder with the Swift files whose numbers the help names, or remove this line"
     setup["clips"] = []
 
     get = (f'<p><a class="button" href="https://apps.apple.com/app/id{a.app_store}">TODO: App Store for iPhone, iPad and Mac</a></p>'

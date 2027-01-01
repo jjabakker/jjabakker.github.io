@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Makes an app's help pages from the help in the app's own project: a folder of Markdown topics, one page
-each, or one HTML guide or the app's own help screen in Swift, which stay one page.
+each, or one HTML guide, which stays one page.
 
     python3 help-tools/build_help.py colander           write /colander/help/
     python3 help-tools/build_help.py colander --check   fail if the pages aren't what the topics give
@@ -142,8 +142,7 @@ def plain(body):
 def build_guide(setup, source):
     """One HTML guide: one page, with its sections at the left."""
     slug = setup["slug"]
-    body = (swift_screen(setup, source) if source.suffix == ".swift" else
-            re.search(r"<main>\n(.*?)\n?</main>", source.read_text(encoding="utf-8"), re.S).group(1))
+    body = re.search(r"<main>\n(.*?)\n?</main>", source.read_text(encoding="utf-8"), re.S).group(1)
     body = re.sub(r'<div class="summary">.*?</div>\n', "", body, flags=re.S)  # its own list of sections
     body = re.sub(r"<h1>.*?</h1>", f"<h1>{setup['title']}</h1>", body, count=1)
     sections = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', body)
@@ -151,22 +150,6 @@ def build_guide(setup, source):
         body = add_clip(body, slug, clip)
     path = f"{slug}/help/"
     return {path + "index.html": page(setup, setup["title"], setup["description"], path, {}, body, sections=sections)}
-
-
-def swift_screen(setup, source):
-    """The help screen of an app: part("Title", "symbol", ["line", ...]) becomes a section with its paragraphs."""
-    def number(match):  # \\(Tally.defaultLimit) is the number in the app's own Tally.swift
-        kind, name = match[1].split(".")
-        found = re.search(rf"static let {name}\b[^=\n]*= (\d+)", (SITE / setup["numbers"] / f"{kind}.swift").read_text(encoding="utf-8"))
-        return found[1] if found else sys.exit(f"{match[1]} has no number in {kind}.swift")
-
-    out = [f"<h1>{setup['title']}</h1>", f"<p>{setup['intro']}</p>"]
-    for title, lines in re.findall(r'part\("([^"]+)", "[^"]+", \[\n(.*?)\n\s*\]\)', source.read_text(encoding="utf-8"), re.S):
-        out.append(f'<h2 id="{re.sub(r"[^a-z]+", "-", title.lower())}">{html.escape(title)}</h2>')
-        for line in re.findall(r'^\s*"(.*)",?$', lines, re.M):
-            text = html.escape(re.sub(r"\\\((\w+\.\w+)\)", number, line), quote=False)
-            out.append("<p>" + re.sub(r"^(Seen|Inferred|Edited):", r"<b>\1:</b>", text) + "</p>")
-    return "\n".join(out)
 
 
 def index_groups(source):
@@ -184,7 +167,7 @@ def index_groups(source):
 
 def build(setup):
     source = (SITE / setup["source"]).resolve()
-    if source.suffix in (".html", ".swift"):
+    if source.suffix == ".html":
         return build_guide(setup, source)
     if "groups" not in setup and source.is_dir():
         setup["groups"] = index_groups(source)
@@ -227,7 +210,7 @@ def build(setup):
         f'<h2>{html.escape(group)}</h2>\n<ul>' + "".join(f'<li><a href="/{slug}/help/{n}/">{html.escape(topics[n])}</a></li>' for n in names) + "</ul>\n"
         for group, names in setup["groups"].items())
     start = f"<h1>{setup['title']}</h1>\n<p>{setup['intro']}</p>\n{cards}"
-    pages[f"{slug}/help/index.html"] = page(setup, setup["title"], f"Help for {setup['app']}: {len(order)} topics, with clips and search.",
+    pages[f"{slug}/help/index.html"] = page(setup, setup["title"], f"Help for {setup['app']}: {len(order)} topics, with {'clips and ' if setup['clips'] else ''}search.",
                                             f"{slug}/help/", topics, start)
     pages[f"{slug}/help/search.json"] = json.dumps(search, ensure_ascii=False)
     return pages
