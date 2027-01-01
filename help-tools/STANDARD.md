@@ -30,16 +30,17 @@ An app that isn't out yet says "Coming soon" where the button would be.
 ## The help
 
 The app's own help is the only source. `help-tools/<app>.json` says where it is, and
-`build_help.py <app>` makes the pages. It reads four kinds:
+`build_help.py <app>` makes the pages. It reads three kinds:
 
 | Help in the app | On the web | Example |
 |---|---|---|
-| A folder with a Markdown file per topic | A page per topic, with search | Colander |
-| One Markdown manual with numbered sections | Cut into topics, with search | MiceFrailty |
+| A folder with a Markdown file per topic | A page per topic, with search | Colander, MiceFrailty |
 | One HTML guide | One page | Shelfellows |
 | A help screen in Swift, `part("Title", "symbol", [...])` | One page | Days per Country |
 
 A new app always gets the folder of topics, with the shared help window (next part). Wrong text? Change it in the app and build again.
+An app that also has a numbered manual, for a PDF, keeps that as the source: MiceFrailty's `Scripts/make-help.py` cuts it into
+the folder of topics.
 
 ## The help in the app
 
@@ -50,14 +51,15 @@ never "User Guide" or "Manual".
 - The code is in `help-tools/app-help/`. `python3 help-tools/app_help.py` copies it to the apps in its list `APPS`;
   never change the copy in an app. `check_site.py` says when a copy differs.
 - The text is the folder `Help` in the app: `index.md` with `## Group` and `- [Title](topic.md)`, and a Markdown file per
-  topic that starts with `# Title`. Use headings: the search opens at them. The website uses the same files and groups.
+  topic that starts with `# Title`. Use headings: the search opens at them,
+  and a link can too, `[Save As](saving.md#save-as)`. The website uses the same files and groups.
 - In `project.yml` the folder is a source with `type: folder`, and excluded from the sources around it.
 - Mac: `Window("<App> Help", id: HelpWindow.id) { HelpWindow(title: "<App> Help") }`, opened from the Help menu, ⌘?.
   iPhone and iPad: `.helpSheet("<App> Help", isPresented:)`, from Help in the settings.
 - There are two helps, and they must not look like the same one. The whole help is "<App> Help". A question mark on a
   screen gives the short help with that screen: titled "Help with This Page", with the screen's name above the list, and
   at the bottom "More in <App> Help", which opens the topic about that screen:
-  `HelpNavigation.shared.open("topic")`, then open the window or sheet. Shelfellows' `HelpView.swift` is the example.
+  `HelpNavigation.shared.open("topic")`, or `"topic#heading"`, then open the window or sheet. Shelfellows' `HelpView.swift` is the example.
 - A welcome or first screen has Help too, which opens "Getting started": people have the most questions there.
 - Test that every file is in the index and every link opens a topic: copy Shelfellows' `Tests/HelpTests.swift`.
 
@@ -65,7 +67,7 @@ never "User Guide" or "Manual".
 |---|---|
 | Shelfellows | The shared window, in the version after 1.1 |
 | Colander | The shared window, in the version after 1.2.0. Mac only: the viewer for iPhone and iPad leads to the website |
-| MiceFrailty | A window of its own that looks much like it; to be replaced |
+| MiceFrailty | The shared window, in version 1.1.0 |
 | Days per Country | One short screen; to be replaced |
 | LinguaMorpha | Its own code, because of its courses and languages, with the same layout |
 

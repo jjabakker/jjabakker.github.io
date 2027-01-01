@@ -20,20 +20,20 @@
 </details>
 <article>
 <h1 id="keeping-data-safe-and-correct">Keeping data safe and correct</h1>
-<h2 id="s3-1">How data is kept from being lost</h2>
+<h2 id="how-data-is-kept-from-being-lost">How data is kept from being lost</h2>
 <ul>
 <li><strong>Every assessment is kept in its study,</strong> in the iCloud of the study's owner, whoever recorded it. There is no second copy with the researcher (<a href="/micefrailty/help/who-keeps-an-assessment/">Who keeps an assessment</a>), so the owner's backups are what protects it (<a href="/micefrailty/help/backing-up/">Backing up</a>).</li>
 <li><strong>Saved assessments are safe without a network.</strong> The iPhone saves an assessment on the device first and sends it when the connection returns. The sync status shows how many changes are still waiting.</li>
 <li><strong>An unfinished assessment is kept too,</strong> on the iPhone or iPad you score on, after every answer (<a href="/micefrailty/help/recording/">Recording an assessment</a>). It is not in iCloud or in a backup until you save it.</li>
 <li><strong>Automatic backups.</strong> While the Mac app is open, it writes a full backup of the lab every week, and of each study you own, to a folder you choose. Choose one outside iCloud, such as an external disk or a network drive. The Mac first fetches the newest data from iCloud, so the backup is up to date. The last five backups are kept, and the Mac warns when the last backup is older than two weeks or no folder is chosen. The lab manager can also make a backup by hand, on the Mac or the iPhone (<a href="/micefrailty/help/backing-up/">Backing up</a>).</li>
 <li><strong>Open formats.</strong> Backups and exports are JSON and CSV files, readable without MiceFrailty, for example in Excel or R (<a href="/micefrailty/help/exporting/">Exporting for analysis</a>).</li>
-<li><strong>A PDF of every assessment, if you want one.</strong> With <strong>Assessment PDFs</strong> switched on (iPhone settings, <a href="/micefrailty/help/iphone-settings/">Settings</a>), every assessment you save is also written as a PDF into a folder you choose, for example in iCloud Drive; on the Mac, <strong>Correction PDFs</strong> does the same after each correction (<a href="/micefrailty/help/corrections/">Corrections</a>). Together they form a paper record of the study, outside the app.</li>
-<li><strong>Deleting a study or a lab requires a backup first:</strong> one made just before, unless you deliberately choose to skip it. You also type its name. Closing a lab with others in it also requires a file for every study (<a href="/micefrailty/help/leaving-or-closing-a-lab/#s7-4">Closing a lab with others in it</a>).</li>
-<li><strong>When something unexpected is found</strong> (two labs in one account, or studies left behind after a lab was closed), the Mac first writes a safety copy, and only then offers to clean up (<a href="/micefrailty/help/leaving-or-closing-a-lab/#s7-2a">Two labs in your iCloud</a>, <a href="/micefrailty/help/leaving-or-closing-a-lab/#s7-2b">Studies not in this lab</a>). Safety copies are never removed automatically.</li>
+<li><strong>A PDF of every assessment, if you want one.</strong> With <strong>Assessment PDFs</strong> switched on (iPhone settings, <a href="/micefrailty/help/iphone-settings/">Settings on the iPhone</a>), every assessment you save is also written as a PDF into a folder you choose, for example in iCloud Drive; on the Mac, <strong>Correction PDFs</strong> does the same after each correction (<a href="/micefrailty/help/corrections/">Corrections</a>). Together they form a paper record of the study, outside the app.</li>
+<li><strong>Deleting a study or a lab requires a backup first:</strong> one made just before, unless you deliberately choose to skip it. You also type its name. Closing a lab with others in it also requires a file for every study (<a href="/micefrailty/help/leaving-or-closing-a-lab/#closing-a-lab-with-others-in-it">Closing a lab with others in it</a>).</li>
+<li><strong>When something unexpected is found</strong> (two labs in one account, or studies left behind after a lab was closed), the Mac first writes a safety copy, and only then offers to clean up (<a href="/micefrailty/help/leaving-or-closing-a-lab/#two-labs-in-your-icloud">Two labs in your iCloud</a>, <a href="/micefrailty/help/leaving-or-closing-a-lab/#studies-not-in-this-lab">Studies not in this lab</a>). Safety copies are never removed automatically.</li>
 <li><strong>Changes to a study can be undone.</strong> <strong>File → Restore from Backup…</strong> puts a study back exactly as it was in a backup, and brings back a study deleted by mistake (<a href="/micefrailty/help/restoring/">Restoring</a>). A safety copy of the study as it is now is saved first, so the restore itself can be undone too.</li>
 <li><strong>Deleting the app is not deleting the data.</strong> Everything comes back from iCloud on reinstalling, or on a new device with the same Apple account.</li>
 </ul>
-<h2 id="s3-2">How the data is kept correct</h2>
+<h2 id="how-the-data-is-kept-correct">How the data is kept correct</h2>
 <ul>
 <li><strong>Who, when and from where.</strong> Every assessment records the mouse, the assessor's name, the date and time, and the study it was recorded from. A later change of name does not change saved assessments.</li>
 <li><strong>A saved assessment is never overwritten.</strong> On the iPhone it cannot be changed once saved. On the Mac, the study's owner can correct it (<a href="/micefrailty/help/corrections/">Corrections</a>). Each correction is a new record with who made it, when, the old and the new value and the reason, so the original always remains and the history can be viewed.</li>
@@ -45,7 +45,7 @@
 <li><strong>Blind scoring.</strong> In a blind study, assessors see no groups, ages or earlier scores while scoring.</li>
 <li><strong>Who sees what.</strong> A study and its assessments are shared, through iCloud, only with its members, so others in the lab cannot read them.</li>
 </ul>
-<h2 id="s3-3">Limits you should know</h2>
+<h2 id="limits-you-should-know">Limits you should know</h2>
 <ul>
 <li><strong>Automatic backups only run while the Mac app is open.</strong> Open it regularly, or make a backup by hand.</li>
 <li><strong>Some rules are kept by the app, not by iCloud.</strong> For example, only the owner corrects assessments and only the lab manager adds mice (apart from those that come with a study from a backup, <a href="/micefrailty/help/adding-a-study/">Adding a study from a backup</a>). Members of a study can technically write to it, because they have to save their assessments there. The app keeps these rules, and every change is logged.</li>

@@ -96,6 +96,33 @@ struct HelpBook: Sendable {
         return url.deletingPathExtension().lastPathComponent
     }
 
+    /// The place a link such as `saving.md#save-as` opens, for `find`: "saving#save-as".
+    static func place(of url: URL) -> String? {
+        topicID(of: url).map { topic in url.fragment().map { "\(topic)#\($0)" } ?? topic }
+    }
+
+    /// "saving#save-as": the topic, the number of that heading in it, and the heading. "saving": the topic's top.
+    func find(_ place: String) -> (topic: HelpTopic, heading: Int, title: String)? {
+        let parts = place.split(separator: "#", maxSplits: 1).map(String.init)
+        guard let topic = topics.first(where: { $0.id == parts.first }) else { return nil }
+        let titles = Self.pieces(of: topic.text).map(\.title)
+        let heading = parts.count > 1 ? titles.firstIndex { Self.slug($0) == parts[1] } ?? 0 : 0
+        return (topic, heading, heading == 0 ? topic.title : titles[heading])
+    }
+
+    /// No text between the topic's title and its first heading.
+    static func startsWithHeading(_ text: String) -> Bool {
+        pieces(of: text).first.map { $0.body.split(whereSeparator: \.isNewline).count <= 1 } ?? false
+    }
+
+    /// A heading's name in a link, the same as on the website: "Save As…" → "save-as".
+    static func slug(_ heading: String) -> String {
+        heading.decomposedStringWithCompatibilityMapping.unicodeScalars.filter(\.isASCII)
+            .reduce(into: "") { $0.unicodeScalars.append($1) }
+            .replacing(#/[^\w\s\-]/#, with: "").trimmingCharacters(in: .whitespaces).lowercased()
+            .replacing(#/[\-\s]+/#, with: "-")
+    }
+
     // MARK: Search
 
     /// Every piece of the help that holds the words, in reading order, with its place and a line of text

@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Makes an app's help pages from the help in the app's own project: a folder of Markdown topics, one page
-each, one HTML guide or the app's own help screen in Swift, which stay one page, or
-one Markdown manual with numbered sections, cut into topics as its .json says.
+each, or one HTML guide or the app's own help screen in Swift, which stay one page.
 
     python3 help-tools/build_help.py colander           write /colander/help/
     python3 help-tools/build_help.py colander --check   fail if the pages aren't what the topics give
@@ -17,6 +16,7 @@ import sys
 from pathlib import Path
 
 import markdown
+from markdown.extensions.toc import slugify
 
 SITE = Path(__file__).resolve().parent.parent
 LIST = re.compile(r"(- |\d+\. )")
@@ -169,70 +169,6 @@ def swift_screen(setup, source):
     return "\n".join(out)
 
 
-SECTION = re.compile(r"^#{2,3} (\d+(?:\.\d+)?[a-z]?)\.? (.+)$")
-
-
-def cut_manual(setup, source):
-    """A manual with numbered sections: (topic -> Markdown, topic -> title). A reference such as (5.12) becomes a link."""
-    parts, now, code = {}, None, False  # number -> [title, lines]
-    for line in source.read_text(encoding="utf-8").splitlines():
-        code ^= line.startswith("```")
-        head = None if code else SECTION.match(line)
-        if head:
-            now = head.group(1)
-            parts[now] = [re.sub(r" \([^)]*\)$", "", head.group(2)), []]
-        elif now:
-            parts[now][1].append(line)
-    place, used = {}, set(setup["leave_out"])
-    for name, topic in setup["topics"].items():
-        for number in topic["sections"]:
-            if number not in parts:
-                sys.exit(f"{name}: section {number} isn't in {source.name}")
-            title = parts[number][0]
-            own = [n for n in parts if n.startswith(number + ".")]  # a chapter brings its sections
-            for n in [number] + own:
-                used.add(n)
-                place[n] = (parts[n][0], name, len(topic["sections"]) + len(own) > 1 and not (n == number and own))
-    # A chapter without text of its own, whose sections are in topics, is only a heading.
-    left = [n for n in parts if n not in used and "".join(parts[n][1]).strip()]
-    if left:
-        sys.exit(f"{source.name} has sections that are in no topic: {', '.join(left)}")
-    slug = setup["slug"]
-
-    def link(number):
-        title, name, part = place[number]
-        return f"[{title}](/{slug}/help/{name}/{'#s' + number.replace('.', '-') if part else ''})"
-
-    def refer(line):
-        line = re.sub(r"(?<!such as \()(?<![\d.\w])(\d\.\d{1,2}[a-z]?)(?![\w]|\.\d)", lambda m: link(m[1]) if m[1] in place else m[0], line)
-        line = re.sub(r"\bsection (\d[a-z]?)\b", lambda m: link(m[1]) if m[1] in place else m[0], line)
-        return re.sub(r"(?<=\*, )(\d)(?=[,)])", lambda m: link(m[1]) if m[1] in place else m[0], line)
-
-    def text(number):
-        out, code = [], False
-        for line in parts[number][1]:
-            code ^= line.startswith("```")
-            if not code:
-                line = re.sub(r"^  (?=\|)", "", line)        # a table in a list stands on its own
-                line = re.sub(r"^   (?=\S)", "    ", line)   # a second paragraph in a numbered step
-                line = re.sub(r"^###", "##", line) if line.startswith("### ") else line
-                line = "".join(p if p.startswith("`") else refer(p) for p in re.split(r"(`[^`]*`)", line))
-            out.append(line)
-        return "\n".join(out).strip()
-
-    texts = {}
-    for name, topic in setup["topics"].items():
-        out = [f"# {topic['title']}"]
-        for number in topic["sections"]:
-            own = [n for n in parts if n.startswith(number + ".")]
-            for n in [number] + own:
-                if place[n][2]:
-                    out.append(f"## {parts[n][0]} {{#s{n.replace('.', '-')}}}")
-                out.append(text(n))
-        texts[name] = "\n\n".join(p for p in out if p) + "\n"
-    return texts
-
-
 def index_groups(source):
     """The groups in the folder's index.md, the ones the help window in the app shows: ## Group, - [Title](topic.md)."""
     groups = {}
@@ -254,8 +190,7 @@ def build(setup):
         setup["groups"] = index_groups(source)
     slug, pages, search = setup["slug"], {}, []
     order = [n for names in setup["groups"].values() for n in names]
-    texts = cut_manual(setup, source) if source.is_file() else {
-        f.stem: f.read_text(encoding="utf-8") for f in source.glob("*.md") if f.stem != "index"}
+    texts = {f.stem: f.read_text(encoding="utf-8") for f in source.glob("*.md") if f.stem != "index"}
     have = set(texts)
     if have != set(order):
         sys.exit(f"help-tools/{slug}.json and {source} differ in: {', '.join(sorted(have ^ set(order)))}")
@@ -264,10 +199,12 @@ def build(setup):
         md = markdown.Markdown(extensions=["tables", "fenced_code", "sane_lists", "toc", "attr_list"])
         body = md.convert(prepare(texts[name]))
         words = plain(body)
-        for target in re.findall(r'href="([^"/:#]+)\.md"', body):
+        for target, heading in re.findall(r'href="([^"/:#]+)\.md(?:#([^"]*))?"', body):
             if target not in topics:
                 sys.exit(f"{name}.md links to {target}.md, which isn't there")
-        body = re.sub(r'href="([^"/:#]+)\.md"', rf'href="/{slug}/help/\1/"', body)
+            if heading and heading not in [slugify(h, "-") for h in re.findall(r"^##+ (.+)$", texts[target], re.M)]:
+                sys.exit(f"{name}.md links to #{heading}, which isn't a heading in {target}.md")
+        body = re.sub(r'href="([^"/:#]+)\.md(#[^"]*)?"', rf'href="/{slug}/help/\1/\2"', body)
         body = body.replace("<table>", '<div class="table"><table>').replace("</table>", "</table>\n</div>")
         for clip in (c for c in setup["clips"] if c["topic"] == name):
             body = add_clip(body, slug, clip)

@@ -3,7 +3,7 @@
 
     python3 help-tools/new_app.py <address> "<Name>" --help-source ../<Project>/Help --icon <picture> [--app-store <id>]
 
---help-source: a folder of Markdown topics, a Markdown manual, an HTML guide or a help screen in Swift.
+--help-source: a folder of Markdown topics, an HTML guide or a help screen in Swift.
 Without --app-store the app is "Coming soon".
 """
 import argparse
@@ -60,8 +60,6 @@ def main():
         index = source / "index.md"
         if not (index.is_file() and "\n## " in index.read_text(encoding="utf-8")):   # otherwise that has the groups
             setup["groups"] = {"TODO: put the topics in groups": sorted(f.stem for f in source.glob("*.md") if f.stem != "index")}
-    elif source.suffix == ".md":
-        setup |= {"leave_out": [], "groups": {}, "topics": {}}   # micefrailty.json shows how
     elif source.suffix == ".swift":
         setup["numbers"] = "TODO: the folder with the Swift files whose numbers the help names, or remove this line"
     setup["clips"] = []
