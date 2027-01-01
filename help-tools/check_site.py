@@ -77,7 +77,7 @@ def check_app(slug):
     for app, name in different():
         if app == slug:
             wrong.append(f"the app's copy of the help window differs ({name}): run app_help.py")
-    placed = {c["clip"] for c in setup["clips"]}
+    placed = {c["clip"] for c in setup["clips"]} | {"intro"}   # the introduction clip is only on the marketing page
     stored = {f.stem for f in (SITE / "assets" / slug / "clips").glob("*.mp4")}
     for clip in sorted(stored - placed):
         wrong.append(f"the clip {clip} has no place in the help")
@@ -88,11 +88,12 @@ def check_app(slug):
         notes.append("no clips yet")
     elif (SITE / slug / "index.html").is_file() and not on_front:
         notes.append("no clip on the marketing page")
+    if "intro" not in stored or 'class="intro-clip"' not in read(SITE / slug / "index.html"):
+        notes.append("no introduction clip")
     home = read(SITE / "index.html")
     card = next((c for c in home.split('<section class="app-card">') if f'href="/{slug}/"' in c), "")
-    for place in ("", "help/", "support/", "privacy/"):
-        if f'href="/{slug}/{place}"' not in card:
-            wrong.append(f"the card on the home page has no link to /{slug}/{place}")
+    if re.findall(r'href="([^"]*)"', card.split("</section>")[0]) != [f"/{slug}/"]:
+        wrong.append(f"the card on the home page must have one link, to /{slug}/")
     if "TODO" in card:
         wrong.append("the card on the home page still says TODO")
     return wrong, notes, len(stored)
@@ -134,6 +135,8 @@ def check_lingua():
     clips = len(list(docs.rglob("*.mp4")))
     if not clips:
         notes.append("no clips yet")
+    if 'class="intro-clip"' not in read(docs / "index.md"):
+        notes.append("no introduction clip")
     return wrong, notes, clips
 
 

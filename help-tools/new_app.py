@@ -120,16 +120,14 @@ def main():
     text, end = home.read_text(encoding="utf-8"), "  </section>\n</div>\n</main>"
     if text.count(end) != 1:
         sys.exit("The end of the cards on the home page isn't where it was.")
-    store = f'<a href="https://apps.apple.com/app/id{a.app_store}">App Store</a> · ' if a.app_store else ""
+    soon = "" if a.app_store else '      <p class="platforms">Coming soon</p>\n'
     card = f"""  </section>
 
   <section class="app-card">
     <img class="app-icon" src="/assets/icons/{slug}.png" alt="" width="88" height="88">
     <div>
-      <h2>{app}</h2>
-      <p class="platforms">TODO: iPhone · iPad · Mac{"" if a.app_store else " · Coming soon"}</p>
-      <p>TODO: what it does, in one or two sentences.</p>
-      <p class="links">{store}<a href="/{slug}/">Website</a> · <a href="/{slug}/help/">Help</a> · <a href="/{slug}/support/">Support</a> · <a href="/{slug}/privacy/">Privacy</a></p>
+      <h2><a href="/{slug}/">{app}</a></h2>
+{soon}      <p>TODO: what it does, in one or two sentences.</p>
     </div>
 """
     icon = SITE / "assets" / "icons" / f"{slug}.png"

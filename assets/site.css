@@ -44,7 +44,15 @@ main.wide { max-width: 900px; }
 .app-card h2 { border: 0; margin: 0; padding: 0; font-size: 1.35em; }
 .app-card p { margin: 6px 0 0; }
 .app-card .platforms { color: var(--muted); font-size: 0.9em; margin-top: 2px; }
-.app-card .links { margin-top: 10px; }
+/* The whole card is one link, to the app's page */
+.app-card { position: relative; }
+.app-card h2 a { color: inherit; text-decoration: none; }
+.app-card h2 a::before { content: ""; position: absolute; inset: 0; border-radius: 16px; }
+.app-card h2 a::after { content: " ›"; color: var(--muted); font-weight: 400; }
+.app-card:hover h2 a { color: var(--navy); }
+.app-card:hover { box-shadow: 0 0 0 1px var(--line), 0 4px 16px rgba(0,0,0,0.08); }
+.app-card h2 a:focus-visible { outline: none; }
+.app-card h2 a:focus-visible::before { outline: 3px solid var(--navy); }
 @media (max-width: 520px) {
   .app-card { flex-direction: column; gap: 14px; }
 }
@@ -83,6 +91,14 @@ a:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid
 .clip video { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
 .clip.upright { max-width: 320px; }
 .clip figcaption { color: var(--muted); font-size: 0.9em; margin-top: 8px; }
+
+/* The introduction clip at the top of a marketing page; intro-clip.js starts it. Also in LinguaMorpha's extra.css */
+.intro-clip { position: relative; max-width: 860px; margin: 1.2rem auto 1.6rem; }
+.intro-clip video { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: 0 10px 34px rgba(13,28,59,0.18); cursor: pointer; }
+.intro-clip button { position: absolute; right: 10px; bottom: 10px; width: 36px; height: 36px; border-radius: 50%; background: rgba(13,28,59,0.55); color: #fff; cursor: pointer; }
+.intro-clip button::before { content: ""; display: block; width: 10px; height: 12px; margin: auto; border: solid #fff; border-width: 0 3px; box-sizing: border-box; }
+.intro-clip button.paused::before { width: 0; height: 0; border: solid transparent; border-width: 7px 0 7px 12px; border-left-color: #fff; transform: translateX(2px); }
+.intro-clip button:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
 
 /* Marketing */
 .hero { text-align: center; padding-top: 20px; }

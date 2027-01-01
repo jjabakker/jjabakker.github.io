@@ -12,17 +12,20 @@ pictures and clips differ. `python3 help-tools/check_site.py` says what doesn't 
 | `/<app>/support/` | Common questions, and how to reach us |
 | `/<app>/privacy/` | The privacy policy. The App Store links to it |
 
-The app also has a card on the home page. An address that was ever published keeps working:
+The app also has a card on the home page. The whole card is one link, to the app's page; the menu there leads to
+help, support and privacy. The card has the name and what the app does, and "Coming soon" when it isn't in the App
+Store yet; the devices are on the app's page. An address that was ever published keeps working:
 when a page moves, a redirect stays in its place.
 
 ## The marketing page
 
 1. Icon, a headline that says what you get (not the app's name), one sentence, the App Store button,
    and the price in a small line.
-2. Three pictures of the app, side by side, with made-up data. Never somebody's real data.
-3. Four to six short parts, each about one thing you can do, each with a link to its help.
+2. The introduction clip: see "The clips".
+3. Three pictures of the app, side by side, with made-up data. Never somebody's real data.
+4. Four to six short parts, each about one thing you can do, each with a link to its help.
    Two or three of them have a clip.
-4. `id="get"`: the price, what you need, the App Store button.
+5. `id="get"`: the price, what you need, the App Store button.
 
 About 500 words. Nothing the app in the App Store can't do yet, and no version numbers.
 An app that isn't out yet says "Coming soon" where the button would be.
@@ -79,6 +82,16 @@ Every app gets ample clips: one for each thing that is easier to see than to rea
   a caption under it, and it only plays when you press play.
 - They are made by `Scripts/clips/render.swift` in the app's project, from pictures of made-up data.
   A new app starts with a copy of Colander's (Mac) or Shelfellows' (iPhone).
+
+Every app also has one **introduction clip**, `intro`, right under the title and the App Store button. It impresses
+and doesn't explain:
+
+- 15 to 20 seconds, three or four of the app's best moments, and the icon with the name at the end.
+- Results, not buttons: no "tap here". Few words, so large that you can read them on a phone.
+- It starts by itself without sound, and repeats. A button pauses it, and it stays still for people who have asked for
+  less motion: `/assets/intro-clip.js`. The other clips only play when you press play.
+- What it says must be true, and what it shows is the app, with made-up data.
+- It is made by `Scripts/clips/intro.swift` in the app's project. A new app starts with a copy of MiceFrailty's.
 
 ## The look
 
