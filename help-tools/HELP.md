@@ -115,9 +115,6 @@ python3 help-tools/publish.py colander
 It checks the pages, shows what changes online, and asks. Only after **yes** it puts them online.
 Is something wrong? Then it says what, and publishes nothing.
 
-Shelfellows' web help is still the single page of version 1.1. For the topics, first move `help-tools/next/shelfellows.json` over
-`help-tools/shelfellows.json`, and correct the links to the help on its other pages.
-
 ## What is online, and what is waiting?
 
 Run `publish.py` and don't answer yes: it shows what is waiting, and changes nothing.

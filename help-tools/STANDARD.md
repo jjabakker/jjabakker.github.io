@@ -32,12 +32,7 @@ An app that isn't out yet says "Coming soon" where the button would be.
 How to change, test and publish it, step by step: [HELP.md](HELP.md).
 
 The app's own help is the only source. `help-tools/<app>.json` says where it is, and
-`build_help.py <app>` makes the pages. It reads two kinds:
-
-| Help in the app | On the web | Example |
-|---|---|---|
-| A folder with a Markdown file per topic | A page per topic, with search | Colander, MiceFrailty |
-| One HTML guide | One page | Shelfellows |
+`build_help.py <app>` makes the pages. Each topic is a page, with search over all of them.
 
 A new app always gets the folder of topics, with the shared help window (next part). Wrong text? Change it in the app and build again.
 
@@ -71,8 +66,7 @@ never "User Guide" or "Manual".
 | Days per Country | The shared window |
 | LinguaMorpha | Its own code, because of its three languages and six courses, with the same layout |
 
-The web help follows the newest version that testers have, so it may be ahead of the App Store. `help-tools/next/shelfellows.json` has the settings for Shelfellows' help as topics:
-move it over `help-tools/shelfellows.json`, run `build_help.py shelfellows` and correct the links to the help.
+The web help follows the newest version that testers have, so it may be ahead of the App Store.
 
 ## The clips
 

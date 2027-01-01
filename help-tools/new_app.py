@@ -3,7 +3,7 @@
 
     python3 help-tools/new_app.py <address> "<Name>" --help-source ../<Project>/Help --icon <picture> [--app-store <id>]
 
---help-source: a folder of Markdown topics, an HTML guide or a help screen in Swift.
+--help-source: the folder of Markdown topics, Help in the app's project.
 Without --app-store the app is "Coming soon".
 """
 import argparse

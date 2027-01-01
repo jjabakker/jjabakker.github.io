@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Makes an app's help pages from the help in the app's own project: a folder of Markdown topics, one page
-each, or one HTML guide, which stays one page.
+each.
 
     python3 help-tools/build_help.py colander           write /colander/help/
     python3 help-tools/build_help.py colander --check   fail if the pages aren't what the topics give
@@ -86,13 +86,11 @@ def nav(setup, help_current=None, page_current=None):
             + f'<a class="get" href="{setup["get"]}">{setup.get("get_label", "Get " + app)}</a></nav></header>')
 
 
-def page(setup, title, description, path, topics, body, current=None, sections=None):
+def page(setup, title, description, path, topics, body, current=None):
     app, slug, body = setup["app"], setup["slug"], widen(body)
-    menu, label = [], "On this page" if sections else "Help topics"
-    search = "" if sections else (f'<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/{slug}/help/search.json">\n'
-                                  '<ul class="results" aria-live="polite" hidden></ul>\n')
-    if sections:
-        menu.append("<h2>On this page</h2><ul>" + "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in sections) + "</ul>")
+    menu, label = [], "Help topics"
+    search = (f'<input type="search" placeholder="Search Help" aria-label="Search Help" data-index="/{slug}/help/search.json">\n'
+              '<ul class="results" aria-live="polite" hidden></ul>\n')
     for group, names in setup.get("groups", {}).items():
         items = "".join(f'<li><a href="/{slug}/help/{n}/"{" aria-current=\"page\"" if n == current else ""}>'
                         f'{html.escape(topics[n])}</a></li>' for n in names)
@@ -139,19 +137,6 @@ def plain(body):
     return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", body)).split())
 
 
-def build_guide(setup, source):
-    """One HTML guide: one page, with its sections at the left."""
-    slug = setup["slug"]
-    body = re.search(r"<main>\n(.*?)\n?</main>", source.read_text(encoding="utf-8"), re.S).group(1)
-    body = re.sub(r'<div class="summary">.*?</div>\n', "", body, flags=re.S)  # its own list of sections
-    body = re.sub(r"<h1>.*?</h1>", f"<h1>{setup['title']}</h1>", body, count=1)
-    sections = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', body)
-    for clip in setup["clips"]:
-        body = add_clip(body, slug, clip)
-    path = f"{slug}/help/"
-    return {path + "index.html": page(setup, setup["title"], setup["description"], path, {}, body, sections=sections)}
-
-
 def index_groups(source):
     """The groups in the folder's index.md, the ones the help window in the app shows: ## Group, - [Title](topic.md)."""
     groups = {}
@@ -167,8 +152,6 @@ def index_groups(source):
 
 def build(setup):
     source = (SITE / setup["source"]).resolve()
-    if source.suffix == ".html":
-        return build_guide(setup, source)
     if "groups" not in setup and source.is_dir():
         setup["groups"] = index_groups(source)
     slug, pages, search = setup["slug"], {}, []
