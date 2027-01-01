@@ -29,6 +29,8 @@ An app that isn't out yet says "Coming soon" where the button would be.
 
 ## The help
 
+How to change, test and publish it, step by step: [HELP.md](HELP.md).
+
 The app's own help is the only source. `help-tools/<app>.json` says where it is, and
 `build_help.py <app>` makes the pages. It reads two kinds:
 
