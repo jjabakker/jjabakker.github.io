@@ -43,7 +43,6 @@ main.wide { max-width: 900px; }
 .app-icon { flex: none; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.18); }
 .app-card h2 { border: 0; margin: 0; padding: 0; font-size: 1.35em; }
 .app-card p { margin: 6px 0 0; }
-.app-card .platforms { color: var(--muted); font-size: 0.9em; margin-top: 2px; }
 /* The whole card is one link, to the app's page */
 .app-card { position: relative; }
 .app-card h2 a { color: inherit; text-decoration: none; }

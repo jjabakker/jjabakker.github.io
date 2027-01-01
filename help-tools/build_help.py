@@ -83,7 +83,7 @@ def nav(setup, help_current=None, page_current=None):
             f'<nav aria-label="{app}">' + link("Help", "help", help_current)
             + link("Support", "support", "page" if page_current == "support" else None)
             + link("Privacy", "privacy", "page" if page_current == "privacy" else None)
-            + f'<a class="get" href="{setup["get"]}">{setup.get("get_label", "Get " + app)}</a></nav></header>')
+            + f'<a class="get" href="{setup["get"]}">Get {app}</a></nav></header>')
 
 
 def page(setup, title, description, path, topics, body, current=None):

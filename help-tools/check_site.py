@@ -87,6 +87,11 @@ def check_app(slug):
     front = read(SITE / slug / "index.html")
     if 'class="button" href="https://apps.apple.com' in front:
         wrong.append("the marketing page must have Apple's App Store badge, not a button")
+    if 'class="badge"' not in front:
+        notes.append("no App Store badge")
+    for page in [SITE / "index.html", *(SITE / slug).rglob("*.html")]:
+        if re.search(r"coming soon|in the next version", read(page), re.I):
+            wrong.append(f"{page.relative_to(SITE)}: says that something is still to come")
     if 'class="badge"' in front and "trademarks of Apple" not in front:
         wrong.append("the marketing page has a badge, but no trademark line in its footer")
     if not stored:

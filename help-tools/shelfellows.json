@@ -4,7 +4,7 @@
   "source": "../Shelfellows/Help",
   "title": "Shelfellows Help",
   "get": "/shelfellows/#get",
-  "intro": "How to use Shelfellows: start a library, invite people, add books, and share what you thought of them. <a href=\"/shelfellows/help/the-wish-list/\">The wish list</a> is described as it will be in the next version. In version 1.1 the button there is called <b>Bought: Move to Library</b>, and a wish doesn’t say yet when it is worth buying.",
+  "intro": "How to use Shelfellows: start a library, invite people, add books, and share what you thought of them.",
   "clips": [
     {
       "topic": "adding-books",

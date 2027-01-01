@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Starts the pages of a new app, as STANDARD.md says. What you still have to write says TODO.
 
-    python3 help-tools/new_app.py <address> "<Name>" --help-source ../<Project>/Help --icon <picture> [--app-store <id>]
+    python3 help-tools/new_app.py <address> "<Name>" --help-source ../<Project>/Help --icon <picture> --app-store <id>
 
 --help-source: the folder of Markdown topics, Help in the app's project.
-Without --app-store the app is "Coming soon".
+--app-store: the number of the app in the App Store. App Store Connect has it before the app is out:
+App Information, Apple ID.
 """
 import argparse
 import html
@@ -42,7 +43,7 @@ def document(title, about, path, body, wide=False):
 def main():
     ask = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ask.add_argument("slug"), ask.add_argument("name")
-    ask.add_argument("--help-source", required=True), ask.add_argument("--icon", required=True), ask.add_argument("--app-store")
+    ask.add_argument("--help-source", required=True), ask.add_argument("--icon", required=True), ask.add_argument("--app-store", required=True)
     a = ask.parse_args()
     slug, app = a.slug, html.escape(a.name)
     if not re.fullmatch(r"[a-z0-9]+", slug):
@@ -57,16 +58,13 @@ def main():
     setup = {"app": a.name, "slug": slug, "source": a.help_source, "title": f"{a.name} Help",
              "description": f"How to use {a.name}. TODO: what the help is about.", "intro": "TODO: one or two sentences above the topics.",
              "get": f"/{slug}/#get"}
-    if not a.app_store:
-        setup["get_label"] = "Coming soon"
     if source.is_dir():
         index = source / "index.md"
         if not (index.is_file() and "\n## " in index.read_text(encoding="utf-8")):   # otherwise that has the groups
             setup["groups"] = {"TODO: put the topics in groups": sorted(f.stem for f in source.glob("*.md") if f.stem != "index")}
     setup["clips"] = []
 
-    get = (f'<p><a class="badge" href="https://apps.apple.com/app/id{a.app_store}"><img src="/assets/badges/app-store.svg" width="144" height="48" alt="Download {a.name} on the App Store"></a></p>'
-           if a.app_store else "<p><b>Coming soon to the App Store, TODO: for iPhone, iPad and Mac</b></p>")
+    get = (f'<p><a class="badge" href="https://apps.apple.com/app/id{a.app_store}"><img src="/assets/badges/app-store.svg" width="144" height="48" alt="Download {a.name} on the App Store"></a></p>')
     shots = "\n".join(f'<img class="shot" src="/assets/{slug}/TODO_{n}.webp" width="660" height="1434" loading="lazy" alt="TODO: what you see">' for n in (1, 2, 3))
     front = f"""{nav(setup)}
 <main class="wide pitch">
@@ -123,14 +121,13 @@ def main():
     text, end = home.read_text(encoding="utf-8"), "  </section>\n</div>\n</main>"
     if text.count(end) != 1:
         sys.exit("The end of the cards on the home page isn't where it was.")
-    soon = "" if a.app_store else '      <p class="platforms">Coming soon</p>\n'
     card = f"""  </section>
 
   <section class="app-card">
     <img class="app-icon" src="/assets/icons/{slug}.png" alt="" width="88" height="88">
     <div>
       <h2><a href="/{slug}/">{app}</a></h2>
-{soon}      <p>TODO: what it does, in one or two sentences.</p>
+      <p>TODO: what it does, in one or two sentences.</p>
     </div>
 """
     icon = SITE / "assets" / "icons" / f"{slug}.png"

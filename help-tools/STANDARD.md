@@ -13,8 +13,8 @@ pictures and clips differ. `python3 help-tools/check_site.py` says what doesn't 
 | `/<app>/privacy/` | The privacy policy. The App Store links to it |
 
 The app also has a card on the home page. The whole card is one link, to the app's page; the menu there leads to
-help, support and privacy. The card has the name and what the app does, and "Coming soon" when it isn't in the App
-Store yet; the devices are on the app's page. An address that was ever published keeps working:
+help, support and privacy. The card has the name and what the app does; the devices are on the
+app's page. An address that was ever published keeps working:
 when a page moves, a redirect stays in its place.
 
 ## The marketing page
@@ -28,7 +28,8 @@ when a page moves, a redirect stays in its place.
 5. `id="get"`: the price, what you need, the App Store badge.
 
 About 500 words. Nothing the app in the App Store can't do yet, and no version numbers.
-An app that isn't out yet says "Coming soon" where the badge would be.
+Write as if the app is in the App Store, on every device it is made for. So never "coming soon" or "in the next version",
+also when it isn't out yet.
 
 The badge is Apple's own picture, black, from `/assets/badges/`. Apple doesn't allow a drawn or changed one. With two,
 the App Store comes before the Mac App Store. The badge doesn't name the devices, so the small line below it does.
@@ -121,7 +122,7 @@ topic; many scripts use that path. Leave it there, unless the guides are ever sp
 
 ## A new app
 
-    python3 help-tools/new_app.py <address> "<Name>" --help-source ../<Project>/Help --icon <picture> [--app-store <id>]
+    python3 help-tools/new_app.py <address> "<Name>" --help-source ../<Project>/Help --icon <picture> --app-store <id>
 
 This makes all pages, the menu, the help settings and the card on the home page. Everything that still has to be
 written says TODO, and the check fails until none is left. Then:

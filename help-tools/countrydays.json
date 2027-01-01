@@ -5,6 +5,5 @@
   "title": "Days per Country Help",
   "intro": "How the app records your days, what each day counts for, and how to edit days and set rules. Something not working? See <a href=\"/countrydays/help/when-something-looks-wrong/\">When something looks wrong</a>, or write to <a href=\"/countrydays/support/\">Support</a>.",
   "get": "/countrydays/#get",
-  "get_label": "Coming soon",
   "clips": []
 }
